@@ -4,10 +4,10 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Chromatory · a paint studio for miniature painters</title>
-<meta name="description" content="Chromatory is a paint studio for miniature painters. Put real lights on your model and see where the highlights land before you paint. It also works out a paint by numbers key from the paints you own. $19.99 once, free to try." />
+<meta name="description" content="Try colour schemes and lighting on your 3D miniatures, match colours to paints you own, and follow a painting plan on your phone. Chromatory for Windows, free to try." />
 <link rel="canonical" href="https://chromatory.com/" />
 <meta property="og:title" content="Chromatory · a paint studio for miniature painters" />
-<meta property="og:description" content="Take the guesswork out of NMM and OSL. Put lights on your model and lock the highlights where you'd paint them. It all runs on your PC." />
+<meta property="og:description" content="Try colour schemes and lighting on your 3D miniatures, match colours to paints you own, and follow a painting plan on your phone. Chromatory for Windows, free to try." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://chromatory.com/" />
 <meta property="og:site_name" content="Chromatory" />
@@ -15,7 +15,7 @@
 <meta property="og:image:alt" content="The Price of Magic, sculpt by Nerikson, lit and ray traced in Chromatory" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Chromatory · a paint studio for miniature painters" />
-<meta name="twitter:description" content="Chromatory is a paint studio for miniature painters. It puts real, ray traced lights on your model and works out a paint by numbers key from the paints you own. Free to try." />
+<meta name="twitter:description" content="Try colour schemes and lighting on your 3D miniatures, match colours to paints you own, and follow a painting plan on your phone. Chromatory for Windows, free to try." />
 <meta name="twitter:image" content="https://chromatory.com/assets/v2-hero.jpg" />
 <meta name="theme-color" content="#0b0d0f" />
 <link rel="icon" href="assets/chromatory-icon.png" />
@@ -25,7 +25,7 @@
   "@type": "SoftwareApplication",
   "name": "Chromatory",
   "url": "https://chromatory.com/",
-  "description": "A paint studio for miniature painters. Put ray traced lights on your model and lock the highlights where you would paint them. It works out a paint by numbers key from the paints you own, and it cuts and joins printable kits. It runs on your PC.",
+  "description": "Try colour schemes and lighting on your 3D miniatures, match colours to paints you own, and follow a painting plan on your phone. Chromatory for Windows, free to try.",
   "applicationCategory": "DesignApplication",
   "operatingSystem": "Windows",
   "softwareVersion": "2.0.3",
@@ -39,202 +39,194 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
 <style>
-  /* One flat dark page. Magenta is the one accent (the app's own Save button), teal is for links and focus.
-     No gradients, no blur, no glow, nothing that moves on hover: scripts/promo/site_check.py refuses them. */
-  :root{
-    --bg:#0b0d0f; --rule:#252b31; --ink:#f1ece3; --text:#c9d1d8; --dim:#8696a2;
-    --pink:#d6136b; --pink-hi:#e42a7d; --teal:#3be4e7;
-    --maxw:1120px;
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--text);
-    font-family:Inter,"Segoe UI",system-ui,-apple-system,sans-serif;font-size:16.5px;line-height:1.62;
-    -webkit-font-smoothing:antialiased}
-  h1,h2,h3{font-family:Poppins,Inter,sans-serif;color:var(--ink);font-weight:600;line-height:1.18;letter-spacing:-.01em;margin:0}
-  p{margin:0 0 1em}
-  p:last-child{margin-bottom:0}
-  a{color:var(--teal);text-decoration:none}
-  a:hover{text-decoration:underline}
-  img,video{max-width:100%;height:auto;display:block}
-  figure{margin:0}
-  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
-  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-  a:focus-visible,button:focus-visible,video:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
-
-
-  /* ---- top bar ---- */
-  header.nav{position:sticky;top:0;z-index:50;background:var(--bg);border-bottom:1px solid var(--rule)}
-  .nav .wrap{display:flex;align-items:center;gap:20px;height:60px}
-  .brand{display:flex;align-items:center;gap:10px;font-family:Poppins,sans-serif;font-weight:600;letter-spacing:.14em;
-    font-size:14.5px;color:var(--ink)}
-  .brand:hover{text-decoration:none}
-  .brand img{height:30px}
-  .nav nav{margin-left:auto;display:flex;align-items:center;gap:26px}
-  .nav nav a.navlink{color:var(--text);font-size:14.5px}
-  .btn{display:inline-block;font:inherit;font-weight:600;font-size:15px;line-height:1.2;padding:12px 20px;
-    border-radius:5px;border:1px solid #3a434b;color:var(--ink);background:none;cursor:pointer}
-  .btn:hover{text-decoration:none;border-color:var(--dim)}
-  .btn.primary{background:var(--pink);border-color:var(--pink);color:#fff}
-  .btn.primary:hover{background:var(--pink-hi);border-color:var(--pink-hi)}
-  .nav .btn{padding:8px 14px;font-size:14px}
-  @media(max-width:760px){.nav nav a.navlink{display:none}}
-
-  .launch{margin:0;border-bottom:1px solid var(--rule);font-size:14.5px}
-  .launch a{display:block;padding:10px 0;color:var(--text)}
-  .launch b{color:var(--ink);font-weight:600}
-
-  /* ---- the top of the page ---- */
-  .hero{padding:60px 0 64px}
-  .hero .wrap{display:grid;grid-template-columns:5fr 6fr;gap:52px;align-items:center}
-  .hero h1{font-size:clamp(33px,4.4vw,50px);max-width:13ch;margin-bottom:20px}
-  .hero .lead{font-size:18.5px;max-width:42ch;margin-bottom:28px}
-  .cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-  .ms-badge{display:inline-block;line-height:0}
-  .ms-badge img{height:50px;width:auto}
-  .price{font-size:14.5px;color:var(--dim);margin:16px 0 0}
-  .shot img{width:100%;border-radius:5px}
-  figcaption{font-size:13.5px;color:var(--dim);margin-top:9px}
-  @media(max-width:860px){
-    .hero{padding:34px 0 42px}
-    .hero .wrap{grid-template-columns:1fr;gap:30px}
-  }
-
-  /* ---- sections ---- */
-  section.part{border-top:1px solid var(--rule);padding:66px 0 72px}
-  h2{font-size:clamp(27px,3.3vw,36px);margin-bottom:30px}
-  .note{max-width:62ch}
-  @media(max-width:860px){section.part{padding:44px 0 50px} h2{margin-bottom:22px}}
-
-  /* a video in its frame; the script puts a play button over one that waits to be asked */
-  .media{position:relative}
-  .media video{width:100%;border:1px solid var(--rule);border-radius:5px;background:#000;aspect-ratio:16/9;object-fit:cover}
-  .play{position:absolute;left:50%;top:50%;width:66px;height:66px;margin:-33px 0 0 -33px;border-radius:50%;
-    border:1.5px solid #f1ece3;background:rgba(11,13,15,.78);cursor:pointer;padding:0}
-  .play svg{display:block;margin:0 auto;width:22px;height:22px;fill:#f1ece3;position:relative;left:2px}
-  .play:hover{background:var(--pink);border-color:var(--pink)}
-  .lesson .play{width:52px;height:52px;margin:-26px 0 0 -26px}
-  .lesson .play svg{width:18px;height:18px}
-
-  /* the trailers: one player, a row of names, nothing plays until asked */
-  .films{display:flex;gap:4px 24px;flex-wrap:wrap;margin:0 0 18px}
-  .films button{font:inherit;font-size:15.5px;font-weight:500;color:var(--text);background:none;border:0;
-    border-bottom:2px solid transparent;padding:6px 0;cursor:pointer;white-space:nowrap}
-  .films button small{font-size:13px;color:var(--dim);margin-left:7px;font-weight:400}
-  .films button:hover{color:var(--ink)}
-  .films button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--pink)}
-  @media(max-width:600px){
-    .films{display:block}
-    .films button{display:flex;justify-content:space-between;align-items:baseline;width:100%;padding:9px 0;
-      border-bottom:1px solid var(--rule);text-align:left}
-    .films button[aria-pressed="true"]{border-bottom:2px solid var(--pink);padding-bottom:8px}
-  }
-
-  /* what it does. The first one gets the whole width and the whole window; the rest are the words beside
-     the stage, which loops.py crops out of the window so the model is big enough to see. */
-  .feat{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:center;padding:46px 0;border-top:1px solid var(--rule)}
-  .feat h3{font-size:23px;margin-bottom:12px}
-  .feat p{max-width:48ch}
-  .feat .media video{aspect-ratio:4/3}
-  .feat.first{display:block;border-top:0;padding-top:0}
-  .feat.first .media video{aspect-ratio:16/9}
-  .feat.first .words{display:grid;grid-template-columns:5fr 7fr;gap:48px;margin-top:24px}
-  .feat.first .words p{max-width:58ch}
-  .about{max-width:70ch;margin-bottom:46px}
-  .about p{font-size:17.5px}
-  .more{border-top:1px solid var(--rule);padding-top:46px}
-  .more h3{font-size:23px;margin-bottom:12px}
-  .more ul{columns:2;column-gap:48px;margin:20px 0 0;padding-left:20px}
-  .more li{break-inside:avoid;margin-bottom:11px}
-  .feat.phone .media{max-width:330px;margin:0 auto}
-  .feat.phone .media video{aspect-ratio:600/992;border:0;background:none}
-  .feat.phone figcaption{text-align:center}
-  @media(max-width:860px){
-    .feat{grid-template-columns:1fr;gap:20px;padding:34px 0}
-    .feat.first .words{grid-template-columns:1fr;gap:0;margin-top:18px}
-    .feat.phone .media{max-width:260px}
-    .about{margin-bottom:30px}
-    .more{padding-top:34px}
-    .more ul{columns:1}
-  }
-
-  /* tutorials: the two to start with are bigger */
-  .lessons{display:grid;grid-template-columns:repeat(6,1fr);gap:38px 26px;margin-top:30px}
-  .lesson{grid-column:span 2}
-  .lesson.big{grid-column:span 3}
-  .lesson h3{font-size:17.5px;margin:13px 0 4px}
-  .lesson h3 small{font-family:Inter,sans-serif;font-weight:400;font-size:13px;color:var(--dim);margin-left:7px;letter-spacing:0}
-  .lesson p{font-size:15px;margin:0}
-  .lesson .by{font-size:13px;color:var(--dim);margin-top:4px}
-  @media(max-width:900px){.lessons{grid-template-columns:repeat(2,1fr)} .lesson,.lesson.big{grid-column:span 1}}
-  @media(max-width:600px){.lessons{grid-template-columns:1fr}}
-
-  /* where to get it, and what stays at home, side by side */
-  .two{display:grid;grid-template-columns:7fr 5fr;gap:64px}
-  .store + .store{margin-top:24px;padding-top:24px;border-top:1px solid var(--rule)}
-  .store h3{font-size:18px;margin-bottom:6px}
-  .store p{margin:0 0 14px;max-width:52ch}
-  .note + .store{margin-top:30px;padding-top:24px;border-top:1px solid var(--rule)}
-  .after{margin-top:26px}
-  @media(max-width:860px){.two{grid-template-columns:1fr;gap:48px}}
-
-  footer{border-top:1px solid var(--rule);padding:40px 0 48px;font-size:13.5px;color:var(--dim)}
-  footer .wrap{display:grid;grid-template-columns:7fr 5fr;gap:24px 64px;align-items:start}
-  footer .brand{margin-bottom:16px}
-  footer .credits{max-width:62ch;margin:0}
-  footer .links,footer .links span{display:flex;gap:10px 22px;flex-wrap:wrap;font-size:14.5px}
-  footer a{color:var(--text)}
-  @media(max-width:860px){footer .wrap{grid-template-columns:1fr}}
+  :root{--bg:#0b0d0f;--ink:#f1ece3;--text:#c9d1d8;--dim:#9ba9b3;--rule:#30363c;--pink:#d6136b;--teal:#3be4e7;--maxw:1200px}
+  *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:Poppins,Inter,sans-serif;color:var(--ink);font-weight:500;line-height:1.2;letter-spacing:-.025em;margin:0}
+  h1{font-size:clamp(38px,4.5vw,60px)}h2{font-size:clamp(29px,3vw,40px)}h3{font-size:22px}
+  p{margin:0 0 1em}p:last-child{margin-bottom:0}a{color:var(--teal);text-decoration:none}a:hover{text-decoration:underline}
+  img,video{max-width:100%;height:auto;display:block}figure{margin:0}button{font:inherit}summary{cursor:pointer}
+  .wrap{max-width:var(--maxw);padding:0 28px;margin:auto}.eyebrow{font-size:14px;color:var(--dim);margin-bottom:15px}
+  a:focus-visible,button:focus-visible,summary:focus-visible,video:focus-visible{outline:2px solid var(--teal);outline-offset:5px}
+  .skip{position:absolute;left:20px;top:-100px;z-index:100;background:var(--bg);padding:12px}.skip:focus{top:10px}
+  .nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--rule);z-index:50}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:72px}
+  .brand{display:flex;align-items:center;gap:10px;font:600 14px Poppins,sans-serif;letter-spacing:.13em;color:var(--ink)}.brand img{width:30px;height:30px}
+  nav{display:flex;gap:26px;align-items:center}nav a{font-size:14px;color:var(--text)}
+  .btn{display:inline-block;border:1px solid #52606a;border-radius:4px;padding:11px 17px;font-size:14px;font-weight:600;color:var(--ink);line-height:1.4}
+  .btn:hover{border-color:var(--ink);text-decoration:none}.btn.primary{background:var(--pink);border-color:var(--pink);color:white}
+  .hero{padding:72px 0 50px}.hero .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:54px;align-items:center}
+  .hero h1{max-width:15ch;margin-bottom:24px}.lead{font-size:18px;max-width:48ch}.cta{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-top:28px}
+  .ms-badge{display:inline-block}.ms-badge img{height:50px;width:auto}.price{color:var(--dim);font-size:14px;margin-top:14px}
+  .shot img{width:100%;border-radius:4px}figcaption{font-size:13px;color:var(--dim);margin-top:10px}
+  .routes{display:flex;gap:16px 36px;flex-wrap:wrap;border-top:1px solid var(--rule);padding:23px 0;margin-top:10px}
+  .routes a{font-size:15px}.chapter{border-top:1px solid var(--rule);padding:65px 0}
+  .section-head{display:grid;grid-template-columns:1fr 1fr;gap:50px;margin-bottom:36px;align-items:start}.section-head p{max-width:55ch}
+  .split{display:grid;grid-template-columns:1fr 1.25fr;gap:54px;align-items:center}.split h3{margin-bottom:16px}.split p{max-width:52ch}
+  .painting-still{display:block}.painting-still img{width:100%;border-radius:4px;border:1px solid var(--rule)}
+  .painting-still span{display:block;margin-top:10px;font-size:14px}
+  .pair{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:40px}.pair h3{margin:18px 0 12px}.pair p{max-width:58ch}
+  .media{position:relative}.media video{width:100%;aspect-ratio:16/9;object-fit:contain;background:#000;border:1px solid var(--rule);border-radius:4px}
+  .pair .media video{aspect-ratio:4/3}.media.square video{aspect-ratio:4/3}
+  .play{position:absolute;left:50%;top:50%;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;border:1.5px solid var(--ink);background:rgba(11,13,15,.85);cursor:pointer;padding:0}
+  .play svg{display:block;margin:auto;width:22px;height:22px;fill:var(--ink);position:relative;left:2px}.play:hover{background:var(--pink)}
+  .detail{border-top:1px solid var(--rule);margin-top:30px;padding-top:22px}.detail summary{color:var(--ink);font-size:17px}.detail[open] summary{margin-bottom:24px}
+  .detail .split{align-items:start}.detail .media{max-width:480px}.detail p{max-width:60ch}
+  .shelf{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:36px;padding-top:28px;border-top:1px solid var(--rule)}.shelf h3{font-size:18px;margin-bottom:10px}
+  .phone-layout{display:grid;grid-template-columns:1fr 300px;gap:85px;align-items:center;max-width:960px;margin:auto}
+  .phone-layout h2{margin-bottom:25px}.phone-layout p{max-width:53ch}.phone-layout .media{max-width:240px;margin:auto}
+  .phone-layout .media video{aspect-ratio:600/992;border:0;background:none}.phone-layout figcaption{max-width:240px}
+  .phone-layout ul{padding-left:20px;margin:22px 0}.phone-layout li{margin-bottom:9px}
+  .print-colour{margin-top:40px;padding-top:35px;border-top:1px solid var(--rule)}
+  .tool-list{display:grid;grid-template-columns:1fr 1fr;gap:16px 40px;padding-left:20px}.tool-list li{padding-right:10px}
+  .tutorial-group{border-top:1px solid var(--rule);padding:23px 0}.tutorial-group summary{font-size:20px;color:var(--ink)}
+  .tutorial-group summary span,.trailers summary span{font-size:14px;color:var(--dim);margin-left:14px}
+  .lessons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:28px}
+  .lesson h3{font-size:18px;margin:14px 0 8px;letter-spacing:-.01em}.lesson h3 small{display:inline-block;font:13px Inter,sans-serif;color:var(--dim);margin-left:8px}
+  .lesson p{font-size:14px;margin:0}.lesson .by{font-size:12px;color:var(--dim);margin-top:7px}.lesson{scroll-margin-top:100px}
+  .trailers{margin-top:26px;border-top:1px solid var(--rule);padding-top:24px}.trailers summary{font-size:20px;color:var(--ink)}.trailer-body{margin-top:24px}
+  .films{display:flex;gap:8px 24px;flex-wrap:wrap;margin:0 0 18px}.films button{color:var(--text);background:none;border:0;border-bottom:2px solid transparent;padding:8px 0;cursor:pointer;font-size:15px;text-align:left}
+  .films small{font-size:13px;color:var(--dim);margin-left:7px}.films button[aria-pressed="true"]{border-bottom-color:var(--pink);color:var(--ink)}
+  .two{display:grid;grid-template-columns:1.1fr 1fr;gap:70px}.two h2{margin-bottom:26px}.store h3{font-size:20px;margin-bottom:12px}.store p{max-width:55ch}.store+.store{margin-top:30px;padding-top:26px;border-top:1px solid var(--rule)}
+  .after{margin-top:24px;font-size:14px;color:var(--dim)}.privacy-note h3{margin-bottom:12px}.privacy-note{margin-top:30px;padding-top:25px;border-top:1px solid var(--rule)}
+  footer{border-top:1px solid var(--rule);padding:36px 0;font-size:13px;color:var(--dim)}footer .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:50px}footer .brand{margin-bottom:18px}footer .links,footer .links span{display:flex;flex-wrap:wrap;gap:12px 22px}footer a{color:var(--text)}
+  @media(max-width:900px){.hero .wrap,.split{gap:30px}.hero{padding-top:44px}.phone-layout{gap:40px;grid-template-columns:1fr 240px}.two{gap:40px}nav{gap:18px}}
+  @media(max-width:700px){.wrap{padding:0 22px}.nav .wrap{min-height:64px}nav .navlink{display:none}.brand{font-size:12px;gap:8px}.nav .btn{font-size:13px;padding:9px 12px}
+    .hero .wrap,.section-head,.split,.pair,.shelf,.two,footer .wrap{grid-template-columns:1fr;gap:26px}.hero h1{max-width:17ch}.hero{padding:36px 0}.lead{font-size:17px}
+    .chapter{padding:42px 0}.section-head{gap:18px;margin-bottom:28px}.pair{gap:34px;margin-top:32px}.routes{gap:12px 24px}.phone-layout{grid-template-columns:1fr;gap:28px}.phone-layout .media{max-width:220px}
+    .lessons{grid-template-columns:1fr;gap:30px}.tool-list{grid-template-columns:1fr}.tutorial-group summary span,.trailers summary span{display:block;margin:5px 0 0 20px}
+    .films{display:block}.films button{display:flex;justify-content:space-between;width:100%}.two{gap:40px}footer .wrap{gap:28px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <!-- Cloudflare Web Analytics (cookieless, no consent banner) -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ab1ea526538d40adb19aada8721da039"}'></script>
 <!-- End Cloudflare Web Analytics -->
 </head>
-<!-- WHERE TO GET IT: the Microsoft Store comes first everywhere (its badge, its card), itch.io second
-     (the owner, 2026-12-08: the Store is the main place to get it, itch.io is kept).
-     THE COLOUR PRINT section, its trailer and its credit are on the page (the owner, 2026-12-09); the
-     print-pending switch that kept them off is gone. -->
 <body>
-
-<header class="nav">
-  <div class="wrap">
-    <a class="brand" href="#top"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a>
-    <nav>
-      <a class="navlink" href="#features">What it does</a>
-      <a class="navlink" href="#tutorials">Tutorials</a>
-      <a class="navlink" href="https://discord.gg/UExX6gPhwM" target="_blank" rel="noopener">Discord</a>
-      <a class="btn primary" href="#get">Get Chromatory</a>
-    </nav>
+<a class="skip" href="#features">Skip to content</a>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a>
+  <nav aria-label="Main navigation"><a class="navlink" href="#features">Painting</a><a class="navlink" href="#printing">3D printing</a><a class="navlink" href="#tutorials">Tutorials</a><a class="btn primary" href="#get">Get Chromatory</a></nav>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap">
+  <div><p class="eyebrow">Chromatory 2 · For Windows</p>
+    <h1>A painting studio for miniatures</h1>
+    <p class="lead">Try colour schemes and lighting on your 3D model before you pick up a brush. Match colours to paints you own, build a painting plan, and follow it on your phone at the painting desk.</p>
+    <div class="cta"><a class="ms-badge" href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener"><img src="assets/ms-store-badge.svg" width="183" height="50" alt="Download from the Microsoft Store" /></a><a class="btn" href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">Get it on itch.io</a></div><p class="price">$19.99 once. Free to try with one project.</p>
   </div>
-</header>
+  <figure class="shot"><img src="assets/v2-hero.jpg" width="1200" height="675" alt="The Price of Magic miniature with purple robes and magenta light from a ring of flame" /><figcaption>A lighting study in Chromatory. The Price of Magic, sculpt by Nerikson.</figcaption></figure>
+</div></section>
+<div class="wrap"><nav class="routes" aria-label="Explore Chromatory"><a href="#features">Try a colour scheme</a><a href="#paints">Choose your paints</a><a href="#desk">Follow your plan</a><a href="#printing">Prepare a model for printing</a></nav></div>
 
-<a id="top"></a>
-<p class="launch"><span class="wrap" style="display:block"><a href="#get"><b>Chromatory 2 is now available</b> in the Microsoft Store and on itch.io. If you bought version 1 on itch, it's a free update there.</a></span></p>
-
-<section class="hero">
-  <div class="wrap">
-    <div>
-      <h1>Take the guesswork out of NMM and OSL.</h1>
-      <p class="lead">Load your model, put the lights where you want them, and see where every highlight lands before you paint it. Version 2 ray traces the scene.</p>
-
-      <div class="cta">
-        <a class="ms-badge" href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener"><img src="assets/ms-store-badge.svg" width="183" height="50" alt="Download from the Microsoft Store" /></a>
-        <a class="btn" href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">Get it on itch.io</a>
-      </div>
-      <p class="price">$19.99, once, in either store. Free to try with one project.</p>
-    </div>
-    <figure class="shot">
-      <img src="assets/v2-hero.jpg" width="1200" height="675" alt="A painted sorceress miniature lit by the orb in her hand and a ring of magenta flame, ray traced" />
-      <figcaption>The orb and the flame are painted areas set to glow. The pink and gold on her robes is their light.</figcaption>
-    </figure>
+<section class="chapter" id="features"><div class="wrap">
+  <div class="section-head"><h2>Work out how you want <br />to paint it</h2><p>Open a model and try your ideas on screen. Change the colours, move the lights, and compare the result before committing to it on the miniature.</p></div>
+  <div class="split">
+    <div><h3>Paint directly on the model</h3><p>Fill an area of the sculpt or use the brush for smaller details. You can change a coat from blue to brown without repainting everything around it.</p><p>Give each area its own finish, from matte cloth to polished metal or translucent glass. Save colour schemes to try on other models.</p><p>Opens STL, OBJ and 3MF files, including supported colour data in OBJ and 3MF.</p></div>
+    <a class="painting-still" href="#painting-tutorial"><img src="assets/v2-tutorial-painting-areas.jpg" width="1280" height="720" loading="lazy" alt="Laura Bust painted with a brown jacket, white shirt and blue tie in Chromatory" /><span>Watch the painting tutorial</span></a>
   </div>
-</section>
+  <div class="pair">
+    <article><figure class="media "><video data-loop muted loop playsinline preload="none" poster="assets/v2-lights.jpg" aria-label="A light moving around an armoured miniature, changing its highlights and shadows">
+      <source src="assets/v2-lights.webm" type="video/webm" /><source src="assets/v2-lights.mp4" type="video/mp4" />
+    </video></figure>
+      <h3>Find the highlights and shadows</h3><p>Start with a lighting preset or place your own lights. Move them around the model to see how the face, folds and armour catch the light. A greyscale view helps you judge the values without colour getting in the way.</p></article>
+    <article><figure class="media "><video data-loop muted loop playsinline preload="none" poster="assets/v2-locked-highlights.jpg" aria-label="Lock highlights pressed on a gold shield, then the model turned with the highlights fixed">
+      <source src="assets/v2-locked-highlights.webm" type="video/webm" /><source src="assets/v2-locked-highlights.mp4" type="video/mp4" />
+    </video></figure>
+      <h3>Take the guesswork out of NMM and OSL.</h3><p>For non-metallic metal (NMM), lock the highlights so they stay fixed as you turn the model. For object-source lighting (OSL), make a flame, orb or other painted area glow and see where its light falls.</p></article>
+  </div>
+  <details class="detail"><summary>Ray tracing and other studio views</summary><div class="split">
+    <div><p>Ray tracing adds soft shadows and reflections on supported graphics cards. The studio also works without it.</p><p>Switch between realistic, cel shaded, greyscale and vibrant views while working on the same model.</p></div>
+    <figure class="media square"><video data-loop muted loop playsinline preload="none" poster="assets/v2-ray-traced.jpg" aria-label="Ray tracing switched on for a sorceress, with light from the flame falling on the floor">
+      <source src="assets/v2-ray-traced.webm" type="video/webm" /><source src="assets/v2-ray-traced.mp4" type="video/mp4" />
+    </video></figure>
+  </div></details>
+</div></section>
 
-<!-- THE TRAILERS: the page's own files, one player. Nothing plays until a visitor asks.
-     The lengths are written by scripts/promo/site_videos.py from the files; do not type them. -->
-<section class="part" id="trailers">
-  <div class="wrap">
-    <h2>Trailers</h2>
+<section class="chapter" id="paints"><div class="wrap">
+  <div class="section-head"><h2>Use the paints <br />you already have</h2><p>Keep a list of your paints in Chromatory. Find a close match for a colour or reference photo, including two-paint mixes with their ratios.</p></div>
+  <div class="split">
+    <figure class="media square"><video data-loop muted loop playsinline preload="none" poster="assets/v2-paint-by-numbers.jpg" aria-label="A painted model divided into numbered colour patches beside its paint key">
+      <source src="assets/v2-paint-by-numbers.webm" type="video/webm" /><source src="assets/v2-paint-by-numbers.mp4" type="video/mp4" />
+    </video></figure>
+    <div><h3>Make a paint by numbers guide</h3><p>Turn your lit model into numbered patches with a key to the paints and mixes you need. If a colour has no close match in your collection, you can choose a replacement yourself.</p><p>There are options for acrylics and oils, including an underpainting for oils. Save the guide to your project as a painting plan.</p></div>
+  </div>
+  <div class="shelf"><div><h3>Keep track of your collection</h3><p>Add paints by hand or import a PaintRack export. Record bottle counts and keep a wishlist for the colours you still need.</p></div><div><h3>Save palettes for later</h3><p>Keep the paints for a project together in a palette, then reuse them when you paint another miniature in the same scheme.</p></div></div>
+</div></section>
+
+<section class="chapter" id="desk"><div class="wrap"><div class="phone-layout">
+  <div><p class="eyebrow">At the painting desk</p><h2>Keep your plan beside you</h2><p>Pair your phone with the PC over your home network. Your painting steps, paint list and reference scenes are then available while you work.</p>
+    <ul><li>Follow the plan and tick off each step as you finish it.</li><li>Check the paints and mixing ratios for the next area.</li><li>Rotate a live view of the model on your phone to inspect another angle.</li></ul>
+    <p>Your PC hosts the library and needs to be running for the phone to connect. Projects also hold your notes and progress photos.</p>
+  </div><div><figure class="media "><video data-loop muted loop playsinline preload="none" poster="assets/v2-phone.jpg" aria-label="Phone companion showing a painting plan, paint collection and live model view">
+      <source src="assets/v2-phone.webm" type="video/webm" /><source src="assets/v2-phone.mp4" type="video/mp4" />
+    </video></figure><p class="eyebrow" style="margin-top:12px">The Price of Magic, sculpt by Nerikson.</p></div>
+</div></div></section>
+
+<section class="chapter" id="printing"><div class="wrap">
+  <div class="section-head"><h2>Prepare models <br />for 3D printing</h2><p>Chromatory also has an assembly workbench. Split a model into printable pieces, fit a kit together, or prepare a colour print. Cuts and joins preserve the paint you have already applied.</p></div>
+  <div class="pair">
+    <article><figure class="media "><video data-loop muted loop playsinline preload="none" poster="assets/v2-cut.jpg" aria-label="A painted sculpt cut into two separate pieces, both retaining their colours">
+      <source src="assets/v2-cut.webm" type="video/webm" /><source src="assets/v2-cut.mp4" type="video/mp4" />
+    </video></figure><h3>Split a model where you need to</h3><p>Draw a cut along the sculpt and separate the pieces. Add an alignment pin to help fit the printed parts together.</p></article>
+    <article><figure class="media "><video data-loop muted loop playsinline preload="none" poster="assets/v2-seat.jpg" aria-label="Both arms of a Cthulhu kit fitted to its torso">
+      <source src="assets/v2-seat.webm" type="video/webm" /><source src="assets/v2-seat.mp4" type="video/mp4" />
+    </video></figure><h3>Assemble and repair a kit</h3><p>Align parts by their mating faces, then merge them. Make solid can fuse overlaps and close internal voids; it identifies parts it cannot fuse cleanly.</p></article>
+  </div>
+  <div class="split print-colour"><div><h3>Print the colours and shading</h3><p>For a printer with several filaments, convert your painted model and its lighting into printable colours. Choose a spool limit and Chromatory suggests the filaments and blends.</p><p>Export a 3MF for Bambu Studio or OrcaSlicer with filaments assigned and separate plates for the kit's parts. Snapmaker Orca and PrusaSlicer exports are also available.</p><p>Blend colours are estimates. Print the test chip to check them with your filaments.</p></div><figure class="media square"><video data-loop muted loop playsinline preload="none" poster="assets/v2-colour-print.jpg" aria-label="A painted kit converted to filaments and opened in Bambu Studio with separate plates">
+      <source src="assets/v2-colour-print.webm" type="video/webm" /><source src="assets/v2-colour-print.mp4" type="video/mp4" />
+    </video></figure></div>
+  <details class="detail"><summary>More painting and modelling tools</summary><ul class="tool-list">
+    <li>Repair meshes, fill enclosed cavities, and make holes for magnets or channels for wires.</li><li>Send a part to Blender and bring it back with its paint.</li><li>Add SVG decals and make printable masks for airbrushing.</li><li>Blend between painted areas and adjust their surface finishes.</li><li>Hide individual parts to exclude them from renders, prints and exports.</li><li>Recover unsaved work from project drafts.</li></ul></details>
+</div></section>
+
+<section class="chapter" id="tutorials"><div class="wrap">
+  <div class="section-head"><h2>Learn by following along</h2><p>Start with Getting Started to add your paints and set up a model. Each tutorial shows the steps in the app.</p></div>
+  <details class="tutorial-group" open><summary>Painting and planning <span>Three tutorials</span></summary><div class="lessons">      <div class="lesson">
+        <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-getting-started.jpg" src="assets/v2-tutorial-getting-started.mp4" aria-label="Tutorial: Getting Started"></video></div>
+        <h3>Getting Started<small data-length-of="v2-tutorial-getting-started">2:13</small></h3>
+        <p>Add your paints, make a project, load a model and put a light on it.</p>
+        <p class="by">Laura Bust, sculpt by Nerikson</p>
+      </div>      <div class="lesson" id="painting-tutorial">
+        <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-painting-areas.jpg" src="assets/v2-tutorial-painting-areas.mp4" aria-label="Tutorial: painting areas"></video></div>
+        <h3>Painting areas<small data-length-of="v2-tutorial-painting-areas">2:22</small></h3>
+        <p>Fill between the edges of the sculpt, then brush in the fine detail.</p>
+        <p class="by">Laura Bust, sculpt by Nerikson</p>
+      </div>      <div class="lesson">
+        <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-paint-by-numbers.jpg" src="assets/v2-tutorial-paint-by-numbers.mp4" aria-label="Tutorial: paint by numbers"></video></div>
+        <h3>Paint by numbers<small data-length-of="v2-tutorial-paint-by-numbers">1:43</small></h3>
+        <p>Make a numbered painting guide using paints you own.</p>
+        <p class="by">The Price of Magic, sculpt by Nerikson</p>
+      </div></div></details>
+  <details class="tutorial-group"><summary>Assembly and model preparation <span>Five tutorials</span></summary><div class="lessons">      <div class="lesson">
+        <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-joining-parts.jpg" src="assets/v2-tutorial-joining-parts.mp4" aria-label="Tutorial: joining parts"></video></div>
+        <h3>Joining parts<small data-length-of="v2-tutorial-joining-parts">1:52</small></h3>
+        <p>Align the parts of a kit and merge them into one model.</p>
+        <p class="by">Cthulhu kit</p>
+      </div>      <div class="lesson">
+        <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-make-solid.jpg" src="assets/v2-tutorial-make-solid.mp4" aria-label="Tutorial: Make solid"></video></div>
+        <h3>Make solid<small data-length-of="v2-tutorial-make-solid">1:39</small></h3>
+        <p>Turn a merged kit into one closed solid for the printer. It follows on from Joining parts.</p>
+        <p class="by">Cthulhu kit</p>
+      </div>      <div class="lesson">
+        <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-fill-cavities.jpg" src="assets/v2-tutorial-fill-cavities.mp4" aria-label="Tutorial: Fill cavities"></video></div>
+        <h3>Fill cavities<small data-length-of="v2-tutorial-fill-cavities">1:38</small></h3>
+        <p>Find the sealed pockets of air inside a model and fill the ones you pick.</p>
+        <p class="by">Jenny Barnes, sculpt by Loot Studios</p>
+      </div>      <div class="lesson">
+        <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-channels.jpg" src="assets/v2-tutorial-channels.mp4" aria-label="Tutorial: channels"></video></div>
+        <h3>Channels<small data-length-of="v2-tutorial-channels">1:55</small></h3>
+        <p>Make a channel for a wire, fibre optic or pin.</p>
+        <p class="by">First Stirring, sculpt by NS Miniatures</p>
+      </div>      <div class="lesson">
+        <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-scissor-cut.jpg" src="assets/v2-tutorial-scissor-cut.mp4" aria-label="Tutorial: scissor cut and the alignment pin"></video></div>
+        <h3>Scissor cut and the alignment pin<small data-length-of="v2-tutorial-scissor-cut">2:38</small></h3>
+        <p>Split a painted model and add a pin to align the printed pieces.</p>
+        <p class="by">Sereniel, sculpt by spiffcow</p>
+      </div></div></details>
+  <details class="trailers" id="trailers">
+  <summary>Watch the feature trailers <span>Five short demonstrations</span></summary><div class="trailer-body">
+
     <div class="films" role="group" aria-label="Choose a trailer">
       <button type="button" data-film="v2-trailer-studio" aria-pressed="true">The ray traced studio<small data-length-of="v2-trailer-studio">1:22</small></button>
       <button type="button" data-film="v2-trailer-numbers" aria-pressed="false">Paint by numbers<small data-length-of="v2-trailer-numbers">0:54</small></button>
@@ -246,249 +238,22 @@
       <video id="film" controls playsinline preload="none" poster="assets/v2-trailer-studio.jpg" src="assets/v2-trailer-studio.mp4" aria-label="Trailer: the ray traced studio"></video>
     </div>
   </div>
-</section>
+</details>
+</div></section>
 
-<section class="part" id="features">
-  <div class="wrap">
-    <h2>What it does</h2>
-
-    <div class="about">
-      <p>Chromatory is a paint studio for miniatures that runs on your PC. You load the STL of the mini you're about to paint and set lights round it, so you can see where the highlights and shadows fall. Then you paint the model on screen, area by area, and it tells you which of your own paints come closest to each colour.</p>
-      <p>You can also cut a model into parts for the printer and fit a kit's parts together, and the model keeps its paint through both.</p>
-    </div>
-
-    <div class="feat first">
-      <figure class="media">
-        <video data-loop muted loop playsinline preload="metadata" poster="assets/v2-lights.jpg" aria-label="A slider dragged in the Lights panel, the light sliding round an armoured miniature and its shadows swinging across the floor">
-          <source src="assets/v2-lights.webm" type="video/webm" />
-          <source src="assets/v2-lights.mp4" type="video/mp4" />
-        </video>
-      </figure>
-      <div class="words">
-        <h3>Lights you can move</h3>
-        <div>
-          <p>There are presets to start from, a zenithal for one, or a key light with a rim, and you can add lights of your own. Each one slides round the model and goes up over it or down under it, in whatever colour you give it.</p>
-          <p>The highlights and shadows move as the light does, so you find out where they land before any paint goes on. Cel shading and the value study in greys are lit by the same lights.</p>
-        </div>
-      </div>
-    </div>
-
-    <div class="feat">
-      <div>
-        <h3>Highlights that stay where you paint them</h3>
-        <p>On a painted mini the highlight doesn't follow you round the table. Press Lock highlights and they hold still while you turn the model, which is the view you want for NMM.</p>
-      </div>
-      <figure class="media">
-        <video data-loop muted loop playsinline preload="metadata" poster="assets/v2-locked-highlights.jpg" aria-label="A gold shield turning, the Lock highlights button pressed, then the shield turning again with its highlights held in place">
-          <source src="assets/v2-locked-highlights.webm" type="video/webm" />
-          <source src="assets/v2-locked-highlights.mp4" type="video/mp4" />
-        </video>
-      </figure>
-    </div>
-
-    <div class="feat">
-      <div>
-        <h3>Ray tracing if your card can do it</h3>
-        <p>Switch on Ray traced and the shadows go soft, and the flame in the clip lights the floor under it. It needs a graphics card that does ray tracing. On any other card the studio draws the same scene without it.</p>
-        <p>An area you set to glow throws its light on whatever stands near it, with ray tracing or without, so if you're painting OSL you can see how far the glow reaches.</p>
-      </div>
-      <figure class="media">
-        <video data-loop muted loop playsinline preload="metadata" poster="assets/v2-ray-traced.jpg" aria-label="A painted sorceress turning as ray tracing is switched on, the flame round her lighting the floor">
-          <source src="assets/v2-ray-traced.webm" type="video/webm" />
-          <source src="assets/v2-ray-traced.mp4" type="video/mp4" />
-        </video>
-      </figure>
-    </div>
-
-    <div class="feat">
-      <div>
-        <h3>Paint by numbers from your own shelf</h3>
-        <p>The lit model is split into patches by how much light falls on them, and each patch gets the number of a pot you own. Mixes come with their ratios. If nothing on your shelf is close to a patch, the patch is flagged and you can pick a paint or a mix for it yourself.</p>
-        <p>It does oils too, with piles to mix on the palette and an underpainting to go under them. When the key looks right, put it in the project's plan, and each area becomes a step you can tick off on your phone.</p>
-      </div>
-      <figure class="media">
-        <video data-loop muted loop playsinline preload="metadata" poster="assets/v2-paint-by-numbers.jpg" aria-label="A model turning, its surface split into numbered patches">
-          <source src="assets/v2-paint-by-numbers.webm" type="video/webm" />
-          <source src="assets/v2-paint-by-numbers.mp4" type="video/mp4" />
-        </video>
-      </figure>
-    </div>
-
-    <div class="feat">
-      <div>
-        <h3>A colour print for FDM</h3>
-        <p>If your printer takes several filaments, the lit model can be baked for it. The shading goes into each painted area, highlights and all, so a red cloak gets darker and lighter reds. You say how many spools the printer holds and it picks the colours to load, blending two where a shade falls in between.</p>
-        <p>The export is one 3MF. It opens in Bambu Studio or OrcaSlicer with the filaments already set and each part of a kit on its own plate, and there are exports for Snapmaker Orca and PrusaSlicer.</p>
-        <p>Blend colours are estimates until your printer has had a say, so print the small test chip first.</p>
-      </div>
-      <figure class="media">
-        <video data-loop muted loop playsinline preload="metadata" poster="assets/v2-colour-print.jpg" aria-label="A painted kit baked to six filaments, then open in Bambu Studio with a plate for each part">
-          <source src="assets/v2-colour-print.webm" type="video/webm" />
-          <source src="assets/v2-colour-print.mp4" type="video/mp4" />
-        </video>
-      </figure>
-    </div>
-
-    <div class="feat">
-      <div>
-        <h3>Cut it where you want the joint</h3>
-        <p>You click round the part, and between clicks the line follows the creases. The cut face can go straight across, or follow the inside of the part, which is the one to pick where a limb grows out of the body.</p>
-        <p>Paint you already put on stays on both pieces, and an alignment pin on the cut face lines the printed halves up when you glue them.</p>
-      </div>
-      <figure class="media">
-        <video data-loop muted loop playsinline preload="metadata" poster="assets/v2-cut.jpg" aria-label="A cut line drawn round a painted model's face, then the two pieces apart, both still painted">
-          <source src="assets/v2-cut.webm" type="video/webm" />
-          <source src="assets/v2-cut.mp4" type="video/mp4" />
-        </video>
-      </figure>
-    </div>
-
-    <div class="feat">
-      <div>
-        <h3>Kits that go together</h3>
-        <p>Click a face on one part and the face it fits on the other, and the first part moves into place. A kit's own pins and sockets pair up by themselves.</p>
-        <p>Once the parts are merged, Make solid fuses the overlaps and seals the voids inside without changing the surface you can see. It asks before going on if a piece can't be fused cleanly, and says which one.</p>
-        <p>A part you hide in the Parts list is left out of renders, prints and exports until you bring it back.</p>
-      </div>
-      <figure class="media">
-        <video data-loop muted loop playsinline preload="metadata" poster="assets/v2-seat.jpg" aria-label="A kit's torso seating on one arm, then the other arm seating on the torso, two clicks each time">
-          <source src="assets/v2-seat.webm" type="video/webm" />
-          <source src="assets/v2-seat.mp4" type="video/mp4" />
-        </video>
-      </figure>
-    </div>
-
-    <div class="feat phone">
-      <div>
-        <h3>Your phone at the desk</h3>
-        <p>Your phone pairs with the PC over your home network. After that it has the next step of your plan and the paints for it, your shelf with bottle counts, and your saved scenes.</p>
-        <p>You can watch the scene that's open on the PC, live, and turn it with a finger. The phone talks straight to your PC, so nothing leaves the house.</p>
-      </div>
-      <figure class="media">
-        <video data-loop muted loop playsinline preload="metadata" poster="assets/v2-phone.jpg" aria-label="A phone showing today's step, the paint list, and a live view of the scene">
-          <source src="assets/v2-phone.webm" type="video/webm" />
-          <source src="assets/v2-phone.mp4" type="video/mp4" />
-        </video>
-        <figcaption>On the phone: The Price of Magic, sculpt by Nerikson</figcaption>
-      </figure>
-    </div>
-
-    <div class="more">
-      <h3>Also in the app</h3>
-      <p>The clips don't cover everything.</p>
-      <ul>
-        <li>A paint shelf with bottle counts and a wishlist. Type your paints in, or import the whole shelf from a PaintRack export.</li>
-        <li>Give it a colour or a photo and it finds the closest paint on that shelf, or a mix of two with the ratio.</li>
-        <li>You can paint straight on the model. The fill stops at the sculpt's edges, and the brush works finer than the triangles the model is made of.</li>
-        <li>A painted area can be matte, satin, gloss, metal, gem, translucent, or smoke lit from inside, and two areas can blend into each other with a gradient.</li>
-        <li>Four looks for the picture: realistic, cel shaded with an ink line, a value study in greys, and vibrant colour.</li>
-        <li>Palettes of paints, and colour schemes you can put on one model after another.</li>
-        <li>There are tools to repair a mesh, fill the sealed pockets of air inside a model, cut channels for a wire or a pin, and bore holes for magnets.</li>
-        <li>Any part can go to Blender and come back with its paint.</li>
-        <li>Decals from an SVG, and printable masks for the airbrush.</li>
-        <li>Every project has a plan, notes and photos, and work you didn't save is kept as a draft.</li>
-        <li>There's an AI painting coach too, if you'd use one. It runs on an AI model on your own PC or through your own account with an AI provider, and everything else works with it switched off.</li>
-      </ul>
-    </div>
+<section class="chapter" id="get"><div class="wrap two">
+  <div><p class="eyebrow">Chromatory 2 for Windows</p><h2>Try it with your next miniature</h2>
+    <p>The free trial lets you work on one project. The full app is $19.99 as a one-time purchase.</p>
+    <div class="store"><h3>Microsoft Store</h3><p>Install the trial and get updates through the Store. Buying the full app removes the one-project limit.</p><a class="ms-badge" href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener"><img src="assets/ms-store-badge.svg" width="183" height="50" alt="Download from the Microsoft Store" /></a></div>
+    <div class="store"><h3>itch.io</h3><p>Download the Windows demo or full installer. If you own version 1 on itch.io, version 2 is a free update there.</p><a class="btn" href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">Get it on itch.io</a></div>
+    <p class="after">Purchases are separate: buying from one store does not give you a licence in the other.</p>
   </div>
-</section>
-
-<!-- TUTORIALS: a tutorial is listed only once its video exists (scripts/promo/site_videos.py makes the files
-     and writes the lengths). -->
-<section class="part" id="tutorials">
-  <div class="wrap">
-    <h2>Tutorials</h2>
-    <p class="note">Recorded in the app itself, with the waiting cut down. Getting Started is the one to watch first.</p>
-    <div class="lessons">
-      <div class="lesson big">
-        <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-getting-started.jpg" src="assets/v2-tutorial-getting-started.mp4" aria-label="Tutorial: Getting Started"></video></div>
-        <h3>Getting Started<small data-length-of="v2-tutorial-getting-started">2:13</small></h3>
-        <p>Add your paints, make a project, load a model and put a light on it.</p>
-        <p class="by">Laura Bust, sculpt by Nerikson</p>
-      </div>
-      <div class="lesson big">
-        <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-painting-areas.jpg" src="assets/v2-tutorial-painting-areas.mp4" aria-label="Tutorial: painting areas"></video></div>
-        <h3>Painting areas<small data-length-of="v2-tutorial-painting-areas">2:22</small></h3>
-        <p>Fill between the edges of the sculpt, then brush in the fine detail.</p>
-        <p class="by">Laura Bust, sculpt by Nerikson</p>
-      </div>
-      <div class="lesson">
-        <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-paint-by-numbers.jpg" src="assets/v2-tutorial-paint-by-numbers.mp4" aria-label="Tutorial: paint by numbers"></video></div>
-        <h3>Paint by numbers<small data-length-of="v2-tutorial-paint-by-numbers">1:43</small></h3>
-        <p>Turn a lit, painted model into numbered patches and a key that uses the paints on your shelf.</p>
-        <p class="by">The Price of Magic, sculpt by Nerikson</p>
-      </div>
-      <div class="lesson">
-        <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-joining-parts.jpg" src="assets/v2-tutorial-joining-parts.mp4" aria-label="Tutorial: joining parts"></video></div>
-        <h3>Joining parts<small data-length-of="v2-tutorial-joining-parts">1:52</small></h3>
-        <p>Seat the parts of a kit by their faces and merge them.</p>
-        <p class="by">Cthulhu kit</p>
-      </div>
-      <div class="lesson">
-        <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-make-solid.jpg" src="assets/v2-tutorial-make-solid.mp4" aria-label="Tutorial: Make solid"></video></div>
-        <h3>Make solid<small data-length-of="v2-tutorial-make-solid">1:39</small></h3>
-        <p>Turn a merged kit into one closed solid for the printer. It follows on from Joining parts.</p>
-        <p class="by">Cthulhu kit</p>
-      </div>
-      <div class="lesson">
-        <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-fill-cavities.jpg" src="assets/v2-tutorial-fill-cavities.mp4" aria-label="Tutorial: Fill cavities"></video></div>
-        <h3>Fill cavities<small data-length-of="v2-tutorial-fill-cavities">1:38</small></h3>
-        <p>Find the sealed pockets of air inside a model and fill the ones you pick.</p>
-        <p class="by">Jenny Barnes, sculpt by Loot Studios</p>
-      </div>
-      <div class="lesson">
-        <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-channels.jpg" src="assets/v2-tutorial-channels.mp4" aria-label="Tutorial: channels"></video></div>
-        <h3>Channels<small data-length-of="v2-tutorial-channels">1:55</small></h3>
-        <p>Route a hole through a part for a wire, a fibre or a pin, then carve it.</p>
-        <p class="by">First Stirring, sculpt by NS Miniatures</p>
-      </div>
-      <div class="lesson">
-        <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-scissor-cut.jpg" src="assets/v2-tutorial-scissor-cut.mp4" aria-label="Tutorial: scissor cut and the alignment pin"></video></div>
-        <h3>Scissor cut and the alignment pin<small data-length-of="v2-tutorial-scissor-cut">2:38</small></h3>
-        <p>Cut a painted sculpt along a line you click out, and give it an alignment pin.</p>
-        <p class="by">Sereniel, sculpt by spiffcow</p>
-      </div>
-    </div>
+  <div><h2>Your library stays on your PC</h2><p>Your models, paints and projects are stored locally. You do not need a Chromatory account. The phone companion connects directly to your PC over your home network.</p>
+    <div class="privacy-note"><h3>Optional AI assistance</h3><p>There is an AI painting assistant if you want help with a project. Connect a local model or your own AI provider account. Cloud providers receive the information you send to them; the painting and modelling tools work without AI.</p><p>The <a href="privacy.html">privacy page</a> explains the app's online connections.</p></div>
+    <div class="privacy-note"><h3>Free browser tools</h3><p>The <a href="https://spiffcow.github.io/chromatory-light-studio/" target="_blank" rel="noopener">Light Studio</a> and <a href="https://spiffcow.github.io/chromatory-light-studio/assembly/" target="_blank" rel="noopener">Assembly Workbench</a> remain available free in your browser. New features are developed for the desktop app.</p></div>
   </div>
-</section>
-
-<section class="part">
-  <div class="wrap two">
-    <div id="get">
-      <h2>Where to get it</h2>
-
-      <div class="store">
-        <h3>Microsoft Store</h3>
-        <p>For Windows, and the quickest way in. It installs in a click and the Store keeps it up to date. Start with the free trial, and when you buy it the one project limit comes off at once, no restart needed.</p>
-        <a class="ms-badge" href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener"><img src="assets/ms-store-badge.svg" width="183" height="50" alt="Download from the Microsoft Store" /></a>
-      </div>
-      <div class="store">
-        <h3>itch.io</h3>
-        <p>For Windows too, as an installer you download and run. Start with the free demo, which has the same limit, and when you buy it, install the full version over the top. If you bought version 1, your free update is here.</p>
-        <a class="btn" href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">Get it on itch.io</a>
-      </div>
-      <p class="note after">It's the same app at the same price in both, $19.99 once. A purchase in one store doesn't carry over to the other.</p>
-    </div>
-
-    <div>
-      <h2>It all stays on your PC</h2>
-      <p class="note">No account, no uploads. Your library is a folder on your machine.</p>
-      <p class="note">The <a href="privacy.html">privacy page</a> lists the few times the app goes online and why.</p>
-
-      <div class="store">
-        <h3>Files it opens</h3>
-        <p>STL, OBJ and 3MF. An OBJ with colours, or a 3MF painted in a slicer, comes in with them.</p>
-      </div>
-      <div class="store">
-        <h3>The free browser tools</h3>
-        <p>The <a href="https://spiffcow.github.io/chromatory-light-studio/" target="_blank" rel="noopener">Light Studio</a> and the
-          <a href="https://spiffcow.github.io/chromatory-light-studio/assembly/" target="_blank" rel="noopener">Assembly Workbench</a>
-          are staying up and staying free. New features go into the desktop app.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
+</div></section>
+</main>
 <footer>
   <div class="wrap">
     <div>
@@ -512,6 +277,17 @@
 
 <script>
   document.getElementById('yr').textContent = new Date().getFullYear();
+  const revealAnchor = (hash = location.hash) => {
+    const target = document.getElementById(hash.slice(1));
+    if (!target) return;
+    let parent = target.parentElement;
+    while (parent) { if (parent.tagName === 'DETAILS') parent.open = true; parent = parent.parentElement; }
+  };
+  window.addEventListener('hashchange', () => revealAnchor());
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', () => revealAnchor(link.hash));
+  });
+  revealAnchor();
 
   // The section loops play only while they are on screen, and not at all for a visitor who asked
   // their system for less motion (they get the player's controls instead). A loop's poster is its last
@@ -548,6 +324,11 @@
     // starting one stops the others
     v.addEventListener('play', () => talkies.forEach(o => { if (o !== v) o.pause(); }));
   });
+
+  // Closing a group stops its videos, including a tutorial with sound.
+  document.querySelectorAll('details').forEach(group => group.addEventListener('toggle', () => {
+    if (!group.open) group.querySelectorAll('video').forEach(video => video.pause());
+  }));
 
   // One player for the trailers. A press on a trailer's name loads it and starts it: the press is the
   // visitor asking. Nothing plays before that.
