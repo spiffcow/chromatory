@@ -140,7 +140,12 @@
   .feat.first .media video{aspect-ratio:16/9}
   .feat.first .words{display:grid;grid-template-columns:5fr 7fr;gap:48px;margin-top:24px}
   .feat.first .words p{max-width:58ch}
-  .feat:last-of-type{padding-bottom:0}
+  .about{max-width:70ch;margin-bottom:46px}
+  .about p{font-size:17.5px}
+  .more{border-top:1px solid var(--rule);padding-top:46px}
+  .more h3{font-size:23px;margin-bottom:12px}
+  .more ul{columns:2;column-gap:48px;margin:20px 0 0;padding-left:20px}
+  .more li{break-inside:avoid;margin-bottom:11px}
   .feat.phone .media{max-width:330px;margin:0 auto}
   .feat.phone .media video{aspect-ratio:600/992;border:0;background:none}
   .feat.phone figcaption{text-align:center}
@@ -148,6 +153,9 @@
     .feat{grid-template-columns:1fr;gap:20px;padding:34px 0}
     .feat.first .words{grid-template-columns:1fr;gap:0;margin-top:18px}
     .feat.phone .media{max-width:260px}
+    .about{margin-bottom:30px}
+    .more{padding-top:34px}
+    .more ul{columns:1}
   }
 
   /* tutorials: the two to start with are bigger */
@@ -228,7 +236,7 @@
   <div class="wrap">
     <h2>Trailers</h2>
     <div class="films" role="group" aria-label="Choose a trailer">
-      <button type="button" data-film="v2-trailer-studio" aria-pressed="true">The ray traced studio<small data-length-of="v2-trailer-studio">1:24</small></button>
+      <button type="button" data-film="v2-trailer-studio" aria-pressed="true">The ray traced studio<small data-length-of="v2-trailer-studio">1:22</small></button>
       <button type="button" data-film="v2-trailer-numbers" aria-pressed="false">Paint by numbers<small data-length-of="v2-trailer-numbers">0:54</small></button>
       <button type="button" data-film="v2-trailer-assembly" aria-pressed="false">Assembly<small data-length-of="v2-trailer-assembly">1:20</small></button>
       <button type="button" data-film="v2-trailer-phone" aria-pressed="false">The phone<small data-length-of="v2-trailer-phone">0:53</small></button>
@@ -244,18 +252,23 @@
   <div class="wrap">
     <h2>What it does</h2>
 
+    <div class="about">
+      <p>Chromatory is a paint studio for miniatures that runs on your PC. You load the STL of the mini you're about to paint and set lights round it, so you can see where the highlights and shadows fall. Then you paint the model on screen, area by area, and it tells you which of your own paints come closest to each colour.</p>
+      <p>You can also cut a model into parts for the printer and fit a kit's parts together, and the model keeps its paint through both.</p>
+    </div>
+
     <div class="feat first">
       <figure class="media">
-        <video data-loop muted loop playsinline preload="metadata" poster="assets/v2-ray-traced.jpg" aria-label="The Price of Magic turning as ray tracing is switched on">
-          <source src="assets/v2-ray-traced.webm" type="video/webm" />
-          <source src="assets/v2-ray-traced.mp4" type="video/mp4" />
+        <video data-loop muted loop playsinline preload="metadata" poster="assets/v2-lights.jpg" aria-label="A slider dragged in the Lights panel, the light sliding round an armoured miniature and its shadows swinging across the floor">
+          <source src="assets/v2-lights.webm" type="video/webm" />
+          <source src="assets/v2-lights.mp4" type="video/mp4" />
         </video>
       </figure>
       <div class="words">
-        <h3>Ray traced lighting</h3>
+        <h3>Lights you can move</h3>
         <div>
-          <p>Switch it on and the flame lights the floor under her, and the shadows go soft.</p>
-          <p>Any area you set to glow lights whatever stands near it, so with OSL you can see how far the glow reaches. It works under every look in the studio. A cel shaded scheme or a value study gets the same lights.</p>
+          <p>There are presets to start from, a zenithal for one, or a key light with a rim, and you can add lights of your own. Each one slides round the model and goes up over it or down under it, in whatever colour you give it.</p>
+          <p>The highlights and shadows move as the light does, so you find out where they land before any paint goes on. Cel shading and the value study in greys are lit by the same lights.</p>
         </div>
       </div>
     </div>
@@ -263,12 +276,26 @@
     <div class="feat">
       <div>
         <h3>Highlights that stay where you paint them</h3>
-        <p>On a painted mini the highlight doesn't follow you round the table. Lock the highlights and they hold still while you turn the model, which is the view you want for NMM.</p>
+        <p>On a painted mini the highlight doesn't follow you round the table. Press Lock highlights and they hold still while you turn the model, which is the view you want for NMM.</p>
       </div>
       <figure class="media">
-        <video data-loop muted loop playsinline preload="metadata" poster="assets/v2-locked-highlights.jpg" aria-label="A gold shield turning with its highlights locked in place">
+        <video data-loop muted loop playsinline preload="metadata" poster="assets/v2-locked-highlights.jpg" aria-label="A gold shield turning, the Lock highlights button pressed, then the shield turning again with its highlights held in place">
           <source src="assets/v2-locked-highlights.webm" type="video/webm" />
           <source src="assets/v2-locked-highlights.mp4" type="video/mp4" />
+        </video>
+      </figure>
+    </div>
+
+    <div class="feat">
+      <div>
+        <h3>Ray tracing if your card can do it</h3>
+        <p>Switch on Ray traced and the shadows go soft, and the flame in the clip lights the floor under it. It needs a graphics card that does ray tracing. On any other card the studio draws the same scene without it.</p>
+        <p>An area you set to glow throws its light on whatever stands near it, with ray tracing or without, so if you're painting OSL you can see how far the glow reaches.</p>
+      </div>
+      <figure class="media">
+        <video data-loop muted loop playsinline preload="metadata" poster="assets/v2-ray-traced.jpg" aria-label="A painted sorceress turning as ray tracing is switched on, the flame round her lighting the floor">
+          <source src="assets/v2-ray-traced.webm" type="video/webm" />
+          <source src="assets/v2-ray-traced.mp4" type="video/mp4" />
         </video>
       </figure>
     </div>
@@ -324,7 +351,7 @@
         <p>A part you hide in the Parts list is left out of renders, prints and exports until you bring it back.</p>
       </div>
       <figure class="media">
-        <video data-loop muted loop playsinline preload="metadata" poster="assets/v2-seat.jpg" aria-label="Two clicks on two parts of a kit, and one part moves to seat on the other">
+        <video data-loop muted loop playsinline preload="metadata" poster="assets/v2-seat.jpg" aria-label="A kit's torso seating on one arm, then the other arm seating on the torso, two clicks each time">
           <source src="assets/v2-seat.webm" type="video/webm" />
           <source src="assets/v2-seat.mp4" type="video/mp4" />
         </video>
@@ -345,6 +372,24 @@
         <figcaption>On the phone: The Price of Magic, sculpt by Nerikson</figcaption>
       </figure>
     </div>
+
+    <div class="more">
+      <h3>Also in the app</h3>
+      <p>The clips don't cover everything.</p>
+      <ul>
+        <li>A paint shelf with bottle counts and a wishlist. Type your paints in, or import the whole shelf from a PaintRack export.</li>
+        <li>Give it a colour or a photo and it finds the closest paint on that shelf, or a mix of two with the ratio.</li>
+        <li>You can paint straight on the model. The fill stops at the sculpt's edges, and the brush works finer than the triangles the model is made of.</li>
+        <li>A painted area can be matte, satin, gloss, metal, gem, translucent, or smoke lit from inside, and two areas can blend into each other with a gradient.</li>
+        <li>Four looks for the picture: realistic, cel shaded with an ink line, a value study in greys, and vibrant colour.</li>
+        <li>Palettes of paints, and colour schemes you can put on one model after another.</li>
+        <li>There are tools to repair a mesh, fill the sealed pockets of air inside a model, cut channels for a wire or a pin, and bore holes for magnets.</li>
+        <li>Any part can go to Blender and come back with its paint.</li>
+        <li>Decals from an SVG, and printable masks for the airbrush.</li>
+        <li>Every project has a plan, notes and photos, and work you didn't save is kept as a draft.</li>
+        <li>There's an AI painting coach too, if you'd use one. It runs on an AI model on your own PC or through your own account with an AI provider, and everything else works with it switched off.</li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -363,7 +408,7 @@
       </div>
       <div class="lesson big">
         <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-painting-areas.jpg" src="assets/v2-tutorial-painting-areas.mp4" aria-label="Tutorial: painting areas"></video></div>
-        <h3>Painting areas<small data-length-of="v2-tutorial-painting-areas">2:25</small></h3>
+        <h3>Painting areas<small data-length-of="v2-tutorial-painting-areas">2:22</small></h3>
         <p>Fill between the edges of the sculpt, then brush in the fine detail.</p>
         <p class="by">Laura Bust, sculpt by Nerikson</p>
       </div>
