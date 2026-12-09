@@ -4,59 +4,70 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Privacy · Chromatory</title>
-<meta name="description" content="What Chromatory does with your data: it stays on your PC. The short list of times the app talks to the internet, and why." />
+<meta name="description" content="What Chromatory does with your data. It stays on your PC, and this page lists the few times the app goes online and why." />
 <link rel="canonical" href="https://chromatory.com/privacy.html" />
 <link rel="icon" href="assets/chromatory-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
 <style>
-  :root { --bg:#0b0d0f; --card:#14181c; --text:#e8ebee; --muted:#9aa4ae; --accent:#e6317f; --teal:#35c4b5; }
+  :root { --bg:#0b0d0f; --rule:#252b31; --ink:#f1ece3; --text:#c9d1d8; --dim:#8696a2; --teal:#3be4e7; }
   * { box-sizing:border-box }
-  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 "Segoe UI", system-ui, -apple-system, sans-serif; }
-  .wrap { max-width:72ch; margin:0 auto; padding:48px 22px 80px; }
-  a { color:var(--teal); }
-  h1 { font-size:clamp(28px,4vw,40px); margin:0 0 6px; }
-  h2 { font-size:20px; margin:34px 0 10px; }
-  .brand { display:flex; align-items:center; gap:12px; text-decoration:none; color:var(--text); font-weight:600; margin-bottom:36px; }
-  .brand img { width:36px; height:36px; }
-  .lede { color:var(--muted); font-size:18px; margin:0 0 28px; }
-  .card { background:var(--card); border-radius:14px; padding:18px 22px; margin:14px 0; }
-  ul { padding-left:20px; } li { margin:6px 0; }
-  .muted { color:var(--muted); font-size:14px; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16.5px/1.62 Inter, "Segoe UI", system-ui, -apple-system, sans-serif; }
+  .wrap { max-width:70ch; margin:0 auto; padding:40px 24px 80px; }
+  a { color:var(--teal); text-decoration:none }
+  a:hover { text-decoration:underline }
+  a:focus-visible { outline:2px solid var(--teal); outline-offset:3px }
+  h1, h2 { font-family:Poppins, Inter, sans-serif; color:var(--ink); font-weight:600; line-height:1.2; }
+  h1 { font-size:clamp(28px,4vw,38px); margin:0 0 14px; }
+  h2 { font-size:20px; margin:0 0 12px; padding-top:30px; border-top:1px solid var(--rule); }
+  section { margin-top:34px }
+  .brand { display:inline-flex; align-items:center; gap:10px; color:var(--ink); font-family:Poppins, sans-serif; font-weight:600; letter-spacing:.14em; font-size:14.5px; margin-bottom:40px; }
+  .brand img { width:28px; height:28px; }
+  .lede { font-size:18px; margin:0; }
+  ul { padding-left:20px; margin:0 } li { margin:10px 0; }
+  b { color:var(--ink); font-weight:600 }
+  .dim { color:var(--dim); font-size:14px; margin-top:40px }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" /> Chromatory</a>
+  <a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" /> CHROMATORY</a>
 
   <h1>Privacy</h1>
-  <p class="lede">Chromatory runs on your PC. Your models, your paint library, your projects and your photos stay there. There is no account, no sign-in and no telemetry.</p>
+  <p class="lede">Chromatory runs on your PC. Your models, your paint library, your projects and your photos stay there. There is no account to sign in to, and no telemetry.</p>
 
-  <h2>What stays on your computer</h2>
-  <div class="card">
+  <section>
+    <h2>What stays on your computer</h2>
     <ul>
       <li>Every model file you load, every render, every project, painting log and photo.</li>
       <li>Your paint inventory and colour matches.</li>
-      <li>Usage traces the app writes for its own support bundle. They never leave your PC unless you export a support bundle yourself and choose to send it.</li>
+      <li>The activity log the app keeps for its support bundle. It only leaves your PC if you export a bundle yourself and choose to send it.</li>
     </ul>
-  </div>
+  </section>
 
-  <h2>When the app talks to the internet</h2>
-  <div class="card">
+  <section>
+    <h2>When the app talks to the internet</h2>
     <ul>
-      <li><b>Update check.</b> At most once every twelve hours the app asks itch.io whether a newer version exists. The request carries the app's name and channel, nothing about you. You can switch it off in the app and it then never runs.</li>
-      <li><b>Cloud AI, only if you set it up.</b> Chromatory can use an AI provider you configure with your own key or your own subscription. When you ask it a question, that question and the photos or colours you attach go to the provider you chose, under that provider's privacy terms. Nothing is sent until you ask, and a local model on your own machine is supported instead.</li>
-      <li><b>Your own phone.</b> Pairing a phone happens on your home network with a short-lived code shown on your screen. Chromatory does not relay anything through a server; the phone talks directly to your PC.</li>
+      <li><b>Update check.</b> The version from itch.io asks itch.io whether there is a newer one, at most once every twelve hours. The request carries the app's name and channel and nothing about you. You can switch the check off in the app. The Microsoft Store version doesn't check at all, because the Store keeps it up to date.</li>
+      <li><b>Cloud AI, only if you set it up.</b> Chromatory can use an AI provider with your own key or your own subscription. When you ask it something, your question and any photos or colours you attach go to that provider, under its privacy terms. Nothing is sent until you ask. You can use a local model on your own machine instead.</li>
+      <li><b>Software you ask for.</b> When you press the button for it, Chromatory downloads Blender from the Blender Foundation's servers, or Ollama (for AI models that run on your own machine) from its release page, and checks each download against its published checksum.</li>
+      <li><b>The Microsoft Store version.</b> It asks Windows whether you own the app or are on its free trial. That stays between the app, Windows and the Store, and never comes to us.</li>
+      <li><b>Your own phone.</b> Pairing a phone happens on your home network with a short-lived code shown on your screen. The phone talks directly to your PC, with no server in between.</li>
     </ul>
-  </div>
+  </section>
 
-  <h2>What we collect</h2>
-  <div class="card">
-    <p style="margin:0">Nothing. Chromatory has no servers of its own and no analytics. Purchases are handled by the store you bought it from under that store's terms.</p>
-  </div>
+  <section>
+    <h2>What we collect</h2>
+    <p>From the app, nothing. Chromatory has no servers of its own and no analytics in the app. Purchases are handled by the store you bought it from, under that store's terms.</p>
+  </section>
 
-  <h2>Questions</h2>
-  <p>Ask on the <a href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">Chromatory page on itch.io</a>.</p>
+  <section>
+    <h2>Questions</h2>
+    <p>Write to <a href="mailto:support@chromatory.com">support@chromatory.com</a>, or ask on the <a href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">Chromatory page on itch.io</a> or the <a href="https://discord.gg/UExX6gPhwM" target="_blank" rel="noopener">Chromatory Discord</a>. The Report a problem page in the app lists the same places.</p>
+  </section>
 
-  <p class="muted">Last updated 2 September 2026.</p>
+  <p class="dim">Last updated 8 December 2026.</p>
 </div>
 </body>
 </html>
