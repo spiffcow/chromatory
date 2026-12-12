@@ -183,6 +183,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,video:focus-visible {
   color:var(--dim);
   margin-top:14px;
 }
+.price .sale {
+  color:var(--ink);
+  font-weight:600;
+}
 .shot img {
   width:100%;
   border-radius:4px;
