@@ -33,6 +33,38 @@ function playVideo(video) {
   video.play().catch(() => {});
 }
 
+function showOpenVideo(video, button) {
+  const link = document.createElement('a');
+  link.className = 'video-expand';
+  link.href = video.src;
+  link.target = '_blank';
+  link.rel = 'noopener';
+  link.textContent = 'Open video';
+  if (button) {
+    button.replaceWith(link);
+    link.focus();
+  } else {
+    video.parentElement.after(link);
+  }
+}
+
+function addFullscreenControl(video) {
+  if (!document.fullscreenEnabled || !video.requestFullscreen) {
+    showOpenVideo(video);
+    return;
+  }
+
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'video-expand';
+  button.textContent = 'Full screen';
+  button.addEventListener('click', () => {
+    video.requestFullscreen().catch(() => showOpenVideo(video, button));
+    playVideo(video);
+  });
+  video.parentElement.after(button);
+}
+
 // Keep the poster visible until playback is requested.
 for (const video of lessonsAndTrailer) {
   const button = document.createElement('button');
@@ -43,6 +75,7 @@ for (const video of lessonsAndTrailer) {
   button.addEventListener('click', () => playVideo(video));
   video.parentElement.appendChild(button);
   video.controls = false;
+  addFullscreenControl(video);
   video.addEventListener('play', () => {
     for (const other of lessonsAndTrailer) {
       if (other !== video) other.pause();
@@ -60,6 +93,8 @@ if (trailer) {
     const asset = 'assets/' + choice.dataset.film;
     trailer.poster = asset + '.jpg';
     trailer.src = asset + '.mp4';
+    const openLink = trailer.parentElement.nextElementSibling;
+    if (openLink?.matches('a.video-expand')) openLink.href = trailer.src;
     const label = 'Trailer: ' + choice.firstChild.textContent.trim();
     trailer.setAttribute('aria-label', label);
     trailer.parentElement.querySelector('.play')?.setAttribute('aria-label', 'Play. ' + label);

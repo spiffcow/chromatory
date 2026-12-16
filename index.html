@@ -4,10 +4,10 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Chromatory · a paint studio for miniature painters</title>
-<meta name="description" content="Try colour schemes and lighting on your 3D miniatures, match colours to paints you own, and follow a painting plan on your phone. Chromatory for Windows, free to try." />
+<meta name="description" content="Try colour schemes and lighting on your 3D miniatures and match the colours to paints you own. Then cut, join and engrave the model for printing. Chromatory for Windows, free to try." />
 <link rel="canonical" href="https://chromatory.com/" />
 <meta property="og:title" content="Chromatory · a paint studio for miniature painters" />
-<meta property="og:description" content="Try colour schemes and lighting on your 3D miniatures, match colours to paints you own, and follow a painting plan on your phone. Chromatory for Windows, free to try." />
+<meta property="og:description" content="Try colour schemes and lighting on your 3D miniatures and match the colours to paints you own. Then cut, join and engrave the model for printing. Chromatory for Windows, free to try." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://chromatory.com/" />
 <meta property="og:site_name" content="Chromatory" />
@@ -15,7 +15,7 @@
 <meta property="og:image:alt" content="The Price of Magic, sculpt by Nerikson, lit and ray traced in Chromatory" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Chromatory · a paint studio for miniature painters" />
-<meta name="twitter:description" content="Try colour schemes and lighting on your 3D miniatures, match colours to paints you own, and follow a painting plan on your phone. Chromatory for Windows, free to try." />
+<meta name="twitter:description" content="Try colour schemes and lighting on your 3D miniatures and match the colours to paints you own. Then cut, join and engrave the model for printing. Chromatory for Windows, free to try." />
 <meta name="twitter:image" content="https://chromatory.com/assets/v2-hero.jpg" />
 <meta name="theme-color" content="#0b0d0f" />
 <link rel="icon" href="assets/chromatory-icon.png" />
@@ -25,7 +25,7 @@
   "@type": "SoftwareApplication",
   "name": "Chromatory",
   "url": "https://chromatory.com/",
-  "description": "Try colour schemes and lighting on your 3D miniatures, match colours to paints you own, and follow a painting plan on your phone. Chromatory for Windows, free to try.",
+  "description": "Try colour schemes and lighting on your 3D miniatures and match the colours to paints you own. Then cut, join and engrave the model for printing. Chromatory for Windows, free to try.",
   "applicationCategory": "DesignApplication",
   "operatingSystem": "Windows",
   "softwareVersion": "2.0.3",
@@ -60,8 +60,9 @@
   <div><p class="eyebrow">Chromatory 2 · For Windows</p>
     <h1>A painting studio for miniatures</h1>
     <p class="lead">Plan a paint scheme on your 3D model, find the paints to use, and keep the reference beside you while you paint.</p>
+    <p class="lead-also">You can also cut a model into parts for printing, or join the pieces of a kit into one model.</p>
     <div class="cta"><a class="ms-badge" href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener"><img src="assets/ms-store-badge.svg" width="183" height="50" alt="Download from the Microsoft Store" /></a><a class="btn" href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">Get it on itch.io</a>
-</div><p class="price"><span class="sale">50% off until January 1.</span> $9.99 once, then back to $19.99. Free to try with one project.</p>
+</div><p class="price"><span class="sale">50% off until January 1.</span> $9.99 instead of $19.99, paid once. Free to try with one project.</p>
   </div>
   <figure class="shot"><img src="assets/v2-hero.jpg" width="1200" height="675" alt="The Price of Magic miniature with purple robes and magenta light from a ring of flame" /><figcaption>A lighting study in Chromatory. The Price of Magic, sculpt by Nerikson.</figcaption>
 </figure>
@@ -96,11 +97,23 @@
 </div>
 </section>
 <section class="chapter" id="printing">
-<div class="wrap model-prep">
-<div><h2>Prepare models for 3D printing</h2><p>Use the assembly workbench to split models or fit kits together. Cuts and joins preserve the paint you have already applied.</p><ul><li>Add alignment pins to line up printed pieces.</li><li>Merge parts and repair the mesh before slicing.</li><li>Make channels for wires and holes for magnets.</li><li>Export colour and shading for a printer with several filaments.</li></ul><a href="tutorials.html#assembly">Explore the model preparation tutorials</a>
+<div class="wrap">
+<div class="prep-head"><h2>Cut and join models for printing</h2><p>These tools work on a bare model or on one you have painted in the app. A painted model keeps its colours through every cut and join.</p>
 </div>
-<figure class="media"><video data-loop muted loop playsinline preload="none" poster="assets/v2-seat.jpg" aria-label="Both arms of a Cthulhu kit fitted to its torso"><source src="assets/v2-seat.webm" type="video/webm" /><source src="assets/v2-seat.mp4" type="video/mp4" /></video><figcaption>Fitting the arms of the Cthulhu kit in the workbench.</figcaption>
-</figure>
+<div class="prep-grid">
+  <article class="prep" id="cut"><h3>Cut a model into parts</h3>
+<figure class="media"><video data-loop muted loop playsinline preload="none" poster="assets/v2-cut.jpg" aria-label="The head of a painted miniature cut from the body, with an alignment pin on the cut face"><source src="assets/v2-cut.webm" type="video/webm" /><source src="assets/v2-cut.mp4" type="video/mp4" /></video><figcaption>Sereniel, sculpt by spiffcow.</figcaption>
+</figure><p>Draw the cut line on the model and it splits there. Add an alignment pin and the printed pieces line up when you glue them.</p><a class="text-link" href="tutorials.html#scissor-cut">Watch the cutting tutorial</a>
+</article>
+  <article class="prep" id="join"><h3>Join the parts of a kit</h3>
+<figure class="media"><video data-loop muted loop playsinline preload="none" poster="assets/v2-seat.jpg" aria-label="Both arms of a Cthulhu kit fitted to its torso"><source src="assets/v2-seat.webm" type="video/webm" /><source src="assets/v2-seat.mp4" type="video/mp4" /></video><figcaption>Fitting the arms of the Cthulhu kit.</figcaption>
+</figure><p>Bring in the parts and put them roughly in place. The Snap it button seats each part against its neighbour. Join them into one model if you want to print it in one piece.</p><a class="text-link" href="tutorials.html#joining-parts">Watch the joining tutorial</a>
+</article>
+  <article class="prep" id="decals"><h3>Engrave or emboss a design</h3>
+<figure class="media"><video data-loop muted loop playsinline preload="none" poster="assets/v2-decal.jpg" aria-label="A compass star laid on a shield, turned and sized, then engraved into the surface"><source src="assets/v2-decal.webm" type="video/webm" /><source src="assets/v2-decal.mp4" type="video/mp4" /></video><figcaption>Landy, sculpt by Irnkman.</figcaption>
+</figure><p>Lay an SVG on the surface, then turn and size it where it sits. Engrave cuts it into the part and Emboss raises it, so it prints with the model.</p>
+</article>
+</div><p class="section-link">You can also repair a mesh before slicing and make channels for wires or holes for magnets. If your printer takes several filaments, you can export the colour and shading for it. <a href="tutorials.html#assembly">Explore the model preparation tutorials.</a></p>
 </div>
 </section>
 <section class="chapter" id="get">
@@ -129,7 +142,7 @@
   <div class="wrap">
     <div>
       <a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a>
-      <p class="credits">&copy; <span id="yr"></span> Chromatory. <span data-credits>Miniatures shown, with thanks to their sculptors: The Price of Magic and Laura Bust by Nerikson, Lord Celestian Prime and Celestial Champion by Rescale Miniatures, Sereniel by spiffcow, First Stirring by NS Miniatures, Jenny Barnes by Loot Studios.</span></p>
+      <p class="credits">&copy; <span id="yr"></span> Chromatory. <span data-credits>Miniatures shown, with thanks to their sculptors: The Price of Magic and Laura Bust by Nerikson, Lord Celestian Prime and Celestial Champion by Rescale Miniatures, Sereniel by spiffcow, Landy by Irnkman, First Stirring by NS Miniatures, Jenny Barnes by Loot Studios.</span></p>
     </div>
     <div class="links">
       <!-- two groups, so a narrow screen breaks the row between them and not before the last link -->
