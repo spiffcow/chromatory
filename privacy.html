@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Privacy · Chromatory</title>
-<meta name="description" content="What Chromatory does with your data. It stays on your PC, and this page lists the few times the app goes online and why." />
+<meta name="description" content="What Chromatory and re-Support do with your data. It is kept on your PC, and this page lists when they go online, what is sent and why." />
 <link rel="canonical" href="https://chromatory.com/privacy.html" />
 <link rel="icon" href="assets/chromatory-icon.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -26,7 +26,8 @@
   .brand img { width:28px; height:28px; }
   .lede { font-size:18px; margin:0; }
   ul { padding-left:20px; margin:0 } li { margin:10px 0; }
-  b { color:var(--ink); font-weight:600 }
+  b, strong { color:var(--ink); font-weight:600 }
+  code { font:14px Consolas, monospace; color:var(--ink); }
   .dim { color:var(--dim); font-size:14px; margin-top:40px }
 </style>
 </head>
@@ -35,39 +36,52 @@
   <a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" /> CHROMATORY</a>
 
   <h1>Privacy</h1>
-  <p class="lede">Chromatory runs on your PC. Your models, your paint library, your projects and your photos stay there. There is no account to sign in to, and no telemetry.</p>
+<p class="lede">Chromatory runs on your PC and keeps your models, your paint library, your projects and your photos there. This page explains when data leaves your PC, what is sent and who gets it. AI is entirely optional. There is no account to sign in to, and no telemetry. For the program that checks and makes print supports, see <a href="#re-support">re-Support</a>.</p>
 
-  <section>
-    <h2>What stays on your computer</h2>
-    <ul>
-      <li>Every model file you load, every render, every project, painting log and photo.</li>
-      <li>Your paint inventory and colour matches.</li>
-      <li>The activity log the app keeps for its support bundle. It only leaves your PC if you export a bundle yourself and choose to send it.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>When the app talks to the internet</h2>
-    <ul>
-      <li><b>Update check.</b> The version from itch.io asks itch.io whether there is a newer one, at most once every twelve hours. The request carries the app's name and channel and nothing about you. You can switch the check off in the app. The Microsoft Store version doesn't check at all, because the Store keeps it up to date.</li>
-      <li><b>Cloud AI, only if you set it up.</b> Chromatory can use an AI provider with your own key or your own subscription. When you ask it something, your question and any photos or colours you attach go to that provider, under its privacy terms. Nothing is sent until you ask. You can use a local model on your own machine instead.</li>
-      <li><b>Software you ask for.</b> When you press the button for it, Chromatory downloads Blender from the Blender Foundation's servers, or Ollama (for AI models that run on your own machine) from its release page, and checks each download against its published checksum.</li>
-      <li><b>The Microsoft Store version.</b> It asks Windows whether you own the app or are on its free trial. That stays between the app, Windows and the Store, and never comes to us.</li>
-      <li><b>Your own phone.</b> Pairing a phone happens on your home network with a short-lived code shown on your screen. The phone talks directly to your PC, with no server in between.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h2>What we collect</h2>
-    <p>From the app, nothing. Chromatory has no servers of its own and no analytics in the app. Purchases are handled by the store you bought it from, under that store's terms.</p>
-  </section>
-
-  <section>
-    <h2>Questions</h2>
-    <p>Write to <a href="mailto:support@chromatory.com">support@chromatory.com</a>, or ask on the <a href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">Chromatory page on itch.io</a> or the <a href="https://discord.gg/UExX6gPhwM" target="_blank" rel="noopener">Chromatory Discord</a>. The Report a problem page in the app lists the same places.</p>
-  </section>
-
-  <p class="dim">Last updated 8 December 2026.</p>
+<section id="stays"><h2>What Chromatory keeps on your computer</h2>
+<ul>
+<li>Every model file you load, every render, every project, painting log and photo.</li>
+<li>Your paint inventory and color matches.</li>
+<li>The activity log the app keeps for its support bundle. It only leaves your PC if you export a bundle and choose to send it.</li>
+</ul></section>
+<section id="ai"><h2>AI is optional</h2>
+<p>You can use Chromatory without any AI. The assistant and a few helpers need a model, and you decide whether to set one up and which kind:</p>
+<ul>
+<li><strong>No model.</strong> Chromatory sends nothing to an AI provider.</li>
+<li><strong>A local model.</strong> The model runs on your PC, so your questions and photos are processed there and not sent to an AI provider. Chromatory may still search the web for a paint's pigments, as described below.</li>
+<li><strong>A cloud model.</strong> The model runs on the servers of a provider. That includes the cloud models Ollama offers. What you ask goes to that provider, with what the model needs to answer it.</li>
+</ul>
+<p>So what this page says about sending data to an AI provider applies only if you pick a cloud model, or connect an outside assistant such as Claude to Chromatory. re-Support has no AI in it.</p></section>
+<section id="online"><h2>When the app goes online</h2>
+<p>Without you pressing anything:</p>
+<ul>
+<li><strong>Update check.</strong> The version from itch.io asks itch.io for the newest version number when you open the app, normally no more than twice a day. The request names the app and whether you have the demo or the full version, nothing else. As with any website, itch.io can see the internet address it comes from. You can switch the check off on the News page. The Microsoft Store version doesn't check at all, because the Store keeps it up to date.</li>
+<li><strong>License check, Microsoft Store version only.</strong> From time to time the app asks Windows whether you own it or are on the free trial. That stays between the app, Windows and the Store.</li>
+<li><strong>Some of your recent chat messages, if you use a cloud model.</strong> When you open the Assistant page, at most once a day, the app may send some of your recent chat messages and your painting profile to your cloud model, and ask it to suggest a question about how you like to paint. With a local model this stays on your PC, and without AI it doesn't happen.</li>
+</ul>
+<p>Because of something you do:</p>
+<ul>
+<li><strong>Cloud AI, only if you set it up.</strong> Chromatory can use an AI provider with your key or your subscription. What you ask goes to that provider, under its privacy terms, together with what the assistant needs to answer: photos or colors you attach, pictures of your model for the tools that work from them, your painting profile, the project's notes and steps, and the paints on your shelf. You can use a local model instead.</li>
+<li><strong>An assistant you connect.</strong> If you connect Claude, Codex or another assistant to Chromatory, it can read what its tools return, such as your paints and projects, and that goes to the assistant's provider.</li>
+<li><strong>Photographing a paint label.</strong> The AI model you chose for photos reads the label. If it is a cloud model, the photo goes to that provider. When an artist paint's label doesn't give the pigments, the app looks them up: the brand, the range and the color name go to the DuckDuckGo search engine, and the app opens the maker's or a shop's page about that paint. If that finds nothing, it asks your AI model. The search also happens with a local model, and when an assistant looks up the pigments of a paint on your shelf.</li>
+<li><strong>Software you ask for.</strong> When you press the button for it, Chromatory downloads Blender from a mirror listed on blender.org and checks it against its published checksum. It can also fetch the Blender add-on and its packages, Ollama and the local models you pick, and, in the version from itch.io, the Claude Code or Codex command line program from its maker. The installer offers local AI programs as an option too.</li>
+<li><strong>Spoolman.</strong> If you import filaments from a Spoolman server, the app talks to the address you type.</li>
+<li><strong>Your phone.</strong> Pairing a phone happens on your home network with a short-lived code shown on your screen. The phone talks directly to your PC, with no server in between.</li>
+</ul></section>
+<section id="re-support"><h2>re-Support</h2>
+<p>re-Support checks the supports on a model before you print it and can make new ones. It sends nothing over the internet, and there is no account. You can buy it separately in the Microsoft Store. The copy that comes with Chromatory Pro has no trial and shows no ads.</p>
+<ul>
+<li><strong>Your files stay on your PC.</strong> re-Support opens the models you pick, works on them on your computer and saves where you tell it to.</li>
+<li><strong>What it keeps.</strong> Your settings and an error log, which includes file names. It also keeps copies of models it has read and supports it has made, so they open faster next time. All of that is in one folder on your PC. If you uninstall the Microsoft Store version, Windows deletes that folder.</li>
+<li><strong>Free trial in the Microsoft Store version.</strong> The 30 days start when you first open a file. re-Support keeps two dates on your PC to count them: the day you first opened a file and the latest day you used the program. A copy of both dates stays in the file <code>.re-support-trial</code> in your Windows user folder after you uninstall it, so that installing it again doesn't start a new trial.</li>
+<li><strong>Buying it.</strong> re-Support asks Windows whether you have a Microsoft Store license. The Buy button opens the page of re-Support in the Microsoft Store.</li>
+<li><strong>The ad in the trial.</strong> After you save a file with supports, re-Support shows an ad for Chromatory. The picture comes with the program, and re-Support never reports that you saw it. The button in the ad opens the page of Chromatory in the Microsoft Store.</li>
+</ul></section>
+<section id="collect"><h2>What gets collected</h2>
+<p>Neither program reports anything to the developer, and there are no analytics in them. If you choose a cloud model, the data it needs goes to its provider. A local model works on your PC. An outside assistant you connect can send what it reads in Chromatory to its provider. If you ask for help, the developer gets what you write and the files you choose to send. Purchases are handled by the store you bought it from, under that store's terms.</p></section>
+<section id="questions"><h2>Questions</h2>
+<p>Write to <a href="mailto:support@chromatory.com">support@chromatory.com</a>, or ask on the <a href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">Chromatory page on itch.io</a> or the <a href="https://discord.gg/UExX6gPhwM" target="_blank" rel="noopener">Chromatory Discord</a>. The Report a problem page in the app makes the support bundle and links to the Discord.</p>
+<p class="dim">Last updated 29 December 2026.</p></section>
 </div>
 </body>
 </html>
