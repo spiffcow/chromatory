@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Color matching in Chromatory · the closest paints on your shelf, and how to mix closer</title>
+<meta name="description" content="How Chromatory finds the paints you own that come closest to a color, what the match numbers mean, how it works out mixes from paints that really mix, matching metal, and matching from a photo. Shown on the colors of the Laura Bust by Nerikson." />
+<link rel="canonical" href="https://chromatory.com/color-matching.html" />
+<meta property="og:title" content="Color matching in Chromatory" />
+<meta property="og:description" content="Paste a color, get the closest paints on your shelf and a mix when one gets closer. Real matches for the Laura Bust by Nerikson, with what the numbers mean." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://chromatory.com/color-matching.html" />
+<meta property="og:site_name" content="Chromatory" />
+<meta property="og:image" content="https://chromatory.com/assets/color-matching-guide/photo.jpg" />
+<meta property="og:image:alt" content="A picture of the Laura Bust, sculpt by Nerikson, on the Color match page, with a cheek tapped and the closest paints and mixes listed beside it" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#0b0d0f" />
+<link rel="icon" href="assets/chromatory-icon.png" />
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="stylesheet" href="assets/guide.css" />
+</head>
+<body class="guide-page g-a"><a class="skip" href="#content">Skip to content</a>
+<header class="nav"><div class="wrap"><a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a><nav aria-label="Main navigation"><a href="./">Overview</a><a href="guides.html" aria-current="page">Guides</a><a href="tutorials.html">Videos</a><a class="btn primary" href="./#get">Get Chromatory</a></nav></div></header>
+<div class="guide-layout">
+<details class="guide-list" open><summary>All guides</summary><nav aria-label="Guides"><p>Start here</p><ul><li><a class="g-a" href="getting-started.html"><span class="chip">A1</span> Getting started</a></li><li><a class="g-a" href="paints.html"><span class="chip">A2</span> Your paints</a></li><li><a class="g-a" href="color-matching.html" aria-current="page"><span class="chip">A3</span> Color matching</a></li><li><a class="g-a" href="projects.html"><span class="chip">A4</span> Projects</a></li></ul><p>Plan the paint</p><ul><li><a class="g-b" href="light-studio.html"><span class="chip">B1</span> The Light Studio</a></li><li><a class="g-b" href="painting-areas.html"><span class="chip">B2</span> Painting areas</a></li><li><a class="g-b" href="lighting.html"><span class="chip">B3</span> Light for NMM and OSL</a></li><li><a class="g-b" href="paint-by-numbers.html"><span class="chip">B4</span> Paint by numbers</a></li><li><a class="g-b" href="decals-and-masks.html"><span class="chip">B5</span> Decals and masks</a></li></ul><p>Prepare the model</p><ul><li><a class="g-c" href="workbench.html"><span class="chip">C1</span> The workbench</a></li><li><a class="g-c" href="cutting.html"><span class="chip">C2</span> Cutting a model</a></li><li><a class="g-c" href="repair.html"><span class="chip">C3</span> Repairing a mesh</a></li><li><a class="g-c" href="channels.html"><span class="chip">C4</span> Channels and magnets</a></li></ul><p>Print it</p><ul><li><a class="g-d" href="fdm-printing.html"><span class="chip">D1</span> FDM color printing</a></li><li><a class="g-d" href="fdm-supports.html"><span class="chip">D2</span> Supports for FDM</a></li><li><a class="g-d" href="filaments.html"><span class="chip">D3</span> Filaments and test chips</a></li><li><a class="g-d" href="resin-printing.html"><span class="chip">D4</span> Supports for resin</a></li></ul><p>Around the desk</p><ul><li><a class="g-e" href="phone.html"><span class="chip">E1</span> Your phone</a></li><li><a class="g-e" href="assistant.html"><span class="chip">E2</span> The assistant</a></li><li><a class="g-e" href="keyboard.html"><span class="chip">E3</span> Keyboard shortcuts</a></li><li><a class="g-e" href="your-data.html"><span class="chip">E4</span> Your data and backups</a></li></ul></nav></details>
+<main id="content">
+<p class="guide-code"><span class="chip">A3</span> Color matching</p>
+<details class="guide-here"><summary>On this page</summary><ol><li><a href="#page">The Color match page</a></li><li><a href="#match">Matching a color</a></li><li><a href="#numbers">What the numbers mean</a></li><li><a href="#mixes">Mixes that get closer</a></li><li><a href="#metal">Metal and the Finish setting</a></li><li><a href="#nomix">When no mix helps</a></li><li><a href="#laura">Laura, area by area</a></li><li><a href="#photo">Matching from a photo</a></li><li><a href="#calibrate">Calibrating your camera</a></li><li><a href="#estimate">Paints with no color</a></li><li><a href="#phone">On your phone</a></li><li><a href="#limits">Honest limits</a></li><li><a href="#trouble">If it goes wrong</a></li></ol></details>
+<!-- content -->
+<div class="page-heading guide" id="top"><h1>Which of your paints is that color?</h1>
+<p>You have a color in mind: a swatch from a scheme, a hex code like <code>#e0a875</code> from a reference, the skin tone in a photo of box art. Somewhere on your shelf is the paint that comes closest, and maybe two or three that mix closer still. Color matching finds them, and it only ever names paints you actually have.</p>
+<p>It also tells you how close each one is, with a number and a word. This guide explains what those mean, so you know when to trust a match and when to paint a test swatch first.</p>
+<p>Every match here is real: the colors of the <strong>Laura Bust by Nerikson</strong>, matched against a working shelf of 379 paints.</p>
+</div>
+
+<div class="guide">
+
+<section id="page"><h2>The Color match page</h2>
+<p>Color match has a pipette icon in the bar on the left. Down the left side are two ways to give it a color, and two helpers:</p>
+<div class="side">
+<figure><img src="assets/color-matching-guide/inputs.jpg" width="760" height="934" alt="The left side of the Color match page: Pick a color with a color swatch, a hex box holding #8a5a2b, a Finish dropdown set to Flat and a Match button, over the line Flat never gets a metallic paint, pick Metallic for gold, silver and other metal; Match from a photo with a Not calibrated badge and a Take or choose a photo button; an open Calibrate your camera panel with a Photograph your paints button; and a closed Estimate missing swatches panel" loading="lazy" /></figure>
+<div>
+<ul>
+<li><strong>Pick a color</strong>: click the swatch for a color picker, or type or paste a hex code, and press <strong>Match</strong>. The dropdown in between is <strong>Finish</strong>: leave it on Flat for anything that isn't metal (see <a href="#metal">below</a>).</li>
+<li><strong>Match from a photo</strong>: open a picture and tap the color in it (see <a href="#photo">below</a>).</li>
+<li><strong>Calibrate your camera</strong> teaches Chromatory how your camera shifts colors, so photo matches come out truer.</li>
+<li><strong>Estimate missing swatches</strong> gives a color to paints that have none, so they can be matched too.</li>
+</ul>
+<p>The results show up on the right.</p>
+</div>
+</div>
+</section>
+
+<section id="match"><h2>Matching a color</h2>
+<p>Laura's skin in her scene is <code>#e0a875</code>, a warm, light flesh. Paste it, leave Finish on Flat, press Match, and this is what the shelf has:</p>
+<figure class="shot-guide"><img src="assets/color-matching-guide/skin.jpg" width="1560" height="1271" alt="The Color match page for #e0a875, Flat finish. Closest paints you own: Cyclops Flesh by The Army Painter, Close, delta E 2.5; Peachy Flesh, Fairly close, 4.2; Vallejo Desert Dust 73.121, Approximate, 6.9; Ruby Skin, 7.8; Vallejo Pale Flesh, 7.9. Mixes that get closer: 1 part each of Ruby Skin, Harpy Feathers and Flumph Pink, Very close, 1.5, ratio 1:1:1; Harpy Feathers, Flumph Pink and Pearl Skin, Very close, 1.7; Vallejo Pale Flesh, Harpy Feathers and Flumph Pink, Very close, 1.7" loading="lazy" /><figcaption>Laura's skin against the whole shelf: one close paint, and three mixes that get closer.</figcaption></figure>
+<p>Under the target it says which finish it was matched for, here <em>Flat finish</em>. <strong>Closest paints you own</strong> lists the five best single paints, nearest first. Each has its swatch, its name and maker, and a badge with a word and a number: <em>Close · ΔE 2.5</em>. Cyclops Flesh straight from the pot is close to the target. Peachy Flesh is a step further off, and the rest are plainly different colors.</p>
+<p>Only paints you can actually put on a brush are searched: the ones marked Have or Low on your <a href="paints.html">Paints page</a>, with a known color. Out and wishlist paints are left out, and so are varnishes and mediums, since they don't lay down a color.</p>
+</section>
+
+<section id="numbers"><h2>What the numbers mean</h2>
+<p>The number after <strong>ΔE</strong> (say "delta E") is how different two colors look to a person. 0 means the same color. The bigger it gets, the easier it is to tell them apart.</p>
+<p>It isn't a simple difference of the hex numbers. Chromatory uses a measure called CIEDE2000, which color scientists built to follow how eyes actually work: people notice a small shift in some colors far more than the same shift in others. So the paint at the top of the list is the one that should look closest, not the one with the nearest hex numbers.</p>
+<p>The word on the badge goes with the number:</p>
+<table class="numbers">
+<tr><th>ΔE</th><th>The badge says</th><th>What it means at the paint table</th></tr>
+<tr><td>Under 1</td><td>Indistinguishable</td><td>Most people can't tell them apart, even side by side.</td></tr>
+<tr><td>1 to 1.9</td><td>Very close</td><td>Side by side you might just see it. On a model, nobody will.</td></tr>
+<tr><td>2 to 3.4</td><td>Close</td><td>A small difference you can see when you look for it. Fine for most jobs.</td></tr>
+<tr><td>3.5 to 4.9</td><td>Fairly close</td><td>The same family of color, visibly different.</td></tr>
+<tr><td>5 and up</td><td>Approximate</td><td>A different paint. Good for a starting point, not a match.</td></tr>
+</table>
+<p>The badges are colored the same way: green for very close and better, blue for close, gray for fairly close, gold for approximate. The number is rounded to one decimal, and the word goes with the number you see, so a match at 1.97 shows as <em>Close · ΔE 2</em>, never as very close.</p>
+</section>
+
+<section id="mixes"><h2>Mixes that get closer</h2>
+<p>When two or three of your paints mixed together land closer than any single one, they show under <strong>Mixes that get closer</strong>. For Laura's skin that is one part each of Ruby Skin, Harpy Feathers and Flumph Pink: <em>Very close · ΔE 1.5</em>, against 2.5 for Cyclops Flesh alone. All three are The Army Painter acrylics, so they go in one cup. The swatch after the equals sign is what the mix should come out as.</p>
+<p>Parts are by volume: one drop of each, or four drops to one. The ratios are kept simple on purpose (1:1, 2:1, 3:1, 4:1, 3:2 and the like for two paints, 1:1:1, 2:1:1, 2:2:1 and the like for three), because nobody mixes 17:6 by eye.</p>
+<h3 id="kinds">Which paints mix</h3>
+<p>A mix should only put together paints you could stir into one puddle. Chromatory goes by the name, the range and the medium of each paint. It sorts your paints into kinds and keeps each mix to kinds that go together:</p>
+<ul>
+<li><strong>Normal acrylics</strong>, hobby and artist ranges together: a Vallejo Game Color goes with a Golden fluid acrylic.</li>
+<li><strong>Metallic acrylics</strong>.</li>
+<li><strong>Contrast paints and Speedpaints</strong>, with washes in the same group.</li>
+<li><strong>Acrylic inks</strong> mix with any of those three.</li>
+<li><strong>Oils</strong> mix with any oil, and <strong>alcohol inks</strong> with any alcohol ink.</li>
+<li>Anything else (enamel, lacquer, pigment powder) only mixes with paints of exactly the same kind.</li>
+</ul>
+<p>Three kinds of paint are special, because the color math can't tell what they do in a cup:</p>
+<ul>
+<li>A <strong>primer</strong> is never part of a mix, not even with another primer.</li>
+<li>A <strong>glow-in-the-dark</strong> paint only mixes with another glow-in-the-dark paint.</li>
+<li>A <strong>fluorescent</strong> only mixes with a white, the way you would lighten it.</li>
+</ul>
+<p>A mix of three needs every pair in it to get along, so a normal acrylic, an acrylic ink and a Speedpaint are out: the acrylic and the Speedpaint don't go together. Metallic paint is kept for metal, and there a flat paint may tint it (see <a href="#metal">below</a>). The page sums the rules up above the mixes.</p>
+<p>The rule is only about what goes into one mix. The closest single paints can be any kind: for Laura's skin, Peachy Flesh is a Speedpaint and Desert Dust a pigment powder.</p>
+<p>Laura's green iris, <code>#56cb4d</code>, shows the fluorescent rule:</p>
+<figure class="shot-guide"><img src="assets/color-matching-guide/iris.jpg" width="1100" height="1425" alt="The results for #56cb4d, Flat finish: Cauldron Ooze, Approximate, 6.3; Williamsburg Fluorescent Green, 6.5; Acid Spray, 7.8; Toxic Toad, 11.4; Golden Light Green (Yellow Shade), 14.8. Mixes: 1 Golden Light Green (Yellow Shade) and 3 Bold Titanium White, Fairly close, 3.8, ratio 1:3; 1 Williamsburg Fluorescent Green and 1 Grumbacher Zinc White, 4.1, ratio 1:1; 1 Williamsburg Fluorescent Green and 1 Winsor and Newton Titanium White, 4.1" loading="lazy" /><figcaption>The iris. The first mix is acrylic with acrylic. The other two lighten a fluorescent oil with an oil white, the only partner it gets.</figcaption></figure>
+<h3>How the mix is worked out</h3>
+<p>Paint doesn't mix like light on a screen. Average a yellow and a blue on a screen and you get something gray. Mix the paints and you usually get a green, because each pigment soaks up some of the light the other would have bounced back. Chromatory predicts mixes with Kubelka-Munk, a model of how pigment soaks up and scatters light that is made for mixing paint, so the prediction follows the paint, not the pixels.</p>
+<p>The search goes kind by kind. For each kind it tries pairs from the 16 paints of that kind closest to the target, plus its lightest and darkest so a near color can be lightened or darkened, and threes from the 10 closest. A mix is only offered when it beats the best single paint by a clear margin (0.75 ΔE or more), and you get at most three.</p>
+<p>A predicted mix is a starting point. Mix a little, paint a swatch next to your target, and adjust.</p>
+<p>To keep one, press its three dots and pick <strong>Make a recipe from this mix</strong>. The recipe opens with your paints linked and their parts filled in. The three dots on a single paint copy its hex code, show it on the Paints page or add it to a palette.</p>
+</section>
+
+<section id="metal"><h2>Metal and the Finish setting</h2>
+<p>Next to Match is <strong>Finish</strong>, with two choices. It tells the matcher what the color is, so it knows which paints to offer:</p>
+<ul>
+<li><strong>Flat</strong>, the default, is for everything that isn't painted metal. It never gets a metallic paint, as a single paint or in a mix, so a light gray won't come back as a silver.</li>
+<li><strong>Metallic</strong> is for gold, silver, steel, bronze and any other metal you paint with metallic paint. The closest paints are all metallic, and every mix is built on a metallic paint.</li>
+</ul>
+<p>If you paint metal the non-metallic way (NMM, flat paints laid down to look like shine), match it as Flat. Those are the paints you'll be using.</p>
+<p>Laura's Metal area is a gold, <code>#c9a13b</code>. Matched as Metallic:</p>
+<figure class="shot-guide"><img src="assets/color-matching-guide/metal.jpg" width="1100" height="1425" alt="The results for #c9a13b with a Metallic finish: Ill Gotten Gold by Turbo Dork, Very close, 1.9; Jacquard Rich Gold #032 and Schmincke Rich Gold, Close, 2; Winsor and Newton Gold, Close, 2.3; Golden Armour, Close, 2.8. Mixes: 3 parts Glittering Loot and 1 part Hoplite Gold, Indistinguishable, 0.6, ratio 3:1; 3 Aztec Gold and 2 Glittering Loot, 0.6, ratio 3:2; 1 Golden Armour, 2 Aztec Gold and 2 Glittering Loot, 0.6, ratio 1:2:2" loading="lazy" /><figcaption>The Metal area as Metallic. Ill Gotten Gold is already very close, and mixes of metallic Speedpaints land on the target.</figcaption></figure>
+<p>Ill Gotten Gold straight from the pot is 1.9 off. Three parts Glittering Loot to one part Hoplite Gold, two of The Army Painter's metallic Speedpaints, come within 0.6. Matched as Flat instead, the same gold gets Harpy Feathers at 4.9, and 2 Harpy Feathers to 2 Golden Yellow Ochre to 1 Blick Hansa Yellow at 1.2: the paints for an NMM gold, and a hobby acrylic mixed with two artist ones.</p>
+<h3>How it picks for metal</h3>
+<p>For a Metallic color, a mix may add a flat paint of the same kind to tint or mute the metal: a normal acrylic in a metallic acrylic, a Contrast or wash in a metallic Speedpaint, an oil in a metallic oil, an alcohol ink in a metallic one, and an acrylic ink in any metallic acrylic or Speedpaint. The metallic paint is always at least half the mix, so 2 parts gold to 1 part brown, never the other way round, and it still reads as metal. Kinds never cross here either: a Speedpaint never goes into a metallic acrylic.</p>
+<p>Laura's gun, <code>#626364</code>, shows the tint at work:</p>
+<figure class="shot-guide"><img src="assets/color-matching-guide/gun.jpg" width="1100" height="1425" alt="The results for #626364 with a Metallic finish: Aging Metal, Fairly close, 4.3; Meteorite Metal, 4.5; Pro Acryl Dark Silver, Approximate, 7.9; Vallejo Gunmetal Grey, 9.5; Winsor and Newton Pewter, 16.8. Mixes: 2 Meteorite Metal and 1 Pro Acryl White Gold, Indistinguishable, 0.7, ratio 2:1; 1 each of Aging Metal, Dark Silver and Golden N5 Neutral Gray (High Flow Acrylic), 0.9, ratio 1:1:1; the same with Golden N5 Neutral Gray (SoFlat Matte Acrylic), 0.9" loading="lazy" /><figcaption>The gun as Metallic. The second and third mixes mute two metallics with a flat gray.</figcaption></figure>
+<p>The best mix is two metallics, 2 Meteorite Metal to 1 White Gold, at 0.7. The next two take Aging Metal and Dark Silver and add one part of Golden's N5 Neutral Gray, a flat acrylic, to knock the shine color down to the target at 0.9. That gray is on this shelf in two ranges, so each mix names its range in brackets.</p>
+</section>
+
+<section id="nomix"><h2>When no mix helps</h2>
+<p>Sometimes no mix beats the best single paint by enough to be offered. Laura's jacket is a near-black blue, <code>#0a0e17</code>:</p>
+<figure class="shot-guide"><img src="assets/color-matching-guide/jacket.jpg" width="1000" height="688" alt="The results for #0a0e17, Flat finish: Nuln Oil by Citadel Colour, Close, 3.4; Winsor and Newton Lamp Black, Griffin Alkyd Fast Drying Oil Colour, Approximate, 5.1; Golden Black, 5.6; Winsor and Newton Lamp Black, Artists' Oil Colour, 6.6; Badger Black Surface Primer, 6.8. Under them: No mix beats the closest single paint: just use that" loading="lazy" /><figcaption>The jacket. The line under the list says that no mix does better.</figcaption></figure>
+<p>The top match is Nuln Oil, a wash. A wash has no single true color: it looks one way over white and another over a basecoat, so its swatch is only a hint. That's the kind of thing to check before you trust a match: what the paint is, as well as how close the number is.</p>
+<p>Winsor &amp; Newton Lamp Black shows up twice, one from each of two ranges on this shelf. When two paints share a maker and a name, the range is written after the maker so you can tell which pot is which.</p>
+</section>
+
+<section id="laura"><h2>Laura, area by area</h2>
+<p>Here is every area of Laura's scene matched the same way, against the same shelf. Metal and the gun are matched as Metallic, the rest as Flat. The middle column is the best single paint, the last one the best mix.</p>
+<table class="numbers">
+<tr><th>Area</th><th>Closest paint</th><th>Best mix</th></tr>
+<tr><td>Armor <code>#3f6fd0</code></td><td>Aesir Gem, 4.6</td><td>1 Highlord Blue + 3 Titanium White ink, 3</td></tr>
+<tr><td>Jacket <code>#0a0e17</code></td><td>Nuln Oil, 3.4</td><td>None</td></tr>
+<tr><td>Skin <code>#e0a875</code></td><td>Cyclops Flesh, 2.5</td><td>1 Ruby Skin + 1 Harpy Feathers + 1 Flumph Pink, 1.5</td></tr>
+<tr><td>Metal <code>#c9a13b</code>, Metallic</td><td>Ill Gotten Gold, 1.9</td><td>3 Glittering Loot + 1 Hoplite Gold, 0.6</td></tr>
+<tr><td>Leather <code>#604e39</code></td><td>Raw Umber, 3.6</td><td>2 Sepia Wash + 2 Hardened Leather + 1 Pale Grey Wash, 0.8</td></tr>
+<tr><td>Hair <code>#470b1d</code></td><td>Clotted Blood, 10.4</td><td>1 Occultist Cloak + 4 Blood Red, 3.1</td></tr>
+<tr><td>Shirt <code>#bcb9c0</code></td><td>Bat Skin, 6.4</td><td>1 Wolf Grey + 3 Bold Titanium White, 4.7</td></tr>
+<tr><td>Tie <code>#182449</code></td><td>Blue-Violet, 4.9</td><td>3 Blue-Violet + 1 Rainforest Green, 2.7</td></tr>
+<tr><td>Eye white <code>#ffffff</code></td><td>Bold Titanium White, 0</td><td>None</td></tr>
+<tr><td>Pupil <code>#0a0a0a</code></td><td>Lamp Black, 1.4</td><td>None</td></tr>
+<tr><td>Iris <code>#56cb4d</code></td><td>Cauldron Ooze, 6.3</td><td>1 Light Green (Yellow Shade) + 3 Bold Titanium White, 3.8</td></tr>
+<tr><td>Lips <code>#c75029</code></td><td>Winsor Red, 5.8</td><td>2 Santa Fe Red + 1 Pink (#D76A94) + 2 Sunbright Yellow, 1.1</td></tr>
+<tr><td>Gun <code>#626364</code>, Metallic</td><td>Aging Metal, 4.3</td><td>2 Meteorite Metal + 1 White Gold, 0.7</td></tr>
+<tr><td>Cherry <code>#300c0c</code></td><td>Clotted Blood, 10.8</td><td>1 Clotted Blood + 1 Ivory Black + 2 Sacrificial Red, 4.1</td></tr>
+</table>
+<p>Each mix keeps to paints that can share a cup. The skin, shirt, iris and cherry mixes are acrylics, the armor a Speedpaint with a white acrylic ink, the hair two Speedpaints, the leather two washes and a Speedpaint, and the tie and the lips alcohol inks. The two metal areas are metallics.</p>
+<p>The hair is the interesting one. Nothing on the shelf is near that deep wine red (10.4 is a different color), but one part Occultist Cloak to four parts Blood Red come within 3.1. That's what mixing is for.</p>
+<figure class="shot-guide"><img src="assets/color-matching-guide/hair.jpg" width="1100" height="1380" alt="The results for #470b1d, Flat finish: Clotted Blood, Approximate, 10.4; Vallejo Red Wash 73.206, 11.6; Daler-Rowney Alizarin Crimson, 12; Utrecht Permanent Alizarin Crimson, 12; Sacrificial Red, 13.8. Mixes: 1 Occultist Cloak and 4 Blood Red, Close, 3.1, ratio 1:4; 1 Vallejo Umber Wash, 2 Daler-Rowney Crimson and 1 Dusk Tone, Close, 3.2, ratio 1:2:1; 1 Umber Wash and 1 Daler-Rowney Crimson, Close, 3.2, ratio 1:1" loading="lazy" /><figcaption>The hair: no single paint comes near, but a mix does.</figcaption></figure>
+<p class="note">Occultist Cloak and Blood Red are both The Army Painter Speedpaints, one from the 2.0 range and one from the first, so they share a cup. The other two mixes are washes (Vallejo's Umber Wash, and Dusk Tone, a wash in The Army Painter's GameMaster range) with Daler-Rowney's FW Crimson, an acrylic ink, which mixes with washes too.</p>
+</section>
+
+<section id="photo"><h2>Matching from a photo</h2>
+<p>Under <strong>Match from a photo</strong>, press <strong>Take or choose a photo</strong>. On a phone it opens the camera. On a computer it asks for a picture file. Then tap the color you want on the photo. Chromatory averages a small patch around the spot, so one noisy pixel doesn't throw it off, marks the spot with a ring, and matches the result straight away. The color also lands in the Pick a color box, so you can tweak it and match again.</p>
+<p>Here it is on one of the mockup pictures in the Laura project (a painted look made in the project, see <a href="projects.html">projects</a>), cropped to the bust, with the cheek on the green side tapped:</p>
+<figure class="shot-guide"><img src="assets/color-matching-guide/photo.jpg" width="1560" height="1144" alt="A picture of the painted Laura Bust in a green-lit scene on the Color match page, one ring on her cheek, Finish set to Flat. Camera saw #9e8a41, uncalibrated. The closest paints: Burlap Sack, Approximate, 8.5; Harpy Feathers, 10.5; Yellow Ochre by Blick, Golden and Winsor and Newton, 11.2. Mixes: 1 Harpy Feathers, 2 Blick Raw Sienna and 1 Toxic Toad, Indistinguishable, 0.3; 2 Golden Yellow Ochre, 1 Hag's Wart and 1 Cyclops Flesh, 0.8; 2 Raw Sienna, 1 Toxic Toad and 1 Cyclops Flesh, 1" loading="lazy" /><figcaption>The cheek reads <code>#9e8a41</code>, an olive tan, because the scene is lit green. The best mix has a green in it.</figcaption></figure>
+<p>This shows the big catch with photos: the light is in the color. Laura's skin is a warm flesh, but this picture lights her from one side with green, so the cheek reads olive. No single paint is near it (Burlap Sack is 8.5 off), and the best mix gets there by stirring Toxic Toad, a green, into Harpy Feathers and Raw Sienna. The match is right about the color it was given. The color just isn't the paint. A photo works best taken in neutral, even light, and a phone photo under a warm lamp pulls every match warm.</p>
+<p>A photo match follows the Finish setting too. On Flat, as here, no metallic paint comes up, so set Finish to Metallic before you tap a gold buckle.</p>
+<p>Under the photo it says what the camera saw: <em>Camera saw #9e8a41 · uncalibrated: calibrate below for a truer read</em>. With a calibrated camera it shows the corrected color next to it, and that is the color matched.</p>
+<p class="note">The photo picker takes a picture from your camera or your files. It can't open a project's photos directly. Each tap moves the ring to the new spot and reads the photo underneath, never the ring, so you can tap right next to an earlier spot. Choosing the same file again loads it fresh.</p>
+</section>
+
+<section id="calibrate"><h2>Calibrating your camera</h2>
+<p>Cameras shift color with the light and with their white balance setting, so a raw read off a photo can be well off. Calibration fixes that for your device:</p>
+<ol>
+<li>Brush at least three paints from your shelf on a card and let them dry. More, and more different colors, make a better fit. Don't use the pots: a label or a lid isn't the color of the paint.</li>
+<li>Open <strong>Calibrate your camera</strong>, press <strong>Photograph your paints</strong> and take the picture under the light you paint in.</li>
+<li>Tap each patch in the photo, away from any glare, then search for and pick which paint it is. Only paints that have a color on your shelf can be used, and a guessed one makes a poor reference.</li>
+<li>Press <strong>Save calibration</strong>.</li>
+</ol>
+<p>Chromatory compares what the camera saw with the color each paint has on your shelf and works out the correction. The panel then says how many paints it was made from and how far off they still are on average (a mean ΔE), and the photo badge changes from <em>Not calibrated</em> to <em>Camera calibrated</em>. From then on a photo match shows what the camera saw and the corrected color. A calibration belongs to the device you made it on, so your phone and your computer each get one. Redo it if your lighting changes, or press <strong>Clear</strong> to drop it.</p>
+<p class="note">Calibration isn't pictured: it needs a real photo of real paint, and none was taken for this guide.</p>
+</section>
+
+<section id="estimate"><h2>Paints with no color</h2>
+<p>A paint is only matched if it has a color. Paints you import from a spreadsheet often don't. <strong>Estimate missing swatches</strong> works one out from the paint's name and its pigments, mixed with the same engine.</p>
+<figure class="shot-guide"><img src="assets/color-matching-guide/estimate.jpg" width="760" height="450" alt="The Estimate missing swatches panel: an explanation, the buttons Fill paints with no color and Refresh guessed colors, and the line Filled 0 of 535 paints; 19 still have no derivable color (effect, metal or dye paints)" loading="lazy" /><figcaption>On this shelf all but 19 paints already had a color. Those 19 it couldn't work out: they are effect, metal and dye paints.</figcaption></figure>
+<p><strong>Fill paints with no color</strong> only touches paints without one. <strong>Refresh guessed colors</strong> works the guesses out again and leaves the colors you set, measured or took from the library alone. An estimate is a guess: set a paint's real color on the Paints page whenever you know it, and it counts as known from then on.</p>
+</section>
+
+<section id="phone"><h2>On your phone</h2>
+<div class="side">
+<figure><img src="assets/color-matching-guide/phone.jpg" width="600" height="1221" alt="Color match on a phone, for Laura's skin: the closest paints with Cyclops Flesh at Close, 2.5, and under them the first mix, Ruby Skin, Harpy Feathers and Flumph Pink at Very close, 1.5, with the tab bar at the bottom and More selected" loading="lazy" /></figure>
+<div>
+<p>On a phone, Color match is under <strong>More</strong> in the tab bar. The same cards stack in one column, Finish and all, with the results under them.</p>
+<p>The phone is where matching from a photo makes the most sense. Take or choose a photo opens the camera, so you can snap a reference and tap it on the spot. Calibrate on the phone too: a calibration made on the computer isn't used there.</p>
+</div>
+</div>
+</section>
+
+<section id="limits"><h2>Honest limits</h2>
+<p>Color matching is good at one thing: finding the paints whose color is nearest. It knows less about how paint behaves. Some things to keep in mind:</p>
+<ul>
+<li><strong>It knows kinds of paint, not every paint.</strong> Mixes keep to paints that mix (see <a href="#kinds">which paints mix</a>), and that is all the checking there is. It goes by each paint's medium, range and name, so a paint with the wrong medium on your shelf ends up in the wrong cup. An ink counts as an alcohol ink when its range or name says "alcohol", and as an acrylic ink otherwise, so an alcohol ink filed without that word is treated as acrylic. Fluorescent and glow-in-the-dark paints are known by their names and ranges too.</li>
+<li><strong>Metallics only come up when you ask for them.</strong> On Flat, the default, no metallic paint is offered, so for gold, silver or steel pick Metallic. A mix for metal predicts the color, not the shine: Kubelka-Munk models pigment, and metal flake doesn't behave like pigment, so paint a test patch before you trust it.</li>
+<li><strong>Swatches are estimates.</strong> A swatch is the paint's color as Chromatory knows it, often worked out from its pigments. Washes, inks and effect paints don't have one true color, as the jacket showed.</li>
+<li><strong>Two paints can share a name.</strong> When two paints share a maker and a name, the range is added so you can tell them apart, like Golden Pyrrole Red in High Flow and in SoFlat on the lips below. When the range is the same too, the paint's code is added, or its swatch color when it has no code: the two Jacquard Pinks in the lips' mixes read <em>Pink (#D76A94)</em> and <em>Pink (#E59AC0)</em>.</li>
+<li><strong>Screens lie a little.</strong> Two monitors show the same hex differently, and a photo carries the light it was taken in.</li>
+</ul>
+<figure class="shot-guide"><img src="assets/color-matching-guide/lips.jpg" width="1100" height="1380" alt="The results for Laura's lips, #c75029, Flat finish: Winsor and Newton Winsor Red, Approximate, 5.8; Golden Pyrrole Red, High Flow Acrylic, 7; Golden Pyrrole Red, SoFlat Matte Acrylic, 7; M. Graham Pyrrol Red, 7; Blick Cadmium Red Hue, 7.1. Mixes, all Jacquard alcohol inks: 2 Santa Fe Red, 1 Pink (#D76A94) and 2 Sunbright Yellow, Very close, 1.1, ratio 2:1:2; 1 Santa Fe Red and 1 Sunbright Yellow, 1.4, ratio 1:1; 2 Santa Fe Red, 1 Pink (#E59AC0) and 2 Sunbright Yellow, 1.5, ratio 2:1:2" loading="lazy" /><figcaption>The lips. Golden Pyrrole Red shows once for each range, and every mix is Jacquard alcohol inks. The first and last mixes use two different Pinks, told apart by their swatch color.</figcaption></figure>
+<p>When a match really matters, trust a test swatch on a primed spoon or a spare bit of plastic over anything on a screen.</p>
+</section>
+
+<section id="trouble"><h2>If it goes wrong</h2>
+<ul>
+<li><strong>A paint you have never shows up.</strong> Look at it on the Paints page. It needs a color, and it has to be marked Have or Low. Varnishes and mediums are left out, since they don't lay down a color.</li>
+<li><strong>Gold comes back as yellow ochre.</strong> Finish is on Flat. Set it to Metallic and press Match again.</li>
+<li><strong>There are no mixes.</strong> None of the mixes it tried beats the best single paint by enough to be worth the trouble. The page says so.</li>
+<li><strong>A mix comes out wrong in the cup.</strong> Check the swatches of the paints in it. If one of them was a guess, set its real color on the Paints page and match again. Some paints also push harder than others: start with less of the strong one.</li>
+<li><strong>Photo matches are all too warm or too green.</strong> The light is in the photo. Calibrate the camera under that light, or take the photo in daylight.</li>
+</ul>
+</section>
+
+<section id="more"><h2>More guides</h2>
+<p>To turn a whole model's colors into paints and mixes at once, see <a href="paint-by-numbers.html">paint by numbers</a>. To keep your shelf up to date so matches name what you really have, see <a href="paints.html">paints</a>. Or see <a href="guides.html">all the guides</a>.</p>
+<p class="credit-line">Laura Bust, sculpt by Nerikson.</p>
+</section>
+
+</div>
+<!-- /content -->
+<nav class="guide-step" aria-label="Next guide"><a class="g-a" href="paints.html"><small>Before this</small><span class="chip">A2</span> Your paints</a><a class="g-a" href="projects.html"><small>Next</small><span class="chip">A4</span> Projects</a></nav>
+</main>
+<nav class="guide-toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#page">The Color match page</a></li><li><a href="#match">Matching a color</a></li><li><a href="#numbers">What the numbers mean</a></li><li><a href="#mixes">Mixes that get closer</a></li><li><a href="#metal">Metal and the Finish setting</a></li><li><a href="#nomix">When no mix helps</a></li><li><a href="#laura">Laura, area by area</a></li><li><a href="#photo">Matching from a photo</a></li><li><a href="#calibrate">Calibrating your camera</a></li><li><a href="#estimate">Paints with no color</a></li><li><a href="#phone">On your phone</a></li><li><a href="#limits">Honest limits</a></li><li><a href="#trouble">If it goes wrong</a></li></ol></nav>
+</div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a>
+      <p class="credits">&copy; <span id="yr"></span> Chromatory. <span data-credits>Miniature shown, with thanks to its sculptor: Laura Bust by Nerikson.</span></p>
+    </div>
+    <div class="links">
+      <span>
+        <a href="guides.html">Guides</a>
+        <a href="tutorials.html">Videos</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:support@chromatory.com">Support</a>
+        <a href="https://discord.gg/UExX6gPhwM" target="_blank" rel="noopener">Discord</a>
+      </span>
+      <span>
+        <a href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener">Microsoft Store</a>
+        <a href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">itch.io</a>
+      </span>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body></html>

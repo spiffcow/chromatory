@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Paint areas on a 3D miniature: a guide to Regions in Chromatory</title>
+<meta name="description" content="How to paint a scheme on a 3D model in Chromatory: areas, Fill and its Edge setting, the brush, the lasso, eyes, blends, surfaces, color schemes and Find areas. Shown on the Laura Bust by Nerikson." />
+<link rel="canonical" href="https://chromatory.com/painting-areas.html" />
+<meta property="og:title" content="Try the scheme before you open a paint pot" />
+<meta property="og:description" content="From a bare gray model to a finished color scheme, one fill at a time. Shown on the Laura Bust by Nerikson." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://chromatory.com/painting-areas.html" />
+<meta property="og:site_name" content="Chromatory" />
+<meta property="og:image" content="https://chromatory.com/assets/painting-areas-guide/hero.jpg" />
+<meta property="og:image:alt" content="The Laura Bust by Nerikson painted in Chromatory: red hair, a teal leather jacket, a cream shirt and a red tie" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#0b0d0f" />
+<link rel="icon" href="assets/chromatory-icon.png" />
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="stylesheet" href="assets/guide.css" />
+</head>
+<body class="guide-page g-b"><a class="skip" href="#content">Skip to content</a>
+<header class="nav"><div class="wrap"><a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a><nav aria-label="Main navigation"><a href="./">Overview</a><a href="guides.html" aria-current="page">Guides</a><a href="tutorials.html">Videos</a><a class="btn primary" href="./#get">Get Chromatory</a></nav></div></header>
+<div class="guide-layout">
+<details class="guide-list" open><summary>All guides</summary><nav aria-label="Guides"><p>Start here</p><ul><li><a class="g-a" href="getting-started.html"><span class="chip">A1</span> Getting started</a></li><li><a class="g-a" href="paints.html"><span class="chip">A2</span> Your paints</a></li><li><a class="g-a" href="color-matching.html"><span class="chip">A3</span> Color matching</a></li><li><a class="g-a" href="projects.html"><span class="chip">A4</span> Projects</a></li></ul><p>Plan the paint</p><ul><li><a class="g-b" href="light-studio.html"><span class="chip">B1</span> The Light Studio</a></li><li><a class="g-b" href="painting-areas.html" aria-current="page"><span class="chip">B2</span> Painting areas</a></li><li><a class="g-b" href="lighting.html"><span class="chip">B3</span> Light for NMM and OSL</a></li><li><a class="g-b" href="paint-by-numbers.html"><span class="chip">B4</span> Paint by numbers</a></li><li><a class="g-b" href="decals-and-masks.html"><span class="chip">B5</span> Decals and masks</a></li></ul><p>Prepare the model</p><ul><li><a class="g-c" href="workbench.html"><span class="chip">C1</span> The workbench</a></li><li><a class="g-c" href="cutting.html"><span class="chip">C2</span> Cutting a model</a></li><li><a class="g-c" href="repair.html"><span class="chip">C3</span> Repairing a mesh</a></li><li><a class="g-c" href="channels.html"><span class="chip">C4</span> Channels and magnets</a></li></ul><p>Print it</p><ul><li><a class="g-d" href="fdm-printing.html"><span class="chip">D1</span> FDM color printing</a></li><li><a class="g-d" href="fdm-supports.html"><span class="chip">D2</span> Supports for FDM</a></li><li><a class="g-d" href="filaments.html"><span class="chip">D3</span> Filaments and test chips</a></li><li><a class="g-d" href="resin-printing.html"><span class="chip">D4</span> Supports for resin</a></li></ul><p>Around the desk</p><ul><li><a class="g-e" href="phone.html"><span class="chip">E1</span> Your phone</a></li><li><a class="g-e" href="assistant.html"><span class="chip">E2</span> The assistant</a></li><li><a class="g-e" href="keyboard.html"><span class="chip">E3</span> Keyboard shortcuts</a></li><li><a class="g-e" href="your-data.html"><span class="chip">E4</span> Your data and backups</a></li></ul></nav></details>
+<main id="content">
+<p class="guide-code"><span class="chip">B2</span> Painting areas</p>
+<details class="guide-here"><summary>On this page</summary><ol><li><a href="#areas">Make a list of areas</a></li><li><a href="#fill">Fill, and the Edge that stops it</a></li><li><a href="#order">Paint the easy things first</a></li><li><a href="#brush">The brush, for what is left</a></li><li><a href="#lasso">The lasso, for soft shapes</a></li><li><a href="#fine">Eyes and other small things</a></li><li><a href="#card">Right-click for the paint card</a></li><li><a href="#undo">Take paint off, undo, revert, delete</a></li><li><a href="#blend">Blend two areas</a></li><li><a href="#surfaces">Matte, satin, metal, glass</a></li><li><a href="#material">Make a surface and keep it</a></li><li><a href="#schemes">Swatches and color schemes</a></li><li><a href="#find">Find areas: let an AI start</a></li><li><a href="#wrong">If it goes wrong</a></li></ol></details>
+<!-- content -->
+<div class="page-heading guide" id="top"><h1>Try the scheme before you open a paint pot</h1>
+<p>In the Regions view you give the model its colors: the jacket teal, the hair red, the buttons brass. Most of it is clicking. You point at a sleeve, Chromatory shows you what a click will take, and you click.</p>
+<p>What you get is a painted model you can light, turn and change your mind about. Everything after it uses these areas too: paint by numbers makes its paint list from them, color printing picks filaments for them, and the masks are cut along them.</p>
+<p>This guide paints one model from bare to finished: the Laura Bust by Nerikson.</p>
+</div>
+
+<div class="guide">
+<figure class="shot-guide"><img src="assets/painting-areas-guide/hero.jpg" width="1520" height="1296" alt="The Laura Bust painted in Chromatory: red hair, green eyes, red lips, a teal leather jacket with brass buttons, a cream shirt and a red tie" loading="lazy" /><figcaption>Where this guide ends up. Laura Bust, sculpt by Nerikson.</figcaption></figure>
+
+<section id="areas"><h2>Make a list of areas</h2>
+<p>Open the model in a scene and press <span class="keys"><kbd>Alt</kbd>+<kbd>3</kbd></span>, or the brush icon in the bar on the left. That is the Regions view. A new scene starts with six areas: Armor, Cloth, Skin, Metal, Leather and Base.</p>
+<figure class="shot-guide"><img src="assets/painting-areas-guide/bare.jpg" width="1520" height="950" alt="The Regions view with a bare gray Laura Bust; the Areas list in the side bar starts with Unpainted, all of the model, and goes on with the six starting areas" loading="lazy" /><figcaption>A new scene. Nothing is painted yet, so <strong>Unpainted</strong>, the first row, says "all of the model".</figcaption></figure>
+<p>The first row is always there. <strong>Unpainted</strong> is everything you have not painted yet, and it has a color and a surface like any other row. It also keeps count: the share next to its name goes down as you work.</p>
+<p>Every other area is a name, a color and a surface. Click a row to open it. Rename the ones you can use and add the rest with <strong>+ Add area</strong> at the foot of the list. For Laura that became Jacket, Shirt, Skin, Metal, Hair and Tie, and later a few small ones for the eyes and lips.</p>
+<figure class="panel-shot"><img src="assets/painting-areas-guide/area-editor.jpg" width="760" height="600" alt="One area open in the list: its color, its name, Transition, delete, swatches, type, surface and Gives off light" loading="lazy" /><figcaption>One area open. The color box and the name are at the top, the surface below.</figcaption></figure>
+<p>Do not worry about the exact colors now. An area keeps its paint when you change its color, so you can block the model in first and choose later.</p>
+<p>A painted row lights up on the model while the pointer rests on it. That is the quick way to find out where "Leather" went.</p>
+</section>
+
+<section id="fill"><h2>Fill, and the Edge that stops it</h2>
+<p>Press <strong>Paint regions</strong>. The button changes to <strong>Painting</strong>, and three tools appear under it: Brush, Fill and Lasso. Pick <strong>Fill</strong>, open the area you want to paint with, and point at the model.</p>
+<figure class="shot-guide"><img src="assets/painting-areas-guide/fill-preview.jpg" width="1520" height="950" alt="Fill is on and the pointer rests on the left sleeve, which is tinted blue with a dashed line round it" loading="lazy" /><figcaption>The blue tint and the dashed line are exactly what a click will paint. Here it is one sleeve, up to the shoulder seam.</figcaption></figure>
+<p>Fill spreads from the spot you point at until it meets an edge that stands out enough. How much is enough is the <strong>Edge</strong> slider. Low, and a soft crease stops it. High, and it runs through creases and only stops at something sharp.</p>
+<div class="trio">
+<figure><img src="assets/painting-areas-guide/edge-20.jpg" width="520" height="469" alt="At Edge 20 the fill takes only one lapel of the jacket" loading="lazy" /><figcaption>Edge 20: one lapel.</figcaption></figure>
+<figure><img src="assets/painting-areas-guide/edge-42.jpg" width="520" height="469" alt="At Edge 42 the fill takes the front of the jacket on both sides, but not the collar" loading="lazy" /><figcaption>Edge 42: the jacket front, both sides.</figcaption></figure>
+<figure><img src="assets/painting-areas-guide/edge-50.jpg" width="520" height="469" alt="At Edge 50 the fill takes the collar as well and spills into the shirt and the hair" loading="lazy" /><figcaption>Edge 50: too far. It has run into the shirt and the hair.</figcaption></figure>
+</div>
+<p>You do not need to reach for the slider. Hold <kbd>Ctrl</kbd> and turn the mouse wheel over the model, and the preview grows and shrinks while you watch. Add <kbd>Shift</kbd> for steps of five degrees. Stop just before it leaks, then click.</p>
+<p>There is no right number. It depends on how crisp the sculpt is, and it changes from part to part. On this bust 20 suits a lapel or a button, and 42 takes the front of the jacket. 50 only works for the whole jacket once the shirt, the tie and the hair are painted, as you will see next.</p>
+</section>
+
+<section id="order"><h2>Paint the easy things first</h2>
+<p>A fill stops at paint of another color. That one rule makes the rest easy: every area you finish becomes a fence for the next one.</p>
+<div class="pair">
+<figure><img src="assets/painting-areas-guide/fence-face.jpg" width="760" height="686" alt="The face is painted and the hair is tinted blue up to the hairline" loading="lazy" /><figcaption>The skin is done, so the hair stops at the hairline.</figcaption></figure>
+<figure><img src="assets/painting-areas-guide/fence-jacket.jpg" width="760" height="686" alt="Shirt, tie, skin and hair are painted, and the blue preview covers only the jacket at Edge 50" loading="lazy" /><figcaption>The same Edge 50 that spilled before. With the shirt, tie and hair done it takes the jacket and nothing else.</figcaption></figure>
+</div>
+<p>So start with what is easy to pick out, often skin, a tie or a belt, and leave the big part with many folds for last. By then it has nowhere to leak to.</p>
+<p>You can also drag with Fill. Every patch the pointer crosses gets filled, which is just right for hair, feathers and chain, where each strand is a patch. Keep off what is already painted, though. Paint fences a fill that starts somewhere else, but a fill that starts on a painted patch repaints it: touch the cheek while you drag across the eyelashes, and the whole face changes color. <span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> puts it back.</p>
+<div class="pair">
+<figure><img src="assets/painting-areas-guide/drag-before.jpg" width="760" height="730" alt="The back of the hair with several strands still gray" loading="lazy" /><figcaption>Some strands are still bare.</figcaption></figure>
+<figure><img src="assets/painting-areas-guide/drag-after.jpg" width="760" height="730" alt="The same view with nearly all the strands red" loading="lazy" /><figcaption>One drag across them with Fill.</figcaption></figure>
+</div>
+</section>
+
+<section id="brush"><h2>The brush, for what is left</h2>
+<p>Fill gets you most of the way. The <strong>Brush</strong> does the rest: a bit of jacket showing between two locks of hair, a seam the fill stopped short of. Drag to paint. The ring is the size of the mark, and the slider gives its width on the model in millimeters.</p>
+<figure class="shot-guide"><img src="assets/painting-areas-guide/brush.jpg" width="1520" height="950" alt="The Brush tool at 5.4 mm, its white ring on the hair at the back of the bust" loading="lazy" /><figcaption>A 5.4 mm brush. <kbd>Ctrl</kbd> and the wheel changes the size here as well, and so do <kbd>[</kbd> and <kbd>]</kbd>.</figcaption></figure>
+<p>If you go over the line, do not scrub it out. Open the area that should be there, pick Fill and point at the spill. When the blue covers the spill and nothing else, one click puts it right. If the blue runs on into the rest of that color, go over the spill with a small brush instead.</p>
+<div class="pair">
+<figure><img src="assets/painting-areas-guide/spill.jpg" width="760" height="486" alt="A blob of hair color on the jacket, tinted blue by the Fill preview" loading="lazy" /><figcaption>Hair color spilled on the collar. Fill, with Jacket open, takes just the spill.</figcaption></figure>
+<figure><img src="assets/painting-areas-guide/spill-clean.jpg" width="760" height="486" alt="The collar clean again" loading="lazy" /><figcaption>One click later.</figcaption></figure>
+</div>
+<p><strong>Soak through</strong> is off to begin with, and most of the time you want it off. The brush then stays on the surface it touches, so the lining of a cloak stays clean while you paint the outside. Tick it and the brush paints everything inside its reach, both sides of something thin at once. Use it for gaps the pointer cannot get into, and turn the model round afterward to see what it caught.</p>
+</section>
+
+<section id="lasso"><h2>The lasso, for soft shapes</h2>
+<p>Lips have no crisp edge all the way round, so Fill has nothing to stop at. This is what the <strong>Lasso</strong> is for. Open the area for the lips, pick Lasso and click points round them. Between two points the line follows the sharpest crease it can find. Hold <kbd>Alt</kbd> to get a straight line instead. When you are nearly round, press <strong>Close loop</strong> or <kbd>Enter</kbd>, then <strong>Fill area</strong>, and click inside the line.</p>
+<div class="trio">
+<figure><img src="assets/painting-areas-guide/lasso-points.jpg" width="520" height="360" alt="A line of points drawn along the upper lip and part of the lower lip" loading="lazy" /><figcaption>Nine points in, along the upper lip.</figcaption></figure>
+<figure><img src="assets/painting-areas-guide/lasso-closed.jpg" width="520" height="360" alt="The line closed all the way round the mouth" loading="lazy" /><figcaption>The loop is closed.</figcaption></figure>
+<figure><img src="assets/painting-areas-guide/lasso-done.jpg" width="520" height="360" alt="The lips painted red with a clean outline" loading="lazy" /><figcaption>Filled with one click inside.</figcaption></figure>
+</div>
+<p><strong>Undo point</strong> takes back the last point, and <strong>Clear lines</strong> takes them all away. For a band that goes round, like a belt or a ring, draw one loop, press <strong>New line</strong> and draw the second. Then fill between them.</p>
+<p>The same lines can become a mask for the airbrush. That is in <a href="decals-and-masks.html">decals and masks</a>.</p>
+</section>
+
+<section id="fine"><h2>Eyes and other small things</h2>
+<p>Zoom in until the eye fills the window and bring the brush down to a few tenths of a millimeter. A mark has a clean edge at any size, even where the model is made of big triangles. The model itself does not change, the detail is in the paint.</p>
+<div class="pair">
+<figure><img src="assets/painting-areas-guide/fine-before.jpg" width="760" height="507" alt="Close up of an eye with a white eyeball, a gray iris and gray lashes, and the ring of a 0.3 mm brush on it" loading="lazy" /><figcaption>A 0.3 mm brush on the iris.</figcaption></figure>
+<figure><img src="assets/painting-areas-guide/fine-after.jpg" width="760" height="507" alt="The same eye finished: green iris, black pupil and dark brown lashes" loading="lazy" /><figcaption>Iris and pupil with the brush, lashes with Fill.</figcaption></figure>
+</div>
+<p>Give the eye white, the iris and the pupil an area each. It sounds like a lot for one eye. But then you can try green, brown and blue with one click, and paint by numbers gives each of them a paint.</p>
+</section>
+
+<section id="card"><h2>Right-click for the paint card</h2>
+<p>While you paint, the list and the tools can come to you. Right-click the model:</p>
+<figure class="panel-shot"><img src="assets/painting-areas-guide/card.jpg" width="760" height="970" alt="The paint card beside the pointer: the area under it and the part's name, Paint with that area and its key I, all the areas with their colors, the tool, and the size of the brush" loading="lazy" /></figure>
+<p>The card names the area under the pointer. <strong>Paint with</strong> picks that one up, like a pipette, and <kbd>I</kbd> does the same without the card. Below it are all your areas, the tool, and the size of the brush or the Edge of Fill.</p>
+<p>A drag with the right button still moves the view. It never paints and never takes paint off.</p>
+</section>
+
+<section id="undo"><h2>Take paint off, undo, revert, delete</h2>
+<p>To take paint off, paint with <strong>Unpainted</strong>. Click its row, or press <kbd>E</kbd>, and Brush, Fill and Lasso all work as before. The spot then shows the unpainted surface, not the color that was there before the last one.</p>
+<figure class="shot-guide"><img src="assets/painting-areas-guide/unpainted.jpg" width="1520" height="950" alt="The Regions view with Unpainted open in the list: its share of the model, Show, its color and surface; on the model a gray stripe runs down the teal sleeve" loading="lazy" /><figcaption>One stroke of Unpainted down the sleeve. Its row is open here, with its color and its surface.</figcaption></figure>
+<p>The same row finds what you missed. Press <strong>Show</strong> and every unpainted spot lights up pink. Press it again to switch it off.</p>
+<figure class="shot-guide"><img src="assets/painting-areas-guide/unpainted-show.jpg" width="1520" height="950" alt="Show pressed on the Unpainted row, which says 1% of the model: a strand of the red hair, the cigarette and a patch on the hem of the jacket glow pink" loading="lazy" /><figcaption>1% to go: a strand of hair, the cigarette and a patch on the hem.</figcaption></figure>
+<ul>
+<li><span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> takes back one stroke or fill at a time, the last six of them. <span class="keys"><kbd>Ctrl</kbd>+<kbd>Y</kbd></span> does it again.</li>
+<li><strong>Clear</strong> takes the paint off every part of the scene, and one undo brings all of it back.</li>
+</ul>
+<p>Undo cannot help you with the next two, so look before you press:</p>
+<ul>
+<li><strong>Revert</strong>, the button beside the words "Save scene keeps it", drops all the painting and every change to the areas since you last saved. It does not ask first.</li>
+<li>The trash can in an area's editor deletes the area. What was painted with it becomes Unpainted, on every part, and you cannot undo anything you did before it either. Chromatory asks first if the area has paint on it. Afterward only <strong>Revert</strong> can bring the area back, and only if it was in your last save. You then lose everything else you painted since that save.</li>
+</ul>
+<p>The painting is part of the scene once you press <strong>Save scene</strong>. If you go to another view with unsaved paint, you are asked whether to save it, keep it unsaved or throw it away.</p>
+</section>
+
+<section id="blend"><h2>Blend two areas</h2>
+<p>A transition area runs from one color to another. Rosy cheeks are a good one to try. Make an area called Blush in a rosy red, press <strong>+ Transition area</strong>, choose Skin and Blush, leave it on <strong>Gradient</strong>, and press <strong>Add</strong>.</p>
+<figure class="panel-shot"><img src="assets/painting-areas-guide/transition-form.jpg" width="760" height="360" alt="The form for a new transition area: from Skin to Blush, Gradient, a strip of the colors and Add" loading="lazy" /><figcaption>From one area to the other. The strip shows what it will paint.</figcaption></figure>
+<p>Paint the transition over the whole cheek with a wide brush first, then a small stroke of Blush in the middle. The transition is Skin where it touches the skin, Blush where it touches the blush, and every step in between.</p>
+<div class="trio">
+<figure><img src="assets/painting-areas-guide/transition-flat.jpg" width="520" height="473" alt="The cheek with a flat orange patch round a small red stroke" loading="lazy" /><figcaption><strong>One color</strong>: the whole patch in one step between the two.</figcaption></figure>
+<figure><img src="assets/painting-areas-guide/transition-gradient.jpg" width="520" height="473" alt="The same patch as a smooth gradient from skin to red" loading="lazy" /><figcaption><strong>Gradient</strong>: it follows the surface from one area to the other.</figcaption></figure>
+<figure><img src="assets/painting-areas-guide/transition-soft.jpg" width="520" height="473" alt="The same gradient with a softer blush color" loading="lazy" /><figcaption>A softer Blush. The blend followed by itself.</figcaption></figure>
+</div>
+<p>This is good for deciding where a blend starts and how far it goes, before you do it with a brush in your hand. For light and shadow you do not need it: the lights already shade every area, and paint by numbers turns that into bands of paint.</p>
+</section>
+
+<section id="surfaces"><h2>Matte, satin, metal, glass</h2>
+<p>The dropdown in the area's editor says how the paint takes the light. It matters more than you might think. These four jackets have the same color and the same lights.</p>
+<div class="pair">
+<figure><img src="assets/painting-areas-guide/surface-matte.jpg" width="760" height="563" alt="The jacket in matte teal, with soft even light and no shine" loading="lazy" /><figcaption><strong>Matte</strong>: cloth, primer, most acrylics.</figcaption></figure>
+<figure><img src="assets/painting-areas-guide/surface-satin.jpg" width="760" height="563" alt="The jacket in satin teal, with soft streaks of light along the folds" loading="lazy" /><figcaption><strong>Satin</strong>: worn leather, healthy skin, hair.</figcaption></figure>
+</div>
+<div class="pair">
+<figure><img src="assets/painting-areas-guide/surface-gloss.jpg" width="760" height="563" alt="The jacket in gloss teal, with small hard highlights" loading="lazy" /><figcaption><strong>Gloss</strong>: patent leather, wet things, varnish.</figcaption></figure>
+<figure><img src="assets/painting-areas-guide/surface-metal.jpg" width="760" height="563" alt="The jacket as teal metal, dark with bright reflections" loading="lazy" /><figcaption><strong>Metal</strong>: the color moves into the reflections and the rest goes dark.</figcaption></figure>
+</div>
+<p><strong>Same as Unpainted</strong> means the area takes the surface of the Unpainted row, whatever you chose there. With any other surface there are two sliders under the dropdown, <strong>Metal</strong> and <strong>Rough</strong>, to fine-tune it.</p>
+<div class="trio">
+<figure><img src="assets/painting-areas-guide/earring-metal.jpg" width="520" height="461" alt="A gold earring" loading="lazy" /><figcaption>Metal, for the gold earring.</figcaption></figure>
+<figure><img src="assets/painting-areas-guide/earring-gem.jpg" width="520" height="461" alt="The same earring as a glowing red gem" loading="lazy" /><figcaption><strong>Gem</strong>: light goes in on one side and comes out on the other, as in a painted jewel.</figcaption></figure>
+<figure><img src="assets/painting-areas-guide/earring-translucent.jpg" width="520" height="461" alt="The same earring as see-through red glass" loading="lazy" /><figcaption><strong>Translucent</strong>: you see through it.</figcaption></figure>
+</div>
+<p>A gem has a <strong>Window</strong> and a <strong>Glow</strong> value, set for each area, so a tiny lens and a big brooch can differ. A translucent area has an <strong>Opacity</strong>. When there is one in the scene, a tick appears under the list: <strong>Smooth glass for translucent areas</strong>. With it on you get clear glass. Without it you get something frosted, like a resin effect part.</p>
+<div class="trio">
+<figure><img src="assets/painting-areas-guide/wave-satin.jpg" width="520" height="468" alt="The Price of Magic with a solid magenta wave of magic" loading="lazy" /><figcaption>A solid satin wave.</figcaption></figure>
+<figure><img src="assets/painting-areas-guide/wave-translucent.jpg" width="520" height="468" alt="The same wave see-through, with the base showing behind it" loading="lazy" /><figcaption>Translucent, at 0.35.</figcaption></figure>
+<figure><img src="assets/painting-areas-guide/wave-smoke.jpg" width="520" height="468" alt="The same wave as dark smoke with bright magenta fire in its folds, lighting the robe" loading="lazy" /><figcaption><strong>Smoke</strong>.</figcaption></figure>
+</div>
+<p>Smoke has fire inside. Where the sculpt is thick or folded the fire shows through, the outside takes the smoke color, and it lights whatever stands next to it. It is made for flames, spell effects and campfires.</p>
+<figure class="shot-guide"><img src="assets/painting-areas-guide/fire.jpg" width="1200" height="864" alt="A campfire under a kettle, glowing orange between the logs and lighting the stones around it" loading="lazy" /><figcaption>The campfire in A Moment of Rest is a smoke area too. Sculpt by Nerikson.</figcaption></figure>
+<p>Any area can give off light, not only smoke. That is how you plan glow effects. The <a href="lighting.html#osl">lighting guide</a> has a worked example.</p>
+</section>
+
+<section id="material"><h2>Make a surface and keep it</h2>
+<p>Open the <strong>Unpainted</strong> row and its dropdown has Silver NMM, Gold NMM, Real metal, Gloss, Satin and Matte paint, in any color. NMM is <a href="lighting.html#nmm">non-metallic metal</a>, metal painted without metallic paint. Every area set to Same as Unpainted follows the choice. If none of them is right, open the <strong>Material editor</strong> at the foot of the panel and press the plus. It copies the surface you have now, and you change it from there.</p>
+<figure class="shot-guide"><img src="assets/painting-areas-guide/material-editor.jpg" width="1520" height="950" alt="Lord Celestian Prime with dark blue metal armor and the Material editor open: name, color, metal, rough, coat and env" loading="lazy" /><figcaption>Blued steel for Lord Celestian Prime, from Silver NMM. Every change shows on the model at once. Sculpt by Rescale Miniatures.</figcaption></figure>
+<ul>
+<li><strong>Metal</strong>: 0 is paint, 1 is bare metal.</li>
+<li><strong>Rough</strong>: 0 is a mirror, 1 is dead matte.</li>
+<li><strong>Coat</strong>: a layer of varnish on top.</li>
+<li><strong>Env</strong>: how much of the surroundings it reflects.</li>
+</ul>
+<p>Give it a name and press <strong>Save</strong>, and it joins Unpainted's dropdown in every scene. Changed your mind? Press <strong>Close</strong>, then set the surface and the color again on the Unpainted row. Until you do, the model keeps showing the one you were trying.</p>
+</section>
+
+<section id="schemes"><h2>Swatches and color schemes</h2>
+<p>If you have a <a href="paints.html">palette</a> of paints, pick it in the dropdown that says "No swatches". Its paints show up as swatches under the color box, and one click gives the area the color of a paint you have.</p>
+<figure class="panel-shot"><img src="assets/painting-areas-guide/swatches.jpg" width="760" height="800" alt="The Metal area with the swatches of a palette under its color box" loading="lazy" /><figcaption>A palette's paints in the area's editor.</figcaption></figure>
+<p>A color scheme is something else. It remembers which color and surface each <em>kind</em> of area gets: jacket teal and satin, hair red and satin, metal gold. Choose <strong>Save these areas as a color scheme…</strong> in the <strong>Scheme</strong> dropdown, untick what should stay out, and give it a name.</p>
+<figure class="panel-shot"><img src="assets/painting-areas-guide/scheme-save.jpg" width="760" height="1023" alt="The dialog that saves the areas as a color scheme named Teal jacket, with a tick, a color and a surface for each area" loading="lazy" /><figcaption>Saving the scheme.</figcaption></figure>
+<p>Now you can go wild. Change the colors, save that as a second scheme, and switch between them from the dropdown.</p>
+<div class="pair">
+<figure><img src="assets/painting-areas-guide/scheme-teal.jpg" width="760" height="869" alt="Laura with red hair and a teal jacket" loading="lazy" /><figcaption>Teal jacket.</figcaption></figure>
+<figure><img src="assets/painting-areas-guide/scheme-plum.jpg" width="760" height="869" alt="Laura with blond hair, a plum jacket, a blue tie and silver buttons" loading="lazy" /><figcaption>Plum jacket. Same paint job, other colors.</figcaption></figure>
+</div>
+<p>Before a scheme goes on, you see which area takes which color. An area is looked up by its name, and if that is not in the scheme, by its <strong>Type</strong>. Say your scheme has "Cloth" and this model has a "Cape": set the cape's type to Cloth and it takes the cloth color.</p>
+<figure class="shot-guide"><img src="assets/painting-areas-guide/scheme-apply.jpg" width="1520" height="950" alt="The Apply Teal jacket dialog: each area of the scene, the type it takes and the color it will get" loading="lazy" /><figcaption>Left is what the area has now, right is what it gets. <strong>Apply</strong> is one step of undo.</figcaption></figure>
+<p>This is how you keep an army together: save one scheme, then pick it in the scene of each model, check the list and press Apply.</p>
+</section>
+
+<section id="find"><h2>Find areas: let an AI start</h2>
+<p>On a model with a lot going on, <strong>Find areas…</strong> can do the first round for you. An AI that you have connected looks at pictures of the whole figure, or of one part if you pick one, says what it sees, and fills those areas in. It is a start to work from, not a finished paint job.</p>
+<p>You need an AI that can read pictures, chosen for Photo reading in the <a href="assistant.html">assistant's</a> AI settings. It can be one in the cloud or one that runs on your computer. Before anything is sent, the panel tells you where the pictures go and how many there are:</p>
+<figure class="panel-shot"><img src="assets/painting-areas-guide/find-start.jpg" width="760" height="616" alt="The Find areas panel before it starts: which AI, Colors set to None, about 15 plain gray pictures go to it and the model file is not sent, Start and Cancel" loading="lazy" /><figcaption>Before Start. Here the AI is one that runs on this computer.</figcaption></figure>
+<ol>
+<li>Leave <strong>Colors</strong> on <strong>None</strong> to find the areas only. If an image AI should pick colors for them too, read <a href="#find-colors">With colors</a> before you go on.</li>
+<li>Press <strong>Start</strong>. A bar shows how far it is and how long it has been at it. After a while you get a list of the areas it saw. Rename them, join two that should be one, remove what you do not want, and press <strong>Continue</strong>: only what is on the list gets filled in.</li>
+<li>It then points at each area and Chromatory fills them in. That takes a few minutes, and with an AI in the cloud it uses your plan.</li>
+<li>You get a preview. Turn the model and look it over, the back too. Stripes mean it was not sure there. Nothing is painted until you press <strong>Accept</strong>, and <strong>Discard</strong> leaves the model as it was.</li>
+</ol>
+
+<p>Paint that is already on the part stays as it is. Only unpainted spots get filled.</p>
+<h3>Refine</h3>
+<p>With Claude Code set to Opus or Fable there is a third button under the preview, <strong>Refine</strong>. The AI goes over the areas once more, up close, and tries to mend what it got wrong. The line above the button says what that takes: about 70 more pictures sent to Claude Code, and about 7 minutes. Look the new preview over as you did the first.</p>
+<p>You can stop it early and keep what it has mended by then, or cancel and be back at the choice. Afterward a <strong>Show</strong> dropdown switches the model between <em>The refined areas</em> and <em>The areas as found</em>. <strong>Accept</strong> paints the one you are looking at.</p>
+<div class="pair">
+<figure><img src="assets/painting-areas-guide/refine-found.jpg" width="732" height="284" alt="The foot of the Find areas panel: the areas found, a note about doubtful patches, and Accept, Refine and Discard" loading="lazy" /><figcaption>The first pass, waiting for your answer.</figcaption></figure>
+<figure><img src="assets/painting-areas-guide/refine-show.jpg" width="732" height="284" alt="The same panel after Refine: a Show dropdown with The refined areas, and Accept and Discard" loading="lazy" /><figcaption>After Refine. This one was stopped after a minute and a half.</figcaption></figure>
+</div>
+<h3 id="find-colors">With colors</h3>
+<p>Before you press Start, set <strong>Colors</strong> to <strong>Colored in by the image AI</strong>. An image AI then colors four of the gray pictures first. You can give it a photo to follow, a few words such as "dark green leather jacket, mustard yellow shirt", both, or nothing at all. This needs an image AI as well, and cloud consent in the AI settings.</p>
+<figure class="shot-guide"><img src="assets/painting-areas-guide/found-colored.jpg" width="1520" height="366" alt="Four pictures of the Laura Bust from four sides, colored in by an image AI: red hair, teal jacket with gold trim, cream shirt" loading="lazy" /><figcaption>Four colored pictures from a real run, with no photo and no words given. Laura Bust, sculpt by Nerikson.</figcaption></figure>
+<p>The run stops here so you can look at them, and it pays to be picky. Tick <strong>again</strong> under a picture that is wrong, type what should change and press <strong>Make again</strong>. When you are happy, press <strong>Use these colors</strong>, and it goes on to the list of areas.</p>
+<figure class="shot-guide"><img src="assets/painting-areas-guide/found-preview.jpg" width="1000" height="560" alt="The preview of the same run: areas in flat colors with white stripes across the jacket and the lower face, and the list of found areas with how much of the model each covers" loading="lazy" /><figcaption>The preview of that run. The stripes on the jacket and the chin say: check here. The note "the pictures disagree" says the same about a color.</figcaption></figure>
+<figure class="shot-guide"><img src="assets/painting-areas-guide/found-done.jpg" width="926" height="430" alt="The same bust after Accept, from the front and from behind, in its found colors" loading="lazy" /><figcaption>After <strong>Accept</strong>. The jacket, the hair and the revolver came out well. The eyes and some small things still needed a brush.</figcaption></figure>
+<p>You get one flat color for each area. It does not copy shading or highlights from the pictures, and <span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> takes the whole result back in one step.</p>
+</section>
+
+<section id="wrong"><h2>If it goes wrong</h2>
+<h3>The whole model lights up blue</h3>
+<p>Edge is too high for this sculpt. Hold <kbd>Ctrl</kbd> and roll the wheel down until the tint stops where you want it.</p>
+<h3>A fill leaves specks and thin slivers</h3>
+<p>Small creases stopped it. Drag with Fill across them, or go over them with the brush.</p>
+<h3>One click and half the model changed color</h3>
+<p>You clicked on something already painted, and the whole patch took the new color. <span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span>.</p>
+<h3>The brush stopped painting</h3>
+<p>Some things end the painting: choosing a look, turning on paint by numbers, moving a part. The line at the bottom of the stage says which:</p>
+<div class="says"><p>Painting ended: a look was picked</p></div>
+<p>Press <strong>Paint regions</strong> to go on.</p>
+<h3>This part can take no more fine marks until you save the scene</h3>
+<p>Very fine marks take room. Save the scene and carry on.</p>
+<h3>No AI that can look at pictures is set up</h3>
+<p>Find areas needs one. Open the assistant's AI settings and choose one for Photo reading. Everything else on this page works without any AI.</p>
+<h3>What it cannot do</h3>
+<ul>
+<li>It paints color, not texture. Freehand patterns are possible with a fine brush, but a badge or a rune is quicker as a <a href="decals-and-masks.html">decal</a>.</li>
+<li>The colors on your screen are not the colors in your pots. <a href="color-matching.html">Color matching</a> and paint by numbers find the paints that come closest.</li>
+<li>If a kit has several parts, a lasso line stays on the part where it started.</li>
+</ul>
+</section>
+
+<section id="more"><h2>More guides</h2>
+<p>Next, give the painted model some light: <a href="lighting.html">planning highlights and glow</a>. When it looks right, <a href="paint-by-numbers.html">paint by numbers</a> turns it into a list of paints. Or see <a href="guides.html">all the guides</a>.</p>
+<p class="credit-line">Laura Bust, The Price of Magic and A Moment of Rest, sculpts by Nerikson. Lord Celestian Prime, sculpt by Rescale Miniatures.</p>
+</section>
+
+</div>
+<!-- /content -->
+<nav class="guide-step" aria-label="Next guide"><a class="g-b" href="light-studio.html"><small>Before this</small><span class="chip">B1</span> The Light Studio</a><a class="g-b" href="lighting.html"><small>Next</small><span class="chip">B3</span> Light for NMM and OSL</a></nav>
+</main>
+<nav class="guide-toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#areas">Make a list of areas</a></li><li><a href="#fill">Fill, and the Edge that stops it</a></li><li><a href="#order">Paint the easy things first</a></li><li><a href="#brush">The brush, for what is left</a></li><li><a href="#lasso">The lasso, for soft shapes</a></li><li><a href="#fine">Eyes and other small things</a></li><li><a href="#card">Right-click for the paint card</a></li><li><a href="#undo">Take paint off, undo, revert, delete</a></li><li><a href="#blend">Blend two areas</a></li><li><a href="#surfaces">Matte, satin, metal, glass</a></li><li><a href="#material">Make a surface and keep it</a></li><li><a href="#schemes">Swatches and color schemes</a></li><li><a href="#find">Find areas: let an AI start</a></li><li><a href="#wrong">If it goes wrong</a></li></ol></nav>
+</div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a>
+      <p class="credits">&copy; <span id="yr"></span> Chromatory. <span data-credits>Miniatures shown, with thanks to their sculptors: Laura Bust, The Price of Magic and A Moment of Rest by Nerikson, Lord Celestian Prime by Rescale Miniatures.</span></p>
+    </div>
+    <div class="links">
+      <span>
+        <a href="guides.html">Guides</a>
+        <a href="tutorials.html">Videos</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:support@chromatory.com">Support</a>
+        <a href="https://discord.gg/UExX6gPhwM" target="_blank" rel="noopener">Discord</a>
+      </span>
+      <span>
+        <a href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener">Microsoft Store</a>
+        <a href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">itch.io</a>
+      </span>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body></html>

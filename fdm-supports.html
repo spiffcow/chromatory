@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Supports for FDM in Chromatory · stand a part well and hold it up</title>
+<meta name="description" content="How a part stands on a filament printer's plate decides how much of its shading prints. Pick a stand, choose trees or thin rods, move the tips by hand and export a 3MF with the supports in it. Shown on Celestial Champion by Rescale Miniatures." />
+<link rel="canonical" href="https://chromatory.com/fdm-supports.html" />
+<meta property="og:title" content="Supports for FDM in Chromatory" />
+<meta property="og:description" content="How a part stands on a filament printer's plate decides how much of its shading prints. Pick a stand, choose trees or thin rods, move the tips by hand and export a 3MF with the supports in it. Shown on Celestial Champion by Rescale Miniatures." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://chromatory.com/fdm-supports.html" />
+<meta property="og:site_name" content="Chromatory" />
+<meta property="og:image" content="https://chromatory.com/assets/fdm-supports-guide/every-part.jpg" />
+<meta property="og:image:alt" content="Celestial Champion, sculpt by Rescale Miniatures: all six parts stood on the plate in Chromatory with thin blue rods and green places for trees" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#0b0d0f" />
+<link rel="icon" href="assets/chromatory-icon.png" />
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="stylesheet" href="assets/guide.css" />
+</head>
+<body class="guide-page g-d"><a class="skip" href="#content">Skip to content</a>
+<header class="nav"><div class="wrap"><a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a><nav aria-label="Main navigation"><a href="./">Overview</a><a href="guides.html" aria-current="page">Guides</a><a href="tutorials.html">Videos</a><a class="btn primary" href="./#get">Get Chromatory</a></nav></div></header>
+<div class="guide-layout">
+<details class="guide-list" open><summary>All guides</summary><nav aria-label="Guides"><p>Start here</p><ul><li><a class="g-a" href="getting-started.html"><span class="chip">A1</span> Getting started</a></li><li><a class="g-a" href="paints.html"><span class="chip">A2</span> Your paints</a></li><li><a class="g-a" href="color-matching.html"><span class="chip">A3</span> Color matching</a></li><li><a class="g-a" href="projects.html"><span class="chip">A4</span> Projects</a></li></ul><p>Plan the paint</p><ul><li><a class="g-b" href="light-studio.html"><span class="chip">B1</span> The Light Studio</a></li><li><a class="g-b" href="painting-areas.html"><span class="chip">B2</span> Painting areas</a></li><li><a class="g-b" href="lighting.html"><span class="chip">B3</span> Light for NMM and OSL</a></li><li><a class="g-b" href="paint-by-numbers.html"><span class="chip">B4</span> Paint by numbers</a></li><li><a class="g-b" href="decals-and-masks.html"><span class="chip">B5</span> Decals and masks</a></li></ul><p>Prepare the model</p><ul><li><a class="g-c" href="workbench.html"><span class="chip">C1</span> The workbench</a></li><li><a class="g-c" href="cutting.html"><span class="chip">C2</span> Cutting a model</a></li><li><a class="g-c" href="repair.html"><span class="chip">C3</span> Repairing a mesh</a></li><li><a class="g-c" href="channels.html"><span class="chip">C4</span> Channels and magnets</a></li></ul><p>Print it</p><ul><li><a class="g-d" href="fdm-printing.html"><span class="chip">D1</span> FDM color printing</a></li><li><a class="g-d" href="fdm-supports.html" aria-current="page"><span class="chip">D2</span> Supports for FDM</a></li><li><a class="g-d" href="filaments.html"><span class="chip">D3</span> Filaments and test chips</a></li><li><a class="g-d" href="resin-printing.html"><span class="chip">D4</span> Supports for resin</a></li></ul><p>Around the desk</p><ul><li><a class="g-e" href="phone.html"><span class="chip">E1</span> Your phone</a></li><li><a class="g-e" href="assistant.html"><span class="chip">E2</span> The assistant</a></li><li><a class="g-e" href="keyboard.html"><span class="chip">E3</span> Keyboard shortcuts</a></li><li><a class="g-e" href="your-data.html"><span class="chip">E4</span> Your data and backups</a></li></ul></nav></details>
+<main id="content">
+<p class="guide-code"><span class="chip">D2</span> Supports for FDM</p>
+<details class="guide-here"><summary>On this page</summary><ol><li><a href="#stage">Open the print stage</a></li><li><a href="#stand">How a part stands</a></li><li><a href="#colors">See the colors on the plate</a></li><li><a href="#turn">Turn it by hand</a></li><li><a href="#supports">Trees, rods or trunks</a></li><li><a href="#places">Read the places, and switch one</a></li><li><a href="#tips">Move the tips by hand</a></li><li><a href="#rods">What the rods look like, and why</a></li><li><a href="#every">Every part in one go</a></li><li><a href="#export">Export it from here</a></li><li><a href="#slicer">What to check in the slicer</a></li><li><a href="#trial">In the free trial</a></li><li><a href="#wrong">If it goes wrong</a></li><li><a href="#limits">Honest limits</a></li></ol></details>
+<!-- content -->
+<div class="page-heading guide" id="top"><h1>Stand it well, then hold it up</h1>
+<p>A miniature printed in filament has two problems. A blend of two spools only reads as a color on a wall, so a part lying flat loses its shading. And whatever hangs out too far over nothing needs something under it, which leaves a mark where it touched.</p>
+<p>Both come down to the same question: which way up does the part stand? <strong>Supports</strong>, in the bar on the left of the studio, answers it. It tries dozens of ways to stand each part, says what each one costs you, and then puts supports under what is left hanging: trees that your slicer (the program that gets a model ready for the printer) grows, rods or hollow trunks that Chromatory makes, or a mix.</p>
+<p>This guide uses <strong>Celestial Champion by Rescale Miniatures</strong>, the kit from the <a href="fdm-printing.html">FDM color printing</a> guide, planned for four spools at 0.12 mm layers and a 0.4 mm nozzle.</p>
+</div>
+
+<div class="guide">
+
+<section id="stage"><h2>Open the print stage</h2>
+<p>In <strong>FDM tools</strong>, press <strong>Stand the parts…</strong> on the Stand row. Or open <strong>Supports</strong> in the bar on the left and set <strong>Printer</strong>, the first row, to <strong>FDM</strong>. The same page serves both kinds of printer, and Chromatory remembers which one you picked last. (For a resin printer, see <a href="resin-printing.html">Resin printing</a>.)</p>
+<figure class="shot-guide"><img src="assets/fdm-supports-guide/stage.jpg" width="1520" height="950" alt="The Supports page on Printer FDM: the halberd of Celestial Champion standing on its blade with blue rods under it, the other parts of the kit dimmed behind it, the settings on the left and a layer slider on the right" loading="lazy" /><figcaption>The print stage, with the champion's halberd in hand and the rest of the kit waiting. On the left, from top to bottom: how it stands, what holds it up, and the file.</figcaption></figure>
+<p>Each part of your scene stands on the plate by itself, at the size it has in the scene. Nothing here moves anything in the scene. Go back to the studio and the champion is assembled the way you left him.</p>
+<p>Pick the part you are working on in <strong>Part</strong>, or click it on the plate.</p>
+</section>
+
+<section id="stand"><h2>How a part stands</h2>
+<p>A blend is two or three spools taking turns, layer by layer. On a wall the layers are thin lines and your eye mixes them. On a flat top there is only one layer to see, and it is one spool. So a face that lies too flat drops its blend. It takes one that repeats in fewer layers if that comes close, and the nearest spool if not. (On flat tops, <a href="fdm-printing.html#tops">shaded tops</a> can win some of it back.)</p>
+<p>Here is the same halberd three ways, in the colors it would print in:</p>
+<div class="trio">
+<figure><img src="assets/fdm-supports-guide/flat.jpg" width="600" height="600" alt="The halberd lying on its side, 14 mm tall: the tops of the blade, the gauntlet and the shaft are flat white, gold and gray patches" loading="lazy" /><figcaption>Lying down: 64% of the shading prints clean.</figcaption></figure>
+<figure><img src="assets/fdm-supports-guide/posed.jpg" width="600" height="600" alt="The halberd at a slant as the champion holds it, with most of its shading" loading="lazy" /><figcaption>As the scene poses it: 87%.</figcaption></figure>
+<figure><img src="assets/fdm-supports-guide/stood.jpg" width="600" height="600" alt="The halberd standing steeply on its blade, handle up, with soft shades on the blade and the gauntlet" loading="lazy" /><figcaption>The recommended way: 92%.</figcaption></figure>
+</div>
+<p>When you pick a part, Chromatory tries many ways to stand it and plans the colors again for each. A big part takes a little while. Then the <strong>Stand</strong> list shows the ways worth choosing between. This is the halberd's:</p>
+<div class="stand-list" role="img" aria-label="The Stand list for the halberd">
+<div>Recommended, cleanest gradient, least support: 92% of the shading prints clean, 2.2 cm² to support, 66 mm tall</div>
+<div>Another way: 92% clean, 2.6 cm² to support, 69 mm tall</div>
+<div>Another way: 91% clean, 2.8 cm² to support, 76 mm tall</div>
+<div>Another way: 91% clean, 2.9 cm² to support, 61 mm tall</div>
+<div>Shortest print: 64% clean, 8.4 cm² to support, 14 mm tall</div>
+<div>As posed in the scene: 87% clean, 4.2 cm² to support, 56 mm tall</div>
+</div>
+<p>What the numbers mean:</p>
+<ul>
+<li><strong>% clean</strong> is the share of the shaded surface people see that keeps its shade at your layer height. The rest comes out in another one, often a plain spool.</li>
+<li><strong>cm² to support</strong> is the surface that hangs over by more than 45 degrees. Less of it means fewer supports and fewer marks.</li>
+<li><strong>mm tall</strong> stands in for print time, since a taller part has more layers. The line under the list counts them, and the filament changes: 546 layers and about 1,226 changes for the recommended way, 114 layers lying down. For hours, look at your slicer's estimate.</li>
+</ul>
+<div class="side">
+<figure><img src="assets/fdm-supports-guide/stand-panel.jpg" width="760" height="489" alt="The Part, View and Stand rows: the halberd stood, Show the colors ticked, Recommended taken, and under it 92% of the shading prints clean, 2.2 square centimeters to support, 66 mm tall, rests on too little to stand safely, 546 layers at 0.12 mm, about 1,226 filament changes" loading="lazy" /></figure>
+<div>
+<p>The first row is the one Chromatory recommends. Ways that stand safely come before ways that may not. Then ways within 5 points of the cleanest (92% and 88%, say) count as equally clean. Of those, the one that needs the least support wins, then the shorter print. The list always has the best way for each of the three numbers and the way your scene poses the part, so you can see what you would give up.</p>
+<p>Take a row and the part stands that way. Until you do, it prints as posed, the way it always did. A part you have stood says <strong>(stood)</strong> after its name.</p>
+</div>
+</div>
+<h3>"Rests on too little to stand safely"</h3>
+<p>In the app, every row of the halberd ends with those words. (The list above leaves them out.) A halberd has no flat to stand on, whichever way you turn it, so it needs supports, a brim, or both. That is normal for a miniature's parts.</p>
+<p>When a part does have a flat, Chromatory never recommends balancing it on an edge. The champion's round base has a list of two:</p>
+<div class="stand-list" role="img" aria-label="The Stand list for the base">
+<div>Recommended, least support, shortest print, as posed in the scene: 59% of the shading prints clean, 5.9 cm² to support, 17 mm tall</div>
+<div>Cleanest gradient: 93% clean, 3.2 cm² to support, 46 mm tall, rests on too little to stand safely</div>
+</div>
+<p>On its rim the base would keep nearly all of its shading and need less support, but it would be a coin standing on edge. When a part has a way that stands safely, a way that doesn't is never called <em>least support</em>, however little it needs. That is why the other row has it. The list still offers the rim, with the warning, in case you want to hold it up with a brim and supports. Lying down, the base keeps 59% and prints without drama. For rubble, that's a fair trade.</p>
+<p class="note">A part with no bake has no shading to weigh. Then support and print length decide, and no row speaks of a clean gradient.</p>
+</section>
+
+<section id="colors"><h2>See the colors on the plate</h2>
+<p>Tick <strong>Show the colors</strong> on the View row and the parts wear the colors they will print in: the baked shading, or the flat paint if that's what <strong>Paint</strong> is set to. Turn a part and its flat faces change, just as they will in the print. Untick it for plain gray, which makes the supports easier to read.</p>
+<p>The rest of FDM tools is on this page too. <strong>Nozzle</strong> and <strong>Layer height</strong> sit under the supports, and further down are the spools, the bake and the filaments. It is the same print on both pages, so a change on one shows on the other. Change the layer height or the nozzle and the ways to stand are worked out again, since a thinner layer keeps a blend on a shallower face.</p>
+</section>
+
+<section id="turn"><h2>Turn it by hand</h2>
+<p>The list doesn't know that you want the seam at the back. Press <strong>Turn by hand</strong> and rings appear round the part. Drag one to turn it, hold <kbd>Shift</kbd> for steps of 15 degrees, and press <kbd>Esc</kbd> when it stands right. The part stays on the plate while it turns.</p>
+<figure class="shot-guide"><img src="assets/fdm-supports-guide/turn.jpg" width="1200" height="840" alt="The halberd with a red and a blue ring round it, and the hint: drag a ring to turn it, Shift for steps of 15 degrees, Esc when it stands right" loading="lazy" /><figcaption>Turning the halberd a little further over.</figcaption></figure>
+<p>Your way joins the list with its numbers, so you can see what it costs. Tipped 25 degrees from the recommended way, the halberd read:</p>
+<div class="says"><p>Turned by hand: 89% clean, 3.4 cm² to support, 56 mm tall, rests on too little to stand safely</p></div>
+<p><span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> takes a turn back, or a row you took from the list.</p>
+</section>
+
+<section id="supports"><h2>Trees, rods or trunks</h2>
+<p>Once a part stands, some of it hangs over nothing. <strong>Supports</strong> says what holds those places up. The list on this page is for the part in hand; the one in FDM tools is for every part at once. This is the champion's body, stood on his head the way the list recommends, with each of the six:</p>
+<div class="trio">
+<figure><img src="assets/fdm-supports-guide/none.jpg" width="600" height="880" alt="The champion's body upside down on the plate, plain gray, with nothing under it" loading="lazy" /><figcaption><strong>None</strong>: the slicer decides.</figcaption></figure>
+<figure><img src="assets/fdm-supports-guide/tree.jpg" width="600" height="880" alt="The same body with green patches wherever something hangs over" loading="lazy" /><figcaption><strong>Tree</strong>: green places are painted for your slicer's trees.</figcaption></figure>
+<figure><img src="assets/fdm-supports-guide/rods.jpg" width="600" height="880" alt="The same body held by many light blue rods, joined by braces" loading="lazy" /><figcaption><strong>Resin-style</strong>: 51 thin rods with 76 tips.</figcaption></figure>
+</div>
+<div class="trio">
+<figure><img src="assets/fdm-supports-guide/both.jpg" width="600" height="880" alt="The same body with rods round the outside and green patches for trees under the broad places" loading="lazy" /><figcaption><strong>Resin-style hybrid</strong>: 31 rods, and trees under 7 places.</figcaption></figure>
+<figure><img src="assets/fdm-supports-guide/trunks.jpg" width="600" height="880" alt="The same body on wide blue trunks whose branches run together on the way down" loading="lazy" /><figcaption><strong>Hollow trunks</strong>: the same 76 tips on 32 trunks.</figcaption></figure>
+<figure><img src="assets/fdm-supports-guide/hybrid.jpg" width="600" height="880" alt="The same body with green patches for trees and blue trunks between them" loading="lazy" /><figcaption><strong>Hollow trunks hybrid</strong>: 21 places on trees, 22 on trunks.</figcaption></figure>
+</div>
+<ul>
+<li><strong>None</strong> leaves supports to your slicer. The 3MF, the file you export for it, says nothing about them.</li>
+<li><strong>Tree</strong> paints the places in the 3MF. Bambu Studio and Snapmaker Orca then grow their tree supports under those places and nowhere else. If the part stands on a sharp point, the file brings a small foot for it too.</li>
+<li><strong>Resin-style</strong> adds slim rods to the 3MF, as one more piece of each part. With a 0.4 nozzle a rod is about 1.6 to 2 mm thick and its tip 0.6 mm wide. With a 0.2 nozzle that's about 1 mm and 0.3 mm. Several tips can branch off one rod.</li>
+<li><strong>Resin-style hybrid</strong> uses each where it does best: rods under thin features, under pieces that start in the air and where a mark would show from the front, trees under broad places (over 12 mm²) and hidden ones.</li>
+<li><strong>Hollow trunks</strong> touches the part in the same spots as Resin-style, with the same tips, but carries them on wide trunks that join on their way down. With a 0.4 nozzle a trunk is up to 8 mm across. It prints hollow and stands much stiffer than a rod, so it needs no braces.</li>
+<li><strong>Hollow trunks hybrid</strong> lets the slicer's trees hold most of the part and puts trunks where a tree does badly: under points, tiny places, tight gaps and long narrow edges. It holds the most spots, and it takes the most work to clean up, because the trees tend to grow together around the part.</li>
+</ul>
+<p>Every support leaves a mark where it touched, whichever kind it is. A tip leaves a small dot you can shave off with a fresh blade. A tree leaves a rougher patch, but a broad underside needs a lot of dots: under a wide flat face the tips stand about 2.5 mm apart. That's why <strong>Resin-style hybrid</strong> is a good place to start for a painted figure.</p>
+<p class="note"><strong>Taking trunks off:</strong> with <strong>Hollow trunks hybrid</strong>, take the trees off first. Then clip the thin branches near the tips and lift the trunk out.</p>
+<h3 id="each-part">A type for each part</h3>
+<p>Each part keeps the type you pick for it. A wing can have <strong>Tree</strong> while the body has <strong>Hollow trunks</strong>, and a base that needs nothing can stay on <strong>None</strong>. While they differ, the <strong>Part</strong> list names each part's type and FDM tools says <strong>Varies by part</strong>. To give every part the type you are looking at, press <strong>Use for all parts</strong>, under the list.</p>
+<p>The button under the list, <strong>Regenerate supports</strong>, works out the supports of the part in hand again. The places and tips you changed by hand stay changed. To take those changes back as well, press <strong>Start over</strong>, which is beside it once you have changed something.</p>
+<h3>What counts as a place</h3>
+<p>A place is a patch of surface that faces down by more than 45 degrees, isn't lying on the plate and isn't resting on another part of the kit. Patches under 2 mm² are left alone, unless a piece starts in the air there or a layer steps out over nothing by more than a line of plastic. A chain link is the usual case: it hangs on the arm at one side, but the slicer still has to lay the rest of its bottom on air.</p>
+<p>In FDM tools the same list sits on the Supports row, with a line under it that says what the file will bring:</p>
+<figure class="panel-shot"><img src="assets/fdm-supports-guide/choice.jpg" width="760" height="451" alt="FDM tools: Nozzle 0.4 mm, Layer height 0.12 mm with a first layer of 0.18 mm, Stand with Stand the parts, Supports set to Resin-style hybrid, and the line: The 3MF brings rods where a mark would show, and opens with manual trees painted under the broad and hidden places" loading="lazy" /></figure>
+</section>
+
+<section id="places"><h2>Read the places, and switch one</h2>
+<p>The stage colors every place by what holds it:</p>
+<ul class="legend">
+<li><span class="dot green"></span><strong>Green</strong>: painted for a tree.</li>
+<li><span class="dot blue"></span><strong>Blue</strong>: held by rods or trunks.</li>
+<li><span class="dot" style="background:#8a8f98"></span><strong>Gray</strong>: left with nothing.</li>
+<li><span class="dot red"></span><strong>Red</strong>: left with nothing, and a piece starts in the air there.</li>
+</ul>
+<p>The places show faintly through the part, so you can find the ones underneath without turning it over. The line under the list counts them:</p>
+<div class="says"><p>43 places need holding up: 7 painted for trees (94 mm²), 36 on 31 rods with 58 tips and 1 strip that touch 26 mm², 57 of them where it shows.</p></div>
+<p>The 58 tips and the strip leave 59 marks, and 57 of them show. <strong>Touch</strong> is how much of the part they cover in all. It's the number to compare when you try another way to stand a part: less of it is less cleaning up.</p>
+<p>Click a place to change what holds it. Under <strong>Resin-style hybrid</strong> a click goes from tree to rods to none and round again, and under <strong>Hollow trunks hybrid</strong> from tree to trunks to none:</p>
+<div class="trio">
+<figure><img src="assets/fdm-supports-guide/place-tree.jpg" width="600" height="858" alt="The body from below: a broad patch on the breastplate is green" loading="lazy" /><figcaption>The broad patch in the middle, painted for a tree.</figcaption></figure>
+<figure><img src="assets/fdm-supports-guide/place-rods.jpg" width="600" height="858" alt="The same patch in blue, with more rods under it" loading="lazy" /><figcaption>One click: "That place (26 mm²) is held by rods now."</figcaption></figure>
+<figure><img src="assets/fdm-supports-guide/place-none.jpg" width="600" height="858" alt="The same patch in gray, with nothing under it" loading="lazy" /><figcaption>Another: "That place (26 mm²) is left with none now."</figcaption></figure>
+</div>
+<p>Under <strong>Tree</strong>, <strong>Resin-style</strong> or <strong>Hollow trunks</strong> a click leaves the place out or puts it back. Right-click a place to choose by name, or to go <strong>Back to automatic</strong>. <span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> takes a click back, and <strong>Save scene</strong> keeps every place you switched. If you stand the part another way, the switches go, because its places are different ones then.</p>
+<h3>When you take away too much</h3>
+<p>Some places can hang. Others are where a piece of the part begins, with nothing below it at all. Leave one of those with none and it turns red, and the panel says why:</p>
+<figure class="shot-guide"><img src="assets/fdm-supports-guide/in-the-air.jpg" width="1520" height="950" alt="The body with a place low on the breastplate marked red, and in the panel: 1 place starts in the air with nothing under it: its first layer has nothing to print on. The file still exports" loading="lazy" /><figcaption>The red place low on the body is left with nothing. Its first layer would be laid on air.</figcaption></figure>
+<p>The file still exports, in case you mean to hold that spot in the slicer. If you didn't mean to, click it again.</p>
+</section>
+
+<section id="tips"><h2>Move the tips by hand</h2>
+<p>With every choice but None and Tree you can decide where the supports touch. Press <strong>Edit tips</strong> and the rods or trunks turn see-through, with a dot at every tip:</p>
+<figure class="shot-guide"><img src="assets/fdm-supports-guide/tips.jpg" width="1520" height="950" alt="Edit tips on: the body from below, its rods see-through, an orange dot at each tip along the arm, the belt, the breastplate, the helmet and the horns" loading="lazy" /><figcaption>Every tip as a dot. Orange leaves a mark that shows, white is hidden. Turn the view to look from below and you see them all.</figcaption></figure>
+<ul>
+<li><strong>Click a dot</strong> to take that tip out. Every other tip stays exactly where it was, and nothing comes in the place of the one you took.</li>
+<li><strong>Click the underside</strong> of the part to put a tip in. It shows green.</li>
+<li><strong>A row of dots is a strip</strong>, one thin wall along an edge. A click takes the whole strip out, and tips hold that place instead.</li>
+</ul>
+<p>For a single tip you can leave Edit tips off: right-click a rod near its tip, or the underside where you want one.</p>
+<p>To move a tip, take it out and put one in where you want it. To place every tip of a spot yourself, press <kbd>Esc</kbd> to leave Edit tips and click the place until nothing holds it (gray or red). Then open <strong>Edit tips</strong> again and put them in.</p>
+<figure class="shot-guide"><img src="assets/fdm-supports-guide/tips-changed.jpg" width="1520" height="950" alt="Tips put in and one taken out: green dots on the breastplate, a red mark at the horn whose tip was removed, and the panel listing the spot with a Put the tip back link and a tip that could not be placed" loading="lazy" /><figcaption>Three tips put in (green), one taken out of a horn (red), and one that could not be stood.</figcaption></figure>
+<p>If taking a tip out leaves a spot with nothing under it, you're told at once, and <strong>Put the tip back</strong> is right there. Point at that line and the spot lights up on the part. A tip that can't stand where you clicked is left out, with the reason:</p>
+<div class="says"><p>Taking out a tip left 1 spot with nothing under it, marked red. The first line there would be laid in the air. Put the tip back, or put one in nearby.</p><p>A tip you put in could not be placed: less than 0.8 mm under it. It is left out.</p></div>
+<p>Each click is one step of undo, <strong>Undo all</strong> puts every tip back the way Chromatory planned it, and <kbd>Esc</kbd> ends the tool. <strong>Save scene</strong> keeps your tips, and the 3MF brings exactly the rods you see. Under <strong>Tree</strong> there are no tips to move, so click the places instead.</p>
+</section>
+
+<section id="rods"><h2>What the rods look like, and why</h2>
+<div class="pair">
+<figure><img src="assets/fdm-supports-guide/rods-close.jpg" width="760" height="780" alt="Tall blue rods under the halberd's handle and gauntlet, tied together with diagonal braces, and in one gap two short arms that meet in the middle" loading="lazy" /><figcaption>Tall rods under the halberd's handle, tied to each other on the way up.</figcaption></figure>
+<figure><img src="assets/fdm-supports-guide/foot.jpg" width="760" height="836" alt="The point of the halberd's spike ending in a small round foot on the plate, with rods either side" loading="lazy" /><figcaption>The point of the spike stands in a foot.</figcaption></figure>
+</div>
+<ul>
+<li><strong>Slim cones.</strong> A tall rod gets wider toward the plate, up to twice as wide as at its top, so it doesn't sway while it prints. Neighbors keep a small gap, so you can snap them off one at a time. Only their feet may touch.</li>
+<li><strong>Braces.</strong> Tall rods are tied to their neighbors with diagonals. Where they stand further apart, two short arms lean in and meet in the middle, like a small roof, since one long brace can break off while it prints. A brace never runs through the model.</li>
+<li><strong>Leaning rods.</strong> Where the part is in the way underneath, a rod leans out just far enough to get past, never more than 40 degrees, then goes straight down. Where no lean gets past, the rod stands on the part itself and leaves a second mark there.</li>
+<li><strong>Strips.</strong> A long narrow edge gets a thin wall that touches along one line instead of a row of tips. High up it narrows like a fan onto one rod. A strip touches a little more of the part, but it breaks away in one piece.</li>
+<li><strong>A foot for a point.</strong> A part that stands on a spike touches the plate with almost nothing, and a point thinner than a line of plastic isn't printed at all. So a point gets a small flat foot round its tip. Cut it off with clippers rather than pulling: a pull takes the point with it.</li>
+<li><strong>Points in the air.</strong> The end of a claw or a horn is thinner than a line of plastic too. The support meets it at the tip and a thin skin follows it up for a fraction of a millimeter, until the piece can print without help.</li>
+<li><strong>Tails that rise alone.</strong> The end of a robe or a feather can climb a long way before it joins the rest, and the nozzle can knock it over as it passes. The plan works out how hard a push it can take at every layer, and adds a tip or two further up where that is too little. This check is not for Tree: the slicer grows those supports.</li>
+<li><strong>Thin necks for thin parts.</strong> A chain has to be stronger than what holds it, or it comes off with the supports. Under a chain, or anything else about as thin as two lines of the nozzle both ways, the last 1.5 mm of a support is a neck about 0.5 mm across with a 0.4 nozzle. It is made to break before the chain does. Snip the necks first, then take the rods or trunks away.</li>
+</ul>
+<h3>Look at it layer by layer</h3>
+<p>The slider down the right side of the stage cuts the print at any layer. Drag the top handle down and you see what the printer has laid by then: the part's cut face in tan, and which rods are already standing. <strong>Show all</strong> puts it back.</p>
+<figure class="shot-guide"><img src="assets/fdm-supports-guide/layers.jpg" width="1200" height="915" alt="The body cut at layer 232, 27.84 mm up, with tan cut faces through the chest and the shoulder and the rods cut at the same height" loading="lazy" /><figcaption>The body at layer 232 of 421, 28 mm up.</figcaption></figure>
+<h3>Thin pieces and color</h3>
+<p>A slicer gives each color of a layer its share of the width, and a share thinner than the nozzle's line isn't printed. On a spike, a chain link or the edge of a feather with two or three colors round it, that can leave nothing at all. So where a piece is too thin for its colors, the file gives that spot one of them, the one nearest what you see there. Your painting in the app stays as it is.</p>
+</section>
+
+<section id="every"><h2>Every part in one go</h2>
+<p>The page works on one part at a time. To do the whole kit, first turn each part to the angle you want to print it at. Chromatory keeps those angles. Then press <strong>Generate supports for every part</strong>, at the top. If every part is still on <strong>None</strong>, Chromatory picks <strong>Resin-style hybrid</strong> for all of them. You see the supports on the plate and a list of what each part got.</p>
+<figure class="shot-guide"><img src="assets/fdm-supports-guide/every-part.jpg" width="1520" height="950" alt="All six parts of the champion on the plate with their supports, and the list of what each part got" loading="lazy" /><figcaption>The kit, each part stood from its list first, then supported in one go.</figcaption></figure>
+<p>How a part stands makes more difference than any other setting on the page. This is the left wing, as the scene poses it and stood the recommended way:</p>
+<table class="numbers">
+<tr><th>The left wing</th><th>Places to hold up</th><th>Rods</th><th>Tips</th><th>Touching</th></tr>
+<tr><td>As posed in the scene</td><td>151</td><td>79</td><td>148</td><td>53 mm²</td></tr>
+<tr><td>Stood the recommended way</td><td>24</td><td>21</td><td>26</td><td>13 mm²</td></tr>
+</table>
+<p>As posed, every feather is a small overhang. Turned over, they lie along each other and nearly all of them hold themselves up.</p>
+<p><strong>Cancel</strong> or <kbd>Esc</kbd> stops after the part in hand, and what is done stays done. Places and tips you changed by hand stay changed. You can export without pressing <strong>Generate supports for every part</strong>: every part that isn't on None gets its supports either way. The button is there so you can look at them first. Once they are all made, the button says <strong>Regenerate for every part</strong>.</p>
+</section>
+
+<section id="export"><h2>Export it from here</h2>
+<div class="side">
+<figure><img src="assets/fdm-supports-guide/export.jpg" width="760" height="429" alt="The bottom of the Supports page: Nozzle 0.4 mm, Layer height 0.12 mm, Parts All of the scene, a plate each, Single-color core unticked, Bambu Studio (Bambu P3C), and the Export 3MF button" loading="lazy" /></figure>
+<div>
+<p><strong>Save scene</strong> first. It keeps how each part stands, the supports, and every place and tip you changed. Then pick your slicer and press <strong>Export 3MF</strong>. It's the same file as <strong>Export painted 3MF</strong> in FDM tools, and it asks where to save it.</p>
+<p><strong>Parts</strong> says what goes in: all of the scene, or only the part you have in hand. When each part is a print by itself, all of the scene means a plate for each. A part exported alone keeps the spools and blends it has in the whole print, so pieces you export one by one come out the same as they would together.</p>
+</div>
+</div>
+<p>In a file with supports, every part is a separate object, named after the part. Rods and trunks are inside it as a second piece whose name ends in <em>supports</em>. Trees are not in the file: the slicer grows them from the painted places. You can move, turn or delete one in the slicer without touching the rest. They come laid out in rows with room between them. This kit took a few minutes to export, and the page said:</p>
+<div class="says"><p>3MF exported for Bambu Studio (Bambu P3C), 4 spools, planned color ✓ 0.12 mm layers, first layer 0.18 mm.</p></div>
+</section>
+
+<section id="slicer"><h2>What to check in the slicer</h2>
+<ul>
+<li><strong>Leave supports on, and the type on tree(manual).</strong> With any choice but None the file for Bambu Studio and Snapmaker Orca opens that way. Manual means the slicer builds only under painted places, so it adds nothing next to the rods. On auto it would put supports of its choosing everywhere as well.</li>
+<li><strong>Leave the layer height.</strong> The rods, the blends and the first layer are worked out for the one you set in Chromatory. Want another? Change it there and export again. Snapmaker Orca needs the first layer typed in, and PrusaSlicer both heights.</li>
+<li><strong>In PrusaSlicer</strong>, set supports to <strong>For support enforcers only</strong> when the file has places for trees, and leave them off when it has none. Rods need nothing else. Trunks do: give the part that ends in <em>supports</em> 2 perimeters, 0% infill and 0 solid top layers, or they print solid. The other slicers get that from the file. This one is <a href="#limits">not tried yet</a>, so go through the preview before you print.</li>
+<li><strong>Press Arrange if the plate is smaller.</strong> The file for Bambu Studio opens as a Bambu P3C project and the one for OrcaSlicer as an X1 Carbon, both with a 0.4 mm nozzle, whatever you set under Nozzle. Pick your printer and nozzle there if they differ. If the new plate is smaller, press <kbd>A</kbd> once.</li>
+</ul>
+<p>In the preview, a strip high up can look like a piece of the model, since it shows in the same gray. To see which plastic is support, click the entry that ends in <em>supports</em> in the slicer's object list.</p>
+</section>
+
+<section id="trial"><h2>In the free trial</h2>
+<p>You can make supports and look them over as much as you like. A file that brings supports (painted places, rods or trunks) counts as one of the trial's <strong>10 free files with supports</strong>. They're the same ten that supports for a resin printer use. The strip at the top of the window counts them down:</p>
+<figure class="shot-guide"><img src="assets/fdm-supports-guide/trial-strip.jpg" width="900" height="39" alt="The strip at the top of the window: Free trial. One project and one scene at a time. 7 of 10 free files with supports left" loading="lazy" /></figure>
+<p>Exporting the same supports again doesn't use up another one, and with Supports on None the 3MF saves as always and is never counted. Once the ten are used, a new file with supports asks you to buy:</p>
+<figure class="panel-shot"><img src="assets/fdm-supports-guide/trial-dialog.jpg" width="760" height="514" alt="The dialog: The free files with supports are used. The free trial saves 10 files with supports free, and all 10 are used. You can still generate supports and look them over, a file saved before saves again, and every other file saves as before" loading="lazy" /></figure>
+</section>
+
+<section id="wrong"><h2>If it goes wrong</h2>
+<ul>
+<li><strong>"1 spot took no rod: nothing clear to stand one on underneath."</strong> Something is in the way all round, or there is less than 0.8 mm of room. Turn the part, or hand the place to a tree: with <strong>Supports</strong> on <strong>Resin-style hybrid</strong> or <strong>Hollow trunks hybrid</strong>, click it until it's green. Then look at that spot in the slicer's preview, since a tree may not fit either.</li>
+<li><strong>"This part's shading is not baked, so support and print length decide."</strong> Press <strong>Bake shading</strong> further down the page and the list is worked out again with the gradients in it.</li>
+<li><strong>A box beside Show the colors is grayed out.</strong> There is no bake to show. Bake, or set Paint to Flat paint.</li>
+<li><strong>The switches or the tips you changed are gone.</strong> You stood the part another way. <span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> brings both back.</li>
+<li><strong>The slicer adds supports everywhere.</strong> The type went to auto. Set it back to tree(manual).</li>
+<li><strong>It asks to save first.</strong> The file is made from the scene as saved, and how a part stands is part of that.</li>
+</ul>
+</section>
+
+<section id="limits"><h2>Honest limits</h2>
+<ul>
+<li><strong>The numbers are worked out, not printed.</strong> They compare one way with another well. They can't know your filament, your cooling or how well your plate sticks.</li>
+<li><strong>A tall slim part is a risk.</strong> A part on its point is held by the supports alone while it prints. If yours comes loose, add a brim in the slicer or take a way from the list that stands less tall.</li>
+<li><strong>Marks are part of the deal.</strong> The rods keep them small and the list keeps them few. There will still be some to clean up before you paint or varnish.</li>
+<li><strong>The PrusaSlicer file is not tried yet.</strong> The files for Bambu Studio and Snapmaker Orca have been sliced in both. The one for PrusaSlicer is written the way it reads supports, but nobody has sliced it here.</li>
+</ul>
+</section>
+
+<section id="more"><h2>More guides</h2>
+<p>The colors come from <a href="fdm-printing.html">FDM color printing</a>, and the filaments behind them from <a href="filaments.html">Your filaments</a>. A part too big for the plate? See <a href="cutting.html">Cutting a model</a>. Or see <a href="guides.html">all the guides</a>.</p>
+<p class="credit-line">Celestial Champion, sculpt by Rescale Miniatures.</p>
+</section>
+
+</div>
+<!-- /content -->
+<nav class="guide-step" aria-label="Next guide"><a class="g-d" href="fdm-printing.html"><small>Before this</small><span class="chip">D1</span> FDM color printing</a><a class="g-d" href="filaments.html"><small>Next</small><span class="chip">D3</span> Filaments and test chips</a></nav>
+</main>
+<nav class="guide-toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#stage">Open the print stage</a></li><li><a href="#stand">How a part stands</a></li><li><a href="#colors">See the colors on the plate</a></li><li><a href="#turn">Turn it by hand</a></li><li><a href="#supports">Trees, rods or trunks</a></li><li><a href="#places">Read the places, and switch one</a></li><li><a href="#tips">Move the tips by hand</a></li><li><a href="#rods">What the rods look like, and why</a></li><li><a href="#every">Every part in one go</a></li><li><a href="#export">Export it from here</a></li><li><a href="#slicer">What to check in the slicer</a></li><li><a href="#trial">In the free trial</a></li><li><a href="#wrong">If it goes wrong</a></li><li><a href="#limits">Honest limits</a></li></ol></nav>
+</div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a>
+      <p class="credits">&copy; <span id="yr"></span> Chromatory. <span data-credits>Miniature shown, with thanks to the sculptor: Celestial Champion by Rescale Miniatures.</span></p>
+    </div>
+    <div class="links">
+      <span>
+        <a href="guides.html">Guides</a>
+        <a href="tutorials.html">Videos</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:support@chromatory.com">Support</a>
+        <a href="https://discord.gg/UExX6gPhwM" target="_blank" rel="noopener">Discord</a>
+      </span>
+      <span>
+        <a href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener">Microsoft Store</a>
+        <a href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">itch.io</a>
+      </span>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body></html>

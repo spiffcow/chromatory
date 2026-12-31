@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Repair an STL in Chromatory · patch holes, find trapped air and make a part solid</title>
+<meta name="description" content="Patch open holes, see the air a resin print would trap, fill cavities and fuse a merged kit into one solid, without remeshing the sculpt. What each button does and the order to use them in." />
+<link rel="canonical" href="https://chromatory.com/repair.html" />
+<meta property="og:title" content="Repair and make solid in Chromatory" />
+<meta property="og:description" content="Patch open holes, see the air a resin print would trap, fill cavities and fuse a merged kit into one solid, without remeshing the sculpt. What each button does and the order to use them in." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://chromatory.com/repair.html" />
+<meta property="og:site_name" content="Chromatory" />
+<meta property="og:image" content="https://chromatory.com/assets/repair-guide/xray-all.jpg" />
+<meta property="og:image:alt" content="A mass of tentacles seen through in X-ray, with yellow and orange pockets of trapped air inside" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#0b0d0f" />
+<link rel="icon" href="assets/chromatory-icon.png" />
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="stylesheet" href="assets/guide.css" />
+</head>
+<body class="guide-page g-c"><a class="skip" href="#content">Skip to content</a>
+<header class="nav"><div class="wrap"><a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a><nav aria-label="Main navigation"><a href="./">Overview</a><a href="guides.html" aria-current="page">Guides</a><a href="tutorials.html">Videos</a><a class="btn primary" href="./#get">Get Chromatory</a></nav></div></header>
+<div class="guide-layout">
+<details class="guide-list" open><summary>All guides</summary><nav aria-label="Guides"><p>Start here</p><ul><li><a class="g-a" href="getting-started.html"><span class="chip">A1</span> Getting started</a></li><li><a class="g-a" href="paints.html"><span class="chip">A2</span> Your paints</a></li><li><a class="g-a" href="color-matching.html"><span class="chip">A3</span> Color matching</a></li><li><a class="g-a" href="projects.html"><span class="chip">A4</span> Projects</a></li></ul><p>Plan the paint</p><ul><li><a class="g-b" href="light-studio.html"><span class="chip">B1</span> The Light Studio</a></li><li><a class="g-b" href="painting-areas.html"><span class="chip">B2</span> Painting areas</a></li><li><a class="g-b" href="lighting.html"><span class="chip">B3</span> Light for NMM and OSL</a></li><li><a class="g-b" href="paint-by-numbers.html"><span class="chip">B4</span> Paint by numbers</a></li><li><a class="g-b" href="decals-and-masks.html"><span class="chip">B5</span> Decals and masks</a></li></ul><p>Prepare the model</p><ul><li><a class="g-c" href="workbench.html"><span class="chip">C1</span> The workbench</a></li><li><a class="g-c" href="cutting.html"><span class="chip">C2</span> Cutting a model</a></li><li><a class="g-c" href="repair.html" aria-current="page"><span class="chip">C3</span> Repairing a mesh</a></li><li><a class="g-c" href="channels.html"><span class="chip">C4</span> Channels and magnets</a></li></ul><p>Print it</p><ul><li><a class="g-d" href="fdm-printing.html"><span class="chip">D1</span> FDM color printing</a></li><li><a class="g-d" href="fdm-supports.html"><span class="chip">D2</span> Supports for FDM</a></li><li><a class="g-d" href="filaments.html"><span class="chip">D3</span> Filaments and test chips</a></li><li><a class="g-d" href="resin-printing.html"><span class="chip">D4</span> Supports for resin</a></li></ul><p>Around the desk</p><ul><li><a class="g-e" href="phone.html"><span class="chip">E1</span> Your phone</a></li><li><a class="g-e" href="assistant.html"><span class="chip">E2</span> The assistant</a></li><li><a class="g-e" href="keyboard.html"><span class="chip">E3</span> Keyboard shortcuts</a></li><li><a class="g-e" href="your-data.html"><span class="chip">E4</span> Your data and backups</a></li></ul></nav></details>
+<main id="content">
+<p class="guide-code"><span class="chip">C3</span> Repairing a mesh</p>
+<details class="guide-here"><summary>On this page</summary><ol><li><a href="#order">What to press, and in what order</a></li><li><a href="#notice">When a part arrives broken</a></li><li><a href="#openings">Review openings: patch the holes you choose</a></li><li><a href="#mesh">Repair mesh: the all-round fix</a></li><li><a href="#xray">X-ray: the air a print would trap</a></li><li><a href="#cavities">Fill cavities: choose which voids to fill</a></li><li><a href="#solid">Make solid: many pieces, one solid</a></li><li><a href="#rebuild">Rebuild surface: the last resort</a></li><li><a href="#gaps">Fill gaps: a pen for seams and slits</a></li><li><a href="#trouble">If it goes wrong</a></li></ol></details>
+<!-- content -->
+<div class="page-heading guide" id="top"><h1>Fix the mesh and keep the sculpt</h1>
+<p>A model can look perfect on the screen and still print badly. There's a hole under the cloak and the slicer has to guess what's inside. There are two pieces pushed into each other and never joined. Or there's a pocket of air that fills with liquid resin and cracks the print a month later.</p>
+<p>The <strong>Repair</strong> view of the <a href="workbench.html">workbench</a> finds all of that. Most of its tools change only the spot that's broken: the rest of the sculpt keeps every triangle, and your paint stays on it.</p>
+</div>
+
+<div class="guide">
+
+<section id="order"><h2>What to press, and in what order</h2>
+<figure class="shot-guide"><img src="assets/repair-guide/xray-all.jpg" width="900" height="720" alt="The tentacle mass of the Jenny Barnes statue in X-ray, see-through violet, with four yellow shapes and two orange ones inside" loading="lazy" /><figcaption>The tentacles under the Jenny Barnes statue in X-ray. The yellow and orange shapes are air inside.</figcaption></figure>
+<p>Select a part and open <strong>Repair</strong> in the bar down the left. If the part is alone on the bench you don't need to select it. Use the tools in this order:</p>
+<ol>
+<li>Read the line under <strong>Look</strong>. If it says the part needs repair, take <strong>Review openings</strong> to choose which holes get a patch, or <strong>Repair mesh</strong> to mend the small damage all at once.</li>
+<li>Switch on <strong>X-ray</strong> to see the air inside. If there are voids and you want to choose which ones get filled, use <strong>Fill cavities</strong> now. If one has to stay open, stop there: the next step fills every one it can.</li>
+<li><strong>Make solid</strong>, if the part is several pieces stuck together or has air inside.</li>
+<li>Look at the X-ray again. <strong>Rebuild surface</strong> is only for when something is left that matters.</li>
+</ol>
+<p><strong>Fill gaps</strong> is for a seam or a slit you want to close by hand. It needs a closed part, so it comes last.</p>
+<p>Everything here is one undo step, and nothing touches the file you imported. Big parts take a while. A spinner shows over the stage with a cancel button, and canceling leaves the part as it was. If you were repairing several parts, the ones already finished stay repaired.</p>
+</section>
+
+<section id="notice"><h2>When a part arrives broken</h2>
+<div class="side">
+<figure class="panel-shot"><img src="assets/repair-guide/notice.jpg" width="620" height="191" alt="The notice: JennyBarnes_Statue_Legs_2 + 1 more (50 open, 3 non-manifold) arrived with mesh defects. Run basic repair? Repair it, not now" loading="lazy" /></figure>
+<div>
+<p>The bench looks at each part as it loads. If one has defects, a notice says so and offers the repair. <strong>Repair it</strong> runs it on that part alone. If several parts need it, the notice counts them and the button reads <strong>Repair all 3</strong>, or however many there are; rest the pointer on the notice to see which. <strong>not now</strong> puts the notice away. Nothing is repaired without you asking.</p>
+<p>The name in this notice is one part. "+ 1 more" means it was merged from two.</p>
+<p>Parts with more than four million triangles skip the check when they load. Selecting one checks it.</p>
+</div>
+</div>
+<p>Two words come up a lot:</p>
+<ul>
+<li><strong>open edges</strong> are the rim of a hole, a place where the surface just stops.</li>
+<li><strong>non-manifold</strong> edges are where more than two faces meet on one line, mostly where two pieces touch without being joined.</li>
+</ul>
+<div class="side">
+<figure class="panel-shot"><img src="assets/repair-guide/repair-panel.jpg" width="620" height="534" alt="The Repair view: Look with Find and the line needs basic repair: 50 open edges, 3 non-manifold. Then Review openings, Advanced mesh repair with Repair mesh and holes up to 2 mm, Make solid with gap up to 0 mm, Fill gaps up to 0.5 mm and Fill cavities" loading="lazy" /></figure>
+<div>
+<p>The line under <strong>Look</strong> counts them for the part you selected. This one, the tentacle mass, has two million triangles and 50 open edges. When all is well the line reads <em>no open or non-manifold edges</em> with a check mark.</p>
+</div>
+</div>
+</section>
+
+<section id="openings"><h2>Review openings: patch the holes you choose</h2>
+<p>Press <strong>Review openings</strong>. Every hole it can outline gets a number, on the model and in the list, with how wide it opens. A see-through green patch shows the surface that would close it.</p>
+<div class="side">
+<figure class="panel-shot"><img src="assets/repair-guide/openings-list.jpg" width="620" height="728" alt="The list for the champion's helmet: 10 openings can be patched, largest 2.78 mm, each with a checkbox, the line Some rims are too complex to show here, Patch selected (10) and Cancel" loading="lazy" /></figure>
+<div>
+<p>Uncheck what you want to keep, then press <strong>Patch selected</strong>. A hole with walls, like a drain hole the sculptor made, has no missing faces and isn't in the list at all.</p>
+<p>For these pictures the champion's helmet was split off without its cut faces. That leaves a real hole where the horn was, 2.78 mm across, and a crowd of smaller ones, some of them only hairlines.</p>
+</div>
+</div>
+<div class="pair">
+<figure><img src="assets/repair-guide/openings-stage.jpg" width="720" height="760" alt="The helmet with numbered markers and a green see-through patch over the round hole where the horn was" loading="lazy" /><figcaption>Opening 5, with the patch it would get. The helmet is selected here, and the bench draws a selected part paler, so its gold looks beige.</figcaption></figure>
+<figure><img src="assets/repair-guide/openings-patched.jpg" width="720" height="760" alt="The same helmet in gold with a flat gray cap over the hole" loading="lazy" /><figcaption>Patched.</figcaption></figure>
+</div>
+<p>On a painted part, the patch over a hole the file came with takes the color of the rim around it. If you made the hole here by cutting and haven't saved the scene since, the patch stays bare, the same as any cut face.</p>
+<p>The tentacle mass had five holes, from 0.84 to 5.41 mm wide. One press closed them:</p>
+<div class="says"><p>Patched 5 openings on JennyBarnes_Statue_Legs_2 + 1 more. The openings are closed. 3 edges where two surfaces touch are left for Make solid. Ctrl+Z undoes it.</p></div>
+<p>If a row says <em>Cannot be patched safely</em>, or the list ends with <em>Some rims are too complex to show here</em>, those stay open. Repair mesh may close them. If it can't, <a href="#rebuild">Rebuild surface</a> will, but read what it does to the detail first.</p>
+</section>
+
+<section id="mesh"><h2>Repair mesh: the all-round fix</h2>
+<p>Click <strong>Advanced mesh repair</strong> to unfold it, and there is <strong>Repair mesh</strong>, which is also what the notice runs. It does many small jobs in one press:</p>
+<ul>
+<li>closes hairline cracks and drops double faces, slivers and fins with no thickness,</li>
+<li>turns patches that face inward the right way out,</li>
+<li>caps holes up to the size in the box, <strong>holes up to</strong> 2 mm to start,</li>
+<li>takes out tiny tangled spots and closes them again, up to half a millimeter across.</li>
+</ul>
+<p>Then it tells you what it did and what it left. The line can get long. For the champion's halberd it named 3 capped holes, 16 faces turned the right way, 75 tangled spots and 32 cracks, all in one press of under two minutes.</p>
+<p>It's careful on purpose. A rim that is twisted too badly is left open and reported, because a cap over it would flatten something. The same goes for the longer lines where two pieces touch: anything over half a millimeter counts as a seam between pieces, and Repair mesh leaves it for <strong>Make solid</strong>, which can join them. It says how many are left and where, in millimeters. (Raising <strong>holes up to</strong> changes nothing here: that box is only for holes.)</p>
+</section>
+
+<section id="xray"><h2>X-ray: the air a print would trap</h2>
+<p>A part can be closed on the outside and still have empty pockets inside. In a resin print those fill with liquid resin that never gets out or cures.</p>
+<div class="side">
+<figure class="panel-shot"><img src="assets/repair-guide/xray-menu.jpg" width="420" height="210" alt="The view tools menu: X-ray switched on, Paint ticked, Collide switched on" loading="lazy" /></figure>
+<div>
+<p>Switch on <strong>X-ray</strong> over the stage. On a narrow window it's in the <strong>···</strong> menu. Every part goes see-through, and the air inside the selected part is marked. With nothing selected, it looks inside every part on show. The color says what kind of air it is:</p>
+<ul class="legend">
+<li><span class="dot red"></span><strong>Red</strong>: an enclosed void. The air never meets the outside.</li>
+<li><span class="dot gold"></span><strong>Yellow</strong>: a pocket that meets the outside only through a gap narrower than <strong>gap up to</strong>.</li>
+<li><span class="dot orange"></span><strong>Orange</strong>: air that reaches the outside only through a seam too fine for X-ray to see, like the hairline between two parts of a kit.</li>
+</ul>
+</div>
+</div>
+<div class="pair">
+<figure><img src="assets/repair-guide/xray-red.jpg" width="760" height="608" alt="The tentacle mass in X-ray with two narrow red shapes deep inside" loading="lazy" /><figcaption>Two enclosed voids, 109 mm³ together. They lie between the two pieces this part was merged from.</figcaption></figure>
+<figure><img src="assets/repair-guide/xray-orange.jpg" width="760" height="608" alt="The same view after Make solid, the two shapes now orange" loading="lazy" /><figcaption>After Make solid the pieces are one. The same air is still there, now behind a seam, so it's orange.</figcaption></figure>
+</div>
+<p>Yellow shows up once <strong>gap up to</strong>, the box beside Make solid, is above 0. Set it, press <strong>Find</strong> under Look and X-ray looks again. At 0.6 mm this part has four yellow pockets, 285 mm³ together: the ones in the picture at the top. Real slots and folds aren't marked. The line says how much of that it left alone.</p>
+</section>
+
+<section id="cavities"><h2>Fill cavities: choose which voids to fill</h2>
+<p><strong>Fill cavities</strong> numbers the enclosed voids on the model and lists them in the dock's <strong>Repair</strong> tab with their size.</p>
+<figure class="shot-guide"><img src="assets/repair-guide/cavities.jpg" width="960" height="923" alt="The tentacle mass see-through with markers 1, 2 and 3, and below it the Repair tab with void 1 at 17.4 mm³, void 2 at 17.1 mm³ and void 3 at 0.1 mm³" loading="lazy" /><figcaption>The tentacle mass before Make solid, with three voids to choose from. The two red streaks beside number 2 are the ones from the X-ray above. They get no number.</figcaption></figure>
+<div class="side">
+<figure><img src="assets/repair-guide/cavity-slice.jpg" width="760" height="511" alt="A cut through solid material with a half-moon shaped red pocket numbered 1 and a blue one numbered 2" loading="lazy" /></figure>
+<div>
+<p>The target button on a row takes you there and shows the part sliced open, so you can see what it is. It's only a view: the part stays whole. The plain color is solid material and the colored shape is the void. These two are pockets in the shape of a half-moon.</p>
+<p>Tick the ones to fill, in the list or by clicking their numbers, and press <strong>Fill checked</strong>.</p>
+</div>
+</div>
+<div class="says"><p>filled: sealed 34.5mm³ · voids 1, 2, 3 filled exactly: their inner surfaces removed, every other triangle as it was. Ctrl+Z undoes it. · now: 2 enclosed voids (109mm³) in red</p></div>
+<p>The two that are left are those red streaks. They're the air between two pieces, and as long as the pieces are separate, no closed wall goes round that air, so there is nothing to fill. Make solid is the tool for that, where it can close it exactly. When Fill cavities finds nothing in a part of several pieces, the status line tells you so.</p>
+<p><strong>AI assist</strong> above the list is optional. Your AI tries a few combinations on a copy, looks at the results and ticks the ones it would fill. It uses the AI you set up on the <a href="assistant.html">Assistant</a> page, and nothing is filled until you press Fill checked.</p>
+</section>
+
+<section id="solid"><h2>Make solid: many pieces, one solid</h2>
+<p>A kit merged into one file is usually still a bag of pieces, each closed and pushed into the next. Slicers cope with that badly. <strong>Make solid</strong> joins them where they cross, removes the walls that end up buried inside, and seals the voids it can close without opening the outside. It doesn't remesh. Every face you can see stays where it was.</p>
+<p>If the part holds more than one piece, it asks which to work on, in a card beside the model:</p>
+<figure class="shot-guide"><img src="assets/repair-guide/make-solid-pieces.jpg" width="744" height="720" alt="The Make solid card, Which pieces? A: 1,573,748 triangles, passes through B. B: 430,000 triangles, passes through A. 1 small bit, 12 triangles. All ticked" loading="lazy" /><figcaption>The letters are on the model too, and the piece you point at lights up. Unticked pieces stay exactly as they were.</figcaption></figure>
+<p>On this part it worked for about a minute. If all of it can be done exactly, that's it. If not, it stops and shows you before it changes anything:</p>
+<figure class="shot-guide"><img src="assets/repair-guide/make-solid-ask.jpg" width="744" height="1190" alt="The card says some pieces can't be made solid exactly, with a list of what was done exactly, the voids inside piece 1 that were left unsealed and why, Rebuild surface (remesh), Cancel and Continue" loading="lazy" /><figcaption>The gray lines under the part's name are done. The white line is what it couldn't do, and why. The gray after it is what you can do about it.</figcaption></figure>
+<ul>
+<li><strong>Continue</strong> takes what was done exactly and leaves the rest as it is.</li>
+<li><strong>Cancel</strong> leaves the part as it was.</li>
+<li><strong>Rebuild surface</strong> is the way to get the rest, at a price. It has <a href="#rebuild">a section below</a>.</li>
+</ul>
+<p>Here the two pieces became one, and 109 mm³ of air between them stayed behind the seam, because closing it would have opened the outside. On a part this size, about 20 cm across, that's a few drops. Whether it's worth a rebuild is up to you.</p>
+<p>With <strong>gap up to</strong> above 0, Make solid also closes the yellow pockets. Each opening gets a small cap, and you'll see it on the surface, so keep the number low.</p>
+</section>
+
+<section id="rebuild"><h2>Rebuild surface: the last resort</h2>
+<p>Some parts are past exact repair. A sculpt that passes through itself all over, or a hole with a rim of thousands of edges. For those, <strong>Rebuild surface (remesh)</strong> goes over the whole part with a fine grid and makes one clean closed shell that looks like it. It's behind the <strong>⋮</strong> beside Make solid.</p>
+<div class="side">
+<figure class="panel-shot"><img src="assets/repair-guide/rebuild.jpg" width="760" height="572" alt="The dialog Rebuild the whole surface? with step on auto, a checkbox keep clean surface, Cancel and Rebuild surface" loading="lazy" /></figure>
+<div>
+<ul>
+<li><strong>step</strong> is the size of the grid. Left on auto it follows the part's detail. A smaller step keeps finer detail, but half the step is about four times the triangles.</li>
+<li><strong>keep clean surface</strong> keeps your triangles wherever they're good and rebuilds only the bad places. It takes a little longer. For a sculpt with fine detail, tick it.</li>
+</ul>
+</div>
+</div>
+<div class="side">
+<figure><img src="assets/repair-guide/rebuilt.jpg" width="560" height="792" alt="The tentacles merged into one part, with suckers and skin folds sharp" loading="lazy" /></figure>
+<div>
+<p>These tentacles, four parts merged into one, came with 8,847 open edges. Repair mesh left three holes, the largest 22.9 mm wide, and Review openings couldn't outline them. Rebuild surface with <strong>keep clean surface</strong> closed the part in under 40 seconds:</p>
+<div class="says"><p>outer surface kept exactly where it was clean on JennyBarnes_Statue_Tentacle_01 + 3 more (kept 92.2% of the outer surface exactly, rebuilt the rest at 0.365 mm (1,244,372 triangles)): one closed shell across 1 of 1 part.</p></div>
+</div>
+</div>
+<p>A painted part gets its paint back on the new surface. If the clean parts and the new ones can't be joined, the whole surface is rebuilt and the status line says so.</p>
+</section>
+
+<section id="gaps"><h2>Fill gaps: a pen for seams and slits</h2>
+<p><strong>Fill gaps</strong> closes narrow gaps, but only the ones you paint. It's for a seam between two pieces that will show, or a slit too thin to print. The part has to be closed first, so patch its holes before you start. If the line under Look still counts edges where two surfaces touch, run Make solid too.</p>
+<div class="pair">
+<figure><img src="assets/repair-guide/gaps-amber.jpg" width="760" height="562" alt="A close view between the tentacles: amber on both sides of a seam" loading="lazy" /><figcaption>Amber: walls that face each other closer than 0.5 mm. The pale areas are the same thing behind the surface.</figcaption></figure>
+<figure><img src="assets/repair-guide/gaps-green.jpg" width="760" height="562" alt="The same view with a green stroke along the seam" loading="lazy" /><figcaption>Green: a stroke along the seam. This is what gets filled.</figcaption></figure>
+</div>
+<div class="side">
+<figure class="panel-shot"><img src="assets/repair-guide/gaps-panel.jpg" width="620" height="235" alt="The Gaps row while the pen is on: Done, up to 0.5 mm, brush 2 mm, Fill painted (320), Clear" loading="lazy" /></figure>
+<div>
+<p>Set <strong>up to</strong> to the widest gap you want to see, 0.5 mm to start, and press Fill gaps. Paint with the left button, erase with the right. <kbd>Ctrl</kbd>+scroll sizes the brush, and holding <kbd>Ctrl</kbd> while you drag turns the view.</p>
+<p>Then <strong>Fill painted</strong>. The air between the walls becomes a plug, joined to the part. It stops a hair below the opening, so the seam line stays as a fine groove, but nothing is hollow behind it.</p>
+</div>
+</div>
+<div class="says"><p>filled gaps: 3.1mm³ in 1 stretch · plugged and joined exactly, every triangle away from them as it was. Ctrl+Z undoes it.</p></div>
+<p>A fill on two million triangles took close to half a minute.</p>
+</section>
+
+<section id="trouble"><h2>If it goes wrong</h2>
+<ul>
+<li><strong>"No openings could be outlined for patching."</strong> The rims are too complex. Try Repair mesh with a larger <strong>holes up to</strong> (10 mm is the most), then Rebuild surface.</li>
+<li><strong>"left 3 open".</strong> Repair mesh found holes above the size in the box, or a rim it didn't trust. Raise the size if you're sure those are holes and not a modeled opening.</li>
+<li><strong>A cap covers something that was meant to be open.</strong> Undo, use Review openings and uncheck that one.</li>
+<li><strong>X-ray shows red and Fill cavities lists nothing.</strong> The air is between pieces. Make solid first.</li>
+<li><strong>Make solid leaves voids unsealed.</strong> If the line under Look counts open edges, run Repair mesh and then Make solid again. If it doesn't, closing them would open the outside: leave them, or rebuild with keep clean surface.</li>
+<li><strong>Fine detail got soft after a rebuild.</strong> Undo and tick keep clean surface, or type a smaller step.</li>
+<li><strong>The slicer still complains.</strong> Look at the line under Look. If it says no open or non-manifold edges and X-ray shows no red, the mesh is closed. Then read what the slicer says exactly: it may mean pieces that still pass through each other (that's for Make solid), thin walls or an overhang.</li>
+</ul>
+<p>Repair works on the shape of the mesh. It doesn't thicken walls that are too thin to print and it doesn't add drain holes. For hollowing and drain holes see <a href="resin-printing.html">supports for resin</a>.</p>
+</section>
+
+<section id="more"><h2>More guides</h2>
+<p>With the part solid, go on to <a href="cutting.html">cutting</a>, <a href="channels.html">channels and magnets</a>, or <a href="workbench.html#merge">merging parts</a>. There are short videos of <a href="tutorials.html#review-openings">patching holes</a>, <a href="tutorials.html#fill-cavities">filling cavities</a> and <a href="tutorials.html#make-solid">Make solid</a>. Or see <a href="guides.html">all the guides</a>.</p>
+<p class="credit-line">Jenny Barnes, sculpt by Loot Studios. Celestial Champion, sculpt by Rescale Miniatures.</p>
+</section>
+
+</div>
+<!-- /content -->
+<nav class="guide-step" aria-label="Next guide"><a class="g-c" href="cutting.html"><small>Before this</small><span class="chip">C2</span> Cutting a model</a><a class="g-c" href="channels.html"><small>Next</small><span class="chip">C4</span> Channels and magnets</a></nav>
+</main>
+<nav class="guide-toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#order">What to press, and in what order</a></li><li><a href="#notice">When a part arrives broken</a></li><li><a href="#openings">Review openings: patch the holes you choose</a></li><li><a href="#mesh">Repair mesh: the all-round fix</a></li><li><a href="#xray">X-ray: the air a print would trap</a></li><li><a href="#cavities">Fill cavities: choose which voids to fill</a></li><li><a href="#solid">Make solid: many pieces, one solid</a></li><li><a href="#rebuild">Rebuild surface: the last resort</a></li><li><a href="#gaps">Fill gaps: a pen for seams and slits</a></li><li><a href="#trouble">If it goes wrong</a></li></ol></nav>
+</div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a>
+      <p class="credits">&copy; <span id="yr"></span> Chromatory. <span data-credits>Miniatures shown, with thanks to the sculptors: Jenny Barnes by Loot Studios and Celestial Champion by Rescale Miniatures.</span></p>
+    </div>
+    <div class="links">
+      <span>
+        <a href="guides.html">Guides</a>
+        <a href="tutorials.html">Videos</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:support@chromatory.com">Support</a>
+        <a href="https://discord.gg/UExX6gPhwM" target="_blank" rel="noopener">Discord</a>
+      </span>
+      <span>
+        <a href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener">Microsoft Store</a>
+        <a href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">itch.io</a>
+      </span>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body></html>

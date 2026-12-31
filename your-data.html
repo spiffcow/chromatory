@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Where Chromatory keeps your work, and how to back it up</title>
+<meta name="description" content="Where your paints, projects and scenes are kept on Windows, Mac and Linux, what Chromatory backs up by itself, how to get deleted work back, and how to move to a new computer." />
+<link rel="canonical" href="https://chromatory.com/your-data.html" />
+<meta property="og:title" content="Where your work is kept, and how to get it back" />
+<meta property="og:description" content="One folder on your computer holds everything. This is what's in it, what's backed up for you, and how to move it." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://chromatory.com/your-data.html" />
+<meta property="og:site_name" content="Chromatory" />
+<meta property="og:image" content="https://chromatory.com/assets/your-data-guide/draft.jpg" />
+<meta property="og:image:alt" content="The Light Studio with a stroke of unsaved paint on the Laura Bust by Nerikson, and a dot on the scene's tab" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#0b0d0f" />
+<link rel="icon" href="assets/chromatory-icon.png" />
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="stylesheet" href="assets/guide.css" />
+</head>
+<body class="guide-page g-e"><a class="skip" href="#content">Skip to content</a>
+<header class="nav"><div class="wrap"><a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a><nav aria-label="Main navigation"><a href="./">Overview</a><a href="guides.html" aria-current="page">Guides</a><a href="tutorials.html">Videos</a><a class="btn primary" href="./#get">Get Chromatory</a></nav></div></header>
+<div class="guide-layout">
+<details class="guide-list" open><summary>All guides</summary><nav aria-label="Guides"><p>Start here</p><ul><li><a class="g-a" href="getting-started.html"><span class="chip">A1</span> Getting started</a></li><li><a class="g-a" href="paints.html"><span class="chip">A2</span> Your paints</a></li><li><a class="g-a" href="color-matching.html"><span class="chip">A3</span> Color matching</a></li><li><a class="g-a" href="projects.html"><span class="chip">A4</span> Projects</a></li></ul><p>Plan the paint</p><ul><li><a class="g-b" href="light-studio.html"><span class="chip">B1</span> The Light Studio</a></li><li><a class="g-b" href="painting-areas.html"><span class="chip">B2</span> Painting areas</a></li><li><a class="g-b" href="lighting.html"><span class="chip">B3</span> Light for NMM and OSL</a></li><li><a class="g-b" href="paint-by-numbers.html"><span class="chip">B4</span> Paint by numbers</a></li><li><a class="g-b" href="decals-and-masks.html"><span class="chip">B5</span> Decals and masks</a></li></ul><p>Prepare the model</p><ul><li><a class="g-c" href="workbench.html"><span class="chip">C1</span> The workbench</a></li><li><a class="g-c" href="cutting.html"><span class="chip">C2</span> Cutting a model</a></li><li><a class="g-c" href="repair.html"><span class="chip">C3</span> Repairing a mesh</a></li><li><a class="g-c" href="channels.html"><span class="chip">C4</span> Channels and magnets</a></li></ul><p>Print it</p><ul><li><a class="g-d" href="fdm-printing.html"><span class="chip">D1</span> FDM color printing</a></li><li><a class="g-d" href="fdm-supports.html"><span class="chip">D2</span> Supports for FDM</a></li><li><a class="g-d" href="filaments.html"><span class="chip">D3</span> Filaments and test chips</a></li><li><a class="g-d" href="resin-printing.html"><span class="chip">D4</span> Supports for resin</a></li></ul><p>Around the desk</p><ul><li><a class="g-e" href="phone.html"><span class="chip">E1</span> Your phone</a></li><li><a class="g-e" href="assistant.html"><span class="chip">E2</span> The assistant</a></li><li><a class="g-e" href="keyboard.html"><span class="chip">E3</span> Keyboard shortcuts</a></li><li><a class="g-e" href="your-data.html" aria-current="page"><span class="chip">E4</span> Your data and backups</a></li></ul></nav></details>
+<main id="content">
+<p class="guide-code"><span class="chip">E4</span> Your data and backups</p>
+<details class="guide-here"><summary>On this page</summary><ol><li><a href="#where">Where your library is</a></li><li><a href="#drafts">Work you haven't saved</a></li><li><a href="#deleted">Getting back what you deleted</a></li><li><a href="#backups">The backups it makes by itself</a></li><li><a href="#stop">Closing Chromatory completely</a></li><li><a href="#putback">Putting a backup back</a></li><li><a href="#move">Copying it all, or moving to a new computer</a></li><li><a href="#store">From the itch.io version to the Store version</a></li><li><a href="#export">Taking your work out</a></li><li><a href="#online">What goes online</a></li><li><a href="#updates">Updates and news</a></li><li><a href="#tutorials">The page tutorials</a></li><li><a href="#license">Your license</a></li><li><a href="#report">When you need help</a></li><li><a href="#trouble">If it goes wrong</a></li></ol></details>
+<!-- content -->
+<div class="page-heading guide" id="top"><h1>Your work is a folder on your computer</h1>
+<p>Everything you make in Chromatory sits in one folder on your computer: the paints, the projects, the models you brought in and every scene you painted. There's no account to log in to and no server that holds a copy. That also means nobody can send you a copy if your disk dies, so it's worth ten minutes to know where that folder is.</p>
+<p>This guide shows what Chromatory keeps safe by itself, how to get something back that you deleted, and how to take the whole workshop to another computer. The model in the pictures is the <strong>Laura Bust by Nerikson</strong>.</p>
+</div>
+
+<div class="guide">
+
+<section id="where"><h2>Where your library is</h2>
+<p>Chromatory calls the folder your library. Where it is depends on the version you have:</p>
+<table class="numbers">
+<tr><th>Your version</th><th>The library</th></tr>
+<tr><td>Windows, from itch.io</td><td><code>%APPDATA%\<wbr />Chromatory</code></td></tr>
+<tr><td>Windows, from the Microsoft Store</td><td><code>%USERPROFILE%\<wbr />Chromatory</code></td></tr>
+<tr><td>Mac</td><td><code>~/<wbr />Library/<wbr />Application Support/<wbr />Chromatory</code></td></tr>
+<tr><td>Linux</td><td><code>~/.config/<wbr />Chromatory</code></td></tr>
+</table>
+<p>On Windows, paste the path as it stands here into the address bar of any folder window and press Enter. The Store's one opens the Chromatory folder in <code>C:\Users</code>, under your name. On a Mac, paste it into Go to Folder in the Finder's Go menu. In most Linux file managers, press <span class="keys"><kbd>Ctrl</kbd>+<kbd>L</kbd></span> and paste it there. All but the Store's are inside a hidden folder, which is why pasting the path is quicker than looking for it.</p>
+<p>Inside, <code>chromatory.db</code> holds your paints, projects, recipes and chats, and the <code>images</code> folder holds your models and photos. The <code>backups</code> and <code>drafts</code> folders are the subject of the next sections. When you make a copy by hand, copy the whole folder, never <code>chromatory.db</code> alone: it has no models or photos in it, and your latest work can still be in a file beside it.</p>
+<p>Removing Chromatory from your computer leaves the library where it is. Install it again and your work is back.</p>
+</section>
+
+<section id="drafts"><h2>Work you haven't saved</h2>
+<p>A scene is stored when you press <strong>Save scene</strong>. Until then a dot stands on the scene's tab and on the project's tab. You don't have to save before you look at something else, though. Go to another scene, open your paints, or close the window, and Chromatory keeps the unsaved work as a draft. The x on the scene's tab is different: it asks first, and <strong>Close without saving</strong> throws the draft away too.</p>
+<figure class="shot-guide"><img src="assets/your-data-guide/draft.jpg" width="1440" height="900" alt="The Light Studio with a blue stroke just painted across the jacket of the Laura Bust. A yellow dot stands on the tab of the scene Laura Bust copy 2 and a pink one on the project tab Laura" loading="lazy" /><figcaption>A stroke across the jacket that isn't saved. The dots on the two tabs say so. Laura Bust by Nerikson.</figcaption></figure>
+<p>Drafts are written while you work, too, every ten seconds or so when something changed. When you open the scene again the draft comes back by itself, and a line at the bottom tells you:</p>
+<figure class="shot-guide"><img src="assets/your-data-guide/draft-back.jpg" width="1280" height="1063" alt="The same scene opened again: the blue stroke is still on the jacket, and the line at the bottom reads your unsaved changes are back (kept as a draft): Save scene stores them, Discard unsaved changes in the menu drops them" loading="lazy" /><figcaption>Back in the scene after leaving it. The stroke is there, now in the scene's Cel shaded look, which rests while you paint. It's still up to you to save it or drop it.</figcaption></figure>
+<div class="side">
+<figure><img src="assets/your-data-guide/scene-menu.jpg" width="760" height="937" alt="The scene's menu: Save as a new scene, Discard unsaved changes, Make it the main build, Export scene file (.ctscene), Import a scene file and Delete this scene" loading="lazy" /></figure>
+<div>
+<p>To go back to the scene as you last saved it, open the menu at the end of the bar above the model and choose <strong>Discard unsaved changes…</strong>.</p>
+</div>
+</div>
+<figure class="shot-guide"><img src="assets/your-data-guide/close-scene.jpg" width="1040" height="412" alt="The question Save this scene before closing it? with Stay, Close without saving and Save and close" loading="lazy" /><figcaption>What the x on a scene's tab asks when there's unsaved work in it. Only Close without saving loses anything.</figcaption></figure>
+</section>
+
+<section id="deleted"><h2>Getting back what you deleted</h2>
+<p>Models, palettes and color schemes wait a week before they're gone for good.</p>
+<p><strong>A model</strong> waits on the <strong>Preview &amp; 3D</strong> tab of its project, under <strong>Recently deleted</strong>, with its painting. If you deleted the whole project, open another one, or make a new one: the deleted models are in the same list there, and <strong>Restore here</strong> brings one, paint included, into the project you're in. The deleted project's steps, photos and scenes don't come with it.</p>
+<figure class="shot-guide"><img src="assets/your-data-guide/deleted-models.jpg" width="1280" height="248" alt="The Recently deleted panel, opened: Deleted models wait here for a week, paint and all. Laura Bust test cut.stl, deleted 24 Dec, 7 days left, with a Restore button" loading="lazy" /><figcaption>Restore puts the model back in the list of models, with its paint.</figcaption></figure>
+<p><strong>A palette</strong> comes back from the Palette dropdown on the Paints page: choose <strong>Put back a deleted one…</strong>. <strong>A color scheme</strong> comes back in the studio: under Regions, choose <strong>Edit color schemes…</strong> in the Scheme dropdown, then <strong>Deleted color schemes…</strong> in the window that opens.</p>
+<figure class="shot-guide"><img src="assets/your-data-guide/deleted-palette.jpg" width="1040" height="612" alt="The Deleted palettes window: A deleted palette can be put back for a week, with two palettes and a Put back button beside each" loading="lazy" /><figcaption>Deleting a palette never touches the paints in it. Those stay on your shelf.</figcaption></figure>
+<p>Not everything has a way back. A deleted paint is gone at once, and Chromatory says so before you press. A deleted scene leaves its painted parts in Recently deleted, but its lights, poses and camera go. For those, and for a whole project, a <a href="#putback">backup</a> is the way back.</p>
+</section>
+
+<section id="backups"><h2>The backups it makes by itself</h2>
+<p>Once a day, while Chromatory or its service is running, it copies the database into the <code>backups</code> folder in your library. It keeps the last five of those. It makes one more copy before a new version changes the way your library is stored, and if that copy can't be made, the upgrade stops.</p>
+<div class="stand-list">
+<div>What the names mean</div>
+<div>chromatory-daily-20261224-081502.db <small>the copy of December 24</small></div>
+<div>chromatory-premigration-0042-20261223-190344.db <small>before an upgrade on December 23</small></div>
+</div>
+<p>Know what these are and what they aren't. They hold your paints, projects, recipes, chats and scenes, but not the model files and photos, which stay in the <code>images</code> folder. And they sit on the same disk as everything else. They save you from a mistake, not from a broken disk. For that, make <a href="#move">a copy of the folder</a> on another disk now and then.</p>
+</section>
+
+<section id="stop"><h2>Closing Chromatory completely</h2>
+<p>Before you copy the library or put a backup back, Chromatory has to be closed all the way. Closing the window isn't enough. A small service does the work behind it, and it keeps running so that your phone can still reach your projects. There's no button for it in the app, so close the window and then end <code>Chromatory.Service</code> like this:</p>
+<ul>
+<li><strong>Windows:</strong> open Task Manager with <span class="keys"><kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Esc</kbd></span>, find Chromatory.Service under Processes or Details, and press End task. If you have both the itch.io and the Store version, there can be two: end both.</li>
+<li><strong>Mac:</strong> open Activity Monitor, type Chromatory in the search box, pick Chromatory.Service, press the stop button (the x at the top) and choose Quit.</li>
+<li><strong>Linux:</strong> end it in your system monitor, or run <code>pkill -f Chromatory.Service</code> in a terminal.</li>
+</ul>
+<p>Wait until Chromatory.Service is gone from the list before you touch a file in the library.</p>
+<p>The service starts again the next time you open Chromatory. On Windows, the itch.io installer can also start it when you sign in, unless you unticked that box.</p>
+</section>
+
+<section id="putback"><h2>Putting a backup back</h2>
+<p>This takes the whole database back to that day: every paint, project and scene as it was then. What you've made since goes, so keep the current files until you're sure.</p>
+<ol>
+<li><a href="#stop">Close Chromatory completely</a>.</li>
+<li>In your library, make a folder called <code>before</code> and move <code>chromatory.db</code> into it. If there's a <code>chromatory.db-wal</code> or a <code>chromatory.db-shm</code>, move those too. The first one can hold work that isn't in the database yet, and leaving it behind would mix the two. Move the <code>drafts</code> folder as well. It holds unsaved work, and Chromatory deletes the draft of any scene the older database doesn't know.</li>
+<li>Copy the backup you want from the <code>backups</code> folder into the library, and rename the copy to <code>chromatory.db</code>.</li>
+<li>Open Chromatory and look around. Keep the <code>before</code> folder until you're sure this is what you wanted.</li>
+</ol>
+<p>If it isn't, go back like this. Close Chromatory completely again. Make a second folder called <code>restored</code>, and move the <code>chromatory.db</code> that is in the library now into it, with its <code>-wal</code> and <code>-shm</code> files and the <code>drafts</code> folder if they're there. Then move everything out of <code>before</code> back into the library, and open Chromatory. Don't put anything from the library into <code>before</code>: that would overwrite the files you need.</p>
+<p>These daily backups hold the database, not your model files and photos. A file you delete stays in the library for a week. Within that week, a backup from before you deleted it brings it back. After that the database remembers the file, but it has left the disk, and only a copy of the whole folder still has it.</p>
+</section>
+
+<section id="move"><h2>Copying it all, or moving to a new computer</h2>
+<p>A full backup is a copy of the library folder, all of it, made while Chromatory is <a href="#stop">completely closed</a>. Put it on another disk or a USB stick. If you use a cloud drive, copy the folder there. Don't move the library itself into it, because a program that syncs files while Chromatory writes them can damage the database.</p>
+<p>To move to another computer:</p>
+<ol>
+<li>On the old computer, <a href="#stop">close Chromatory completely</a>, then copy the whole library folder to a USB stick or another disk.</li>
+<li>Install Chromatory on the new computer, the same version or a newer one. If the installer ends with a <strong>Launch Chromatory</strong> box, untick it.</li>
+<li>If Chromatory has already been open there, close it completely on that computer too, and rename the library folder it made, say to <code>Chromatory-aside</code>. Never copy a library over another one: files of the two would end up mixed.</li>
+<li>Copy your library to the place in <a href="#where">the table above</a> for the version you installed. The folder is still called <code>Chromatory</code>, with <code>chromatory.db</code> directly inside it.</li>
+<li>Open Chromatory and check that your projects are there. Until then, delete nothing on the old computer.</li>
+</ol>
+<p>Two things don't travel in the folder. Keys for AI providers are kept outside the library on purpose, so that a copy of it never gives them away. Type them in again on the new computer. And your phone knows the old computer's address, so pair it with the new one.</p>
+</section>
+
+<section id="store"><h2>From the itch.io version to the Store version</h2>
+<p>The Microsoft Store version and the itch.io version each have a library, and they can both be on one computer. If you used the itch.io version first, the Store version finds that library and offers to copy it. Home shows the offer, and the <strong>Data</strong> page does the work:</p>
+<figure class="shot-guide"><img src="assets/your-data-guide/store-library.jpg" width="1280" height="417" alt="The Your library card of the Store version: it keeps its library in C:\Users\you\Chromatory, the website version's library is in C:\Users\you\AppData\Roaming\Chromatory, and a Copy it here button" loading="lazy" /><figcaption>The card on the Data page of the Store version. The itch.io library is only read, so you can still go back to it.</figcaption></figure>
+<p>Press <strong>Copy it here</strong>, wait for the copy, then <strong>Switch to it</strong>. Chromatory restarts on the copied library. If you had already made something in the Store version, that library is kept in a folder beside it, and the card says where. The programs Chromatory fetched for you, like Blender, don't come along. Get them again from the Store version when you want them.</p>
+</section>
+
+<section id="export"><h2>Taking your work out</h2>
+<p>The library folder is for Chromatory. If you want your work in files other programs can read, open <strong>Data</strong> in the bar on the left and press <strong>Download full export (ZIP)</strong>. It isn't a backup: Chromatory can open the scene files and the paint list again one by one, but it has no button that reads the whole ZIP back in. For a backup, <a href="#move">copy the folder</a>.</p>
+<figure class="shot-guide"><img src="assets/your-data-guide/export.jpg" width="1280" height="507" alt="The Export everything card on the Data page, with what the ZIP holds and a Download full export (ZIP) button" loading="lazy" /><figcaption>One ZIP. Pictures and models are ordinary files, scenes are scene files, and the rest is readable text.</figcaption></figure>
+<p>It holds your paints with their photos, each project with its steps, notes and pictures, your models, your recipes with every version, your chats, and each scene as a <code>.ctscene</code> file. The free version leaves the scene files out. With a lot of models it takes a few minutes.</p>
+<h3>One scene</h3>
+<p>To send a single scene to someone, or to your other computer, choose <strong>Export scene file (.ctscene)…</strong> in the scene's menu in the studio. It carries the parts, the paint and the lights. <strong>Import a scene file…</strong> in the same menu opens one.</p>
+<h3>Only your paints</h3>
+<p>The second card on the Data page saves your paints as a CSV, which any spreadsheet opens, and reads one in. It understands lists from PaintRack and other trackers. The <a href="paints.html#library">paints guide</a> shows how that goes.</p>
+<figure class="shot-guide"><img src="assets/your-data-guide/paint-library.jpg" width="1280" height="554" alt="The Paint library card: Export paints (CSV), Import paints from CSV, and Accepted columns opened: only Brand and Color are required, and Product Line, Range, Series, Medium, Type, Opacity, Finish, Pigments and more are recognized" loading="lazy" /><figcaption>Accepted columns lists the headings it knows, if you're writing the list by hand.</figcaption></figure>
+</section>
+
+<section id="online"><h2>What goes online</h2>
+<p>Matching, painting, cutting and planning a print all happen on your computer, with the network cable out if you like. These are the times Chromatory does go online:</p>
+<ul>
+<li><strong>By itself:</strong> the itch.io version asks itch.io at most twice a day whether there's a newer one. The Store version leaves that to the Store. If you use a cloud AI model, opening the Assistant page may send it some of your recent chat messages and your painting profile, to get a question about how you paint. That's at most once a day.</li>
+<li><strong>When you photograph a paint:</strong> if the label of an artist paint doesn't list its pigments, Chromatory searches the web for the brand, the range and the color's name.</li>
+<li><strong>When you use an AI you connected:</strong> what you ask, and what it needs to answer, goes to its provider. That includes pictures of your model if you have it <a href="painting-areas.html#find">find areas</a>. A local model keeps all of it on your computer.</li>
+<li><strong>When you ask for a program:</strong> Blender, a local model and similar are downloaded when you press the button for them.</li>
+</ul>
+<p>Your phone talks to your computer over your home network, with nothing in between. The <a href="privacy.html">privacy page</a> has the full list, with what each one sends.</p>
+</section>
+
+<section id="updates"><h2>Updates and news</h2>
+<p>The bell in the bar on the left opens <strong>News</strong>, which says what changed in each version. At the top is the switch for the update check.</p>
+<figure class="shot-guide"><img src="assets/your-data-guide/news.jpg" width="1280" height="343" alt="The News page: Check for updates switched on, with the line that Chromatory asks itch.io for the newest version number at most twice a day, sends nothing else, and offers the update when there is one; below it the notes of version 2.1.0" loading="lazy" /><figcaption>The switch in the itch.io version. The Store version says instead that updates come through the Microsoft Store.</figcaption></figure>
+<p>When there's a newer version, a notice offers <strong>Get the update</strong>, which opens the itch.io page. <strong>Not now</strong> hides it for that version, and <strong>Don't check again</strong> turns the switch off. Installing the new version over the old one keeps your library.</p>
+<p>A new version sometimes has to upgrade the library, and an older Chromatory can't open it after that. Version 2.1.0 does this for anyone coming from 2.0.5 or before. The copy it makes first is in your backups, under a name with premigration in it.</p>
+</section>
+
+<section id="tutorials"><h2>The page tutorials</h2>
+<p>The first time you open a page, a few small cards show you around it. Which ones you've seen is remembered on each computer or phone by itself, so a new device shows them again. Settings has the switch:</p>
+<figure class="shot-guide"><img src="assets/your-data-guide/tutorials.jpg" width="1010" height="560" alt="The Tutorials part of the Settings page: the switch Show a short tutorial the first time I open a page, turned on, and the button Show them all again, with the page's tutorial card under them" loading="lazy" /><figcaption>Press Ctrl and the comma key to open Settings. Show them all again starts every page over.</figcaption></figure>
+<p>The <a href="getting-started.html#tutorials">getting started guide</a> shows what the cards look like and how to see the one for a single page.</p>
+</section>
+
+<section id="license"><h2>Your license</h2>
+<p>The <strong>License</strong> page, under the key in the bar, tells you which version you have. If you bought Chromatory on itch.io or in the Microsoft Store, that purchase is the license. There's no key to type, nothing to renew, and Chromatory never asks a server about it.</p>
+<figure class="shot-guide"><img src="assets/your-data-guide/license.jpg" width="1280" height="391" alt="The License page of a bought copy: Full version, and This copy of Chromatory is the full version: there is no key to enter and nothing to renew" loading="lazy" /><figcaption>What a bought copy says. In the Store's free trial this page has the button to buy it.</figcaption></figure>
+<p>Going from the free version to the full one in the same store moves nothing. Both use the same library, so your paints and your project are there when the limits go. Only the step from itch.io to the Microsoft Store is a move: see <a href="#store">how to bring your library along</a>.</p>
+</section>
+
+<section id="report"><h2>When you need help</h2>
+<p>The bug in the bar opens <strong>Report a problem</strong>. Press <strong>Download support bundle</strong> and Chromatory writes a small ZIP with its logs: what you clicked and what the tools decided. Your photos, models, paints and keys aren't in it. Nothing is sent. You get the file, you can look inside, and you decide whether to post it.</p>
+<figure class="shot-guide"><img src="assets/your-data-guide/report.jpg" width="1280" height="736" alt="The Report a problem page: 1. Grab a support bundle, with a Download support bundle button; 2. Post it on Discord, with Open the Chromatory Discord" loading="lazy" /><figcaption>Two steps: get the bundle, then drop it in the Discord with a line about what you were doing.</figcaption></figure>
+</section>
+
+<section id="trouble"><h2>If it goes wrong</h2>
+<h3>Chromatory opens and everything is gone</h3>
+<p>Your library is almost certainly still there, and Chromatory is looking at another one. On Windows, the itch.io version and the Store version each have one, so open the version you used last: your work should be there. Copy nothing before you've looked. If it's in the itch.io version and you want to go on in the Store version, <a href="#store">the Data page there</a> copies it over. It only copies in that direction, so if your work is in the Store version, stay with that one.</p>
+<h3>A scene says a part's model file is missing</h3>
+<p>The scene opens without that part and tells you its name. The part's place and paint are kept. If you have a copy of your library, close Chromatory completely, open the <code>images</code> folder in the copy, and copy the files inside it into the <code>images</code> folder of your library. Skip the files that are already there. Then open the scene again. The files have codes for names, so copying them all is easier than looking for the one.</p>
+<h3>The full export left something out</h3>
+<p>If a stored file can't be read, the export goes on without it. Open <code>manifest.json</code> in the ZIP: it lists what was skipped, and why.</p>
+<h3>Your changes could not be kept as a draft</h3>
+<p>You'll see this when Chromatory can't write the draft, for example because the disk is full. Stay in the scene: leaving it now loses the changes. If the disk is full, make room first. Then press <strong>Save scene</strong>, and check that the dot on the scene's tab is gone before you leave.</p>
+</section>
+
+<section id="more"><h2>More guides</h2>
+<p>Next, <a href="phone.html">pair your phone</a> and take your projects to the painting desk, or see <a href="guides.html">all the guides</a>.</p>
+<p class="credit-line">Laura Bust, sculpt by Nerikson.</p>
+</section>
+
+</div>
+<!-- /content -->
+<nav class="guide-step" aria-label="Next guide"><a class="g-e" href="keyboard.html"><small>Before this</small><span class="chip">E3</span> Keyboard shortcuts</a></nav>
+</main>
+<nav class="guide-toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#where">Where your library is</a></li><li><a href="#drafts">Work you haven't saved</a></li><li><a href="#deleted">Getting back what you deleted</a></li><li><a href="#backups">The backups it makes by itself</a></li><li><a href="#stop">Closing Chromatory completely</a></li><li><a href="#putback">Putting a backup back</a></li><li><a href="#move">Copying it all, or moving to a new computer</a></li><li><a href="#store">From the itch.io version to the Store version</a></li><li><a href="#export">Taking your work out</a></li><li><a href="#online">What goes online</a></li><li><a href="#updates">Updates and news</a></li><li><a href="#tutorials">The page tutorials</a></li><li><a href="#license">Your license</a></li><li><a href="#report">When you need help</a></li><li><a href="#trouble">If it goes wrong</a></li></ol></nav>
+</div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a>
+      <p class="credits">&copy; <span id="yr"></span> Chromatory. <span data-credits>Miniature shown, with thanks to its sculptor: Laura Bust by Nerikson.</span></p>
+    </div>
+    <div class="links">
+      <span>
+        <a href="guides.html">Guides</a>
+        <a href="tutorials.html">Videos</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:support@chromatory.com">Support</a>
+        <a href="https://discord.gg/UExX6gPhwM" target="_blank" rel="noopener">Discord</a>
+      </span>
+      <span>
+        <a href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener">Microsoft Store</a>
+        <a href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">itch.io</a>
+      </span>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body></html>

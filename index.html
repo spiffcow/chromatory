@@ -4,150 +4,140 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Chromatory · a paint studio for miniature painters</title>
-<meta name="description" content="Try colour schemes and lighting on your 3D miniatures and match the colours to paints you own. Then cut, join and engrave the model for printing. Chromatory for Windows, free to try." />
+<meta name="description" content="Try color schemes and lighting on your 3D miniatures and match the colors to paints you own. Then cut, join and engrave the model for printing. For Windows and Mac, with a free demo for Windows." />
 <link rel="canonical" href="https://chromatory.com/" />
 <meta property="og:title" content="Chromatory · a paint studio for miniature painters" />
-<meta property="og:description" content="Try colour schemes and lighting on your 3D miniatures and match the colours to paints you own. Then cut, join and engrave the model for printing. Chromatory for Windows, free to try." />
+<meta property="og:description" content="Try color schemes and lighting on your 3D miniatures and match the colors to paints you own. Then cut, join and engrave the model for printing. For Windows and Mac, with a free demo for Windows." />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://chromatory.com/" />
 <meta property="og:site_name" content="Chromatory" />
-<meta property="og:image" content="https://chromatory.com/assets/v2-hero.jpg" />
-<meta property="og:image:alt" content="The Price of Magic, sculpt by Nerikson, lit and ray traced in Chromatory" />
+<meta property="og:image" content="https://chromatory.com/assets/v3-hero-share.jpg" />
+<meta property="og:image:alt" content="The Price of Magic, sculpt by Nerikson, lit in Chromatory and as paint by numbers" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Chromatory · a paint studio for miniature painters" />
-<meta name="twitter:description" content="Try colour schemes and lighting on your 3D miniatures and match the colours to paints you own. Then cut, join and engrave the model for printing. Chromatory for Windows, free to try." />
-<meta name="twitter:image" content="https://chromatory.com/assets/v2-hero.jpg" />
+<meta name="twitter:description" content="Try color schemes and lighting on your 3D miniatures and match the colors to paints you own. Then cut, join and engrave the model for printing. For Windows and Mac, with a free demo for Windows." />
+<meta name="twitter:image" content="https://chromatory.com/assets/v3-hero-share.jpg" />
 <meta name="theme-color" content="#0b0d0f" />
 <link rel="icon" href="assets/chromatory-icon.png" />
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/site.css" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Chromatory",
   "url": "https://chromatory.com/",
-  "description": "Try colour schemes and lighting on your 3D miniatures and match the colours to paints you own. Then cut, join and engrave the model for printing. Chromatory for Windows, free to try.",
+  "description": "Try color schemes and lighting on your 3D miniatures and match the colors to paints you own. Then cut, join and engrave the model for printing. For Windows and Mac, with a free demo for Windows.",
   "applicationCategory": "DesignApplication",
-  "operatingSystem": "Windows",
-  "softwareVersion": "2.0.3",
+  "operatingSystem": "Windows, macOS",
   "downloadUrl": "https://apps.microsoft.com/detail/9N7B47B93KZX",
   "offers": { "@type": "Offer", "price": "9.99", "priceCurrency": "USD", "priceValidUntil": "2026-12-31", "url": "https://apps.microsoft.com/detail/9N7B47B93KZX" },
-  "image": "https://chromatory.com/assets/v2-hero.jpg",
+  "image": "https://chromatory.com/assets/v3-hero-share.jpg",
   "publisher": { "@type": "Organization", "name": "Chromatory", "url": "https://chromatory.com/" }
 }
 </script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="assets/site.css" />
 <!-- Cloudflare Web Analytics (cookieless, no consent banner) -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ab1ea526538d40adb19aada8721da039"}'>
 </script>
 <!-- End Cloudflare Web Analytics -->
 </head>
-<body>
-<a class="skip" href="#content">Skip to content</a>
-<header class="nav">
-<div class="wrap"><a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a>
-<nav aria-label="Main navigation"><a href="./" aria-current="page">Overview</a><a href="tutorials.html">Tutorials</a><a class="btn primary" href="#get">Get Chromatory</a>
-</nav>
-</div>
-</header>
+<body><a class="skip" href="#content">Skip to content</a>
+<header class="nav"><div class="wrap"><a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a><nav aria-label="Main navigation"><a href="./" aria-current="page">Overview</a><a href="guides.html">Guides</a><a href="tutorials.html">Videos</a><a class="btn primary" href="#get">Get Chromatory</a></nav></div></header>
 <main id="content">
-<div id="top">
+<!-- content -->
+<section class="hero" id="top">
+<div class="split">
+<picture><source media="(max-width:760px)" srcset="assets/v3-hero-lit-narrow.jpg" /><img src="assets/v3-hero-lit.jpg" width="2400" height="1126" alt="The Price of Magic, a sorceress in a blue dress, lit in Chromatory by a yellow orb in her hand and a ring of magenta flame" /></picture>
+<picture><source media="(max-width:760px)" srcset="assets/v3-hero-numbers-narrow.jpg" /><img class="over" src="assets/v3-hero-numbers.jpg" width="2400" height="1126" alt="The same view as paint by numbers: flat patches labeled A1, A2, B3 and so on, one label for each paint or mix" /></picture>
+<input type="range" min="0" max="100" value="62" aria-label="Move the line between the lit model and its paint by numbers" /><span class="line"></span>
 </div>
-<section class="hero">
-<div class="wrap">
-  <div><p class="eyebrow">Chromatory 2 · For Windows</p>
-    <h1>A painting studio for miniatures</h1>
-    <p class="lead">Plan a paint scheme on your 3D model, find the paints to use, and keep the reference beside you while you paint.</p>
-    <p class="lead-also">You can also cut a model into parts for printing, or join the pieces of a kit into one model.</p>
-    <div class="cta"><a class="ms-badge" href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener"><img src="assets/ms-store-badge.svg" width="183" height="50" alt="Download from the Microsoft Store" /></a><a class="btn" href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">Get it on itch.io</a>
-</div><p class="price"><span class="sale">50% off until January 1.</span> $9.99 instead of $19.99, paid once. Free to try with one project.</p>
-  </div>
-  <figure class="shot"><img src="assets/v2-hero.jpg" width="1200" height="675" alt="The Price of Magic miniature with purple robes and magenta light from a ring of flame" /><figcaption>A lighting study in Chromatory. The Price of Magic, sculpt by Nerikson.</figcaption>
-</figure>
-</div>
+<div class="hero-copy"><div class="wrap">
+<h1>A painting studio for miniatures</h1>
+<p class="lead">Plan a paint scheme on your 3D model, find the paints to use, and keep the reference beside you while you paint.</p>
+<p class="also">You can also cut a model into parts for printing, or join the pieces of a kit into one model.</p>
+<div class="cta"><a class="ms-badge" href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener"><img src="assets/ms-store-badge.svg" width="183" height="50" alt="Download from the Microsoft Store" /></a><a class="btn" href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">Get it on itch.io</a></div>
+<p class="price"><span class="sale">50% off until January 1.</span> $9.99 instead of $19.99, paid once. Free to try on Windows, with one project, one scene at a time and ten files with supports.</p>
+</div></div>
+<div class="keystrip"><div class="wrap">
+<p>Drag the line to go from the lit scene to paint by numbers. The Price of Magic, sculpt by Nerikson. <span class="plan-size">The plan for the whole model uses 32 paints from the shelf and 55 mixes.</span></p>
+</div></div>
 </section>
-<section class="chapter" id="features">
-<div class="wrap"><h2>From a colour scheme to a painting plan</h2>
-<div class="workflow">
-  <article class="workflow-row">
-<div class="workflow-copy"><h3>Try it on the model</h3><p>Paint areas of your sculpt and move lights around it to work out the colours, highlights and shadows. Change a colour or a surface finish until the scheme looks right.</p><p>Lock the highlights for non-metallic metal, or make an area glow to study the light it casts on the rest of the miniature.</p><a class="text-link" href="tutorials.html#painting-tutorial">See how painting works</a>
-</div>
-<figure class="workflow-media"><img src="assets/v2-tutorial-painting-areas.jpg" width="1280" height="720" loading="lazy" alt="Laura Bust painted in Chromatory with a brown jacket and white shirt" /><figcaption>Laura Bust, sculpt by Nerikson.</figcaption>
-</figure>
-</article>
-  <article class="workflow-row" id="paints">
-<div class="workflow-copy"><h3>Choose paints and mixes</h3><p>Match the colours to paints you own, including two-paint mixes with their ratios. You can enter your collection by hand or import it from PaintRack.</p><p>Turn the lit model into a paint by numbers guide for acrylics or oils, then save it as a plan for the project.</p><a class="text-link" href="tutorials.html#paint-by-numbers">See how to make a painting guide</a>
-</div>
-<figure class="workflow-media">
-<div class="media"><video data-loop muted loop playsinline preload="none" poster="assets/v2-paint-by-numbers.jpg" aria-label="A painted miniature divided into numbered patches beside a key to the paints and mixes"><source src="assets/v2-paint-by-numbers.webm" type="video/webm" /><source src="assets/v2-paint-by-numbers.mp4" type="video/mp4" /></video>
-</div><figcaption>The Price of Magic, sculpt by Nerikson.</figcaption>
-</figure>
-</article>
-  <article class="workflow-row" id="desk">
-<div class="workflow-copy"><h3>Keep the reference beside you</h3><p>Open the plan on your phone while you paint. Check the mix for the next area, tick off completed steps, and turn the model to inspect another angle.</p><p>The phone connects to your PC over your home network. Keep the PC running while you use it.</p><a class="text-link" href="tutorials.html#phone-demo">Watch the phone demonstration</a>
-</div>
-<figure class="workflow-media">
-<div class="media phone-media"><video data-loop muted loop playsinline preload="none" poster="assets/v2-phone.jpg" aria-label="Phone companion showing the painting plan, paint collection and live model view"><source src="assets/v2-phone.webm" type="video/webm" /><source src="assets/v2-phone.mp4" type="video/mp4" /></video>
-</div><figcaption>The Price of Magic, sculpt by Nerikson.</figcaption>
-</figure>
-</article>
-</div><p class="section-link">New to Chromatory? <a href="tutorials.html#getting-started">Start with the Getting Started tutorial.</a></p>
-</div>
-</section>
-<section class="chapter" id="printing">
-<div class="wrap">
-<div class="prep-head"><h2>Cut and join models for printing</h2><p>These tools work on a bare model or on one you have painted in the app. A painted model keeps its colours through every cut and join.</p>
-</div>
+<section class="chapter" id="features"><div class="wrap">
+<div class="chapter-head"><h2>From a color scheme to a painting plan</h2></div>
+<article class="feature"><figure><video data-loop muted loop playsinline preload="none" poster="assets/v3-light-lock.jpg" aria-label="A light dragged over a winged warrior in gold armor. Then the model turns and the highlights slide across the gold, Lock highlights is pressed, and the model turns again with the highlights staying in place"><source src="assets/v3-light-lock.webm" type="video/webm" /><source src="assets/v3-light-lock.mp4" type="video/mp4" /></video><figcaption>Moving a light, then locking the highlights. Celestial Champion, sculpt by Rescale Miniatures.</figcaption></figure>
+<div><h3>Try it on the model</h3><p>Paint areas of your sculpt and move lights around it to work out the colors, highlights and shadows. Change a color or a surface finish until the scheme looks right.</p><p>When you turn the model, the highlights slide across the metal. Press Lock highlights and they stay where they are, so you know where to paint them for non-metallic metal (NMM).</p><p>You can also make an area glow (object source lighting, OSL) and study the light it casts on the rest of the miniature.</p><p class="links"><a href="lighting.html">Light for NMM and OSL</a><a href="painting-areas.html">Painting areas</a></p></div></article>
+<article class="feature turned" id="paints"><figure><img src="assets/v3-numbers.jpg" width="1460" height="1384" loading="lazy" alt="The Price of Magic divided into numbered patches, one label for each paint or mix" /><figcaption>The Price of Magic, sculpt by Nerikson.</figcaption></figure>
+<div><h3>Choose paints and mixes</h3><p>Match the colors to paints you own, with mixes and their ratios. You can enter your collection by hand or import it from PaintRack.</p><p>Turn the lit model into a paint by numbers guide for acrylics or oils, then save it as a plan for the project.</p><p class="links"><a href="paint-by-numbers.html">Paint by numbers</a><a href="color-matching.html">Color matching</a></p></div></article>
+<article class="phone-row" id="desk"><figure><video data-loop muted loop playsinline preload="none" poster="assets/v3-phone.jpg" aria-label="Phone companion showing the painting plan, paint collection and live model view"><source src="assets/v2-phone.webm" type="video/webm" /><source src="assets/v2-phone.mp4" type="video/mp4" /></video><figcaption>The Price of Magic, sculpt by Nerikson.</figcaption></figure>
+<div><h3>Keep the reference beside you</h3><p>Open the plan on your phone while you paint. Check the mix for the next area, tick off completed steps, and turn the model to inspect another angle.</p><p>The phone connects to your computer over your home network. Keep the computer running while you use the phone.</p><p class="links"><a href="phone.html">Your phone</a><a href="tutorials.html#phone-demo">Watch the phone demonstration</a></p></div></article>
+</div></section>
+<section class="chapter" id="printing"><div class="wrap">
+<div class="chapter-head"><h2>Cut and join models for printing</h2><p>These tools work on a bare model or on one you have painted in the app. A painted model keeps its colors through every cut and join.</p></div>
 <div class="prep-grid">
-  <article class="prep" id="cut"><h3>Cut a model into parts</h3>
-<figure class="media"><video data-loop muted loop playsinline preload="none" poster="assets/v2-cut.jpg" aria-label="The head of a painted miniature cut from the body, with an alignment pin on the cut face"><source src="assets/v2-cut.webm" type="video/webm" /><source src="assets/v2-cut.mp4" type="video/mp4" /></video><figcaption>Sereniel, sculpt by spiffcow.</figcaption>
-</figure><p>Draw the cut line on the model and it splits there. Add an alignment pin and the printed pieces line up when you glue them.</p><a class="text-link" href="tutorials.html#scissor-cut">Watch the cutting tutorial</a>
-</article>
-  <article class="prep" id="join"><h3>Join the parts of a kit</h3>
-<figure class="media"><video data-loop muted loop playsinline preload="none" poster="assets/v2-seat.jpg" aria-label="Both arms of a Cthulhu kit fitted to its torso"><source src="assets/v2-seat.webm" type="video/webm" /><source src="assets/v2-seat.mp4" type="video/mp4" /></video><figcaption>Fitting the arms of the Cthulhu kit.</figcaption>
-</figure><p>Bring in the parts and put them roughly in place. The Snap it button seats each part against its neighbour. Join them into one model if you want to print it in one piece.</p><a class="text-link" href="tutorials.html#joining-parts">Watch the joining tutorial</a>
-</article>
-  <article class="prep" id="decals"><h3>Engrave or emboss a design</h3>
-<figure class="media"><video data-loop muted loop playsinline preload="none" poster="assets/v2-decal.jpg" aria-label="A compass star laid on a shield, turned and sized, then engraved into the surface"><source src="assets/v2-decal.webm" type="video/webm" /><source src="assets/v2-decal.mp4" type="video/mp4" /></video><figcaption>Landy, sculpt by Irnkman.</figcaption>
-</figure><p>Lay an SVG on the surface, then turn and size it where it sits. Engrave cuts it into the part and Emboss raises it, so it prints with the model.</p>
-</article>
-</div><p class="section-link">You can also repair a mesh before slicing and make channels for wires or holes for magnets. If your printer takes several filaments, you can export the colour and shading for it. <a href="tutorials.html#assembly">Explore the model preparation tutorials.</a></p>
+<article class="prep" id="cut"><figure><video data-loop muted loop playsinline preload="none" poster="assets/v2-cut.jpg" aria-label="The head of a painted miniature cut from the body, with an alignment pin on the cut face"><source src="assets/v2-cut.webm" type="video/webm" /><source src="assets/v2-cut.mp4" type="video/mp4" /></video><figcaption>Sereniel, sculpt by spiffcow.</figcaption></figure><h3>Cut a model into parts</h3><p>Draw the cut line on the model and it splits there. Add an alignment pin and the printed pieces line up when you glue them.</p><p class="links"><a href="cutting.html">Cutting a model</a></p></article>
+<article class="prep" id="join"><figure><video data-loop muted loop playsinline preload="none" poster="assets/v2-seat.jpg" aria-label="Both arms of Cthulhu Awakened fitted to the torso"><source src="assets/v2-seat.webm" type="video/webm" /><source src="assets/v2-seat.mp4" type="video/mp4" /></video><figcaption>Cthulhu Awakened, sculpt by NS Miniatures.</figcaption></figure><h3>Join the parts of a kit</h3><p>Put the parts roughly in place and press Snap it, and each one moves up against its neighbor. Check the fit, then join them into one model if you want to print it in one piece.</p><p class="links"><a href="workbench.html">The workbench</a></p></article>
+<article class="prep" id="decals"><figure><video data-loop muted loop playsinline preload="none" poster="assets/v2-decal.jpg" aria-label="A compass star laid on a shield, turned and sized, then engraved into the surface"><source src="assets/v2-decal.webm" type="video/webm" /><source src="assets/v2-decal.mp4" type="video/mp4" /></video><figcaption>Landy, sculpt by Irnkman.</figcaption></figure><h3>Engrave or emboss a design</h3><p>Lay a design (an SVG file) on the surface, then turn and size it where it sits. Engrave cuts it into the part and Emboss raises it, so it prints with the model.</p><p class="links"><a href="decals-and-masks.html">Decals and masks</a></p></article>
 </div>
-</section>
-<section class="chapter" id="get">
-<div class="wrap">
-<div class="download-head"><h2>Try Chromatory</h2><p>For Windows. Free to try with one project. The full app is a one-time purchase, and it's 50% off until January 1: $9.99 instead of $19.99, in both stores.</p>
+<p class="aside">You can also <a href="repair.html">mend a model with holes in it</a> and make <a href="channels.html">channels for wires or holes for magnets</a>.</p>
+</div></section>
+<section class="chapter" id="print"><div class="wrap">
+<div class="chapter-head"><h2>Take it to the printer</h2></div>
+<div class="prep-grid">
+<article class="prep wide" id="color-print"><figure><video data-loop muted loop playsinline preload="none" poster="assets/v3-color-print.jpg" aria-label="A painted model shown in the colors it will print in, from four filaments and their blends"><source src="assets/v2-colour-print.webm" type="video/webm" /><source src="assets/v2-colour-print.mp4" type="video/mp4" /></video><figcaption>Celestial Champion, sculpt by Rescale Miniatures.</figcaption></figure><h3>Print the painting in color</h3><p>On a filament (FDM) printer that takes several colors, the shading of your scene can go into the print. Chromatory picks the spools and the blends, shows you what to expect and saves a 3MF file for your slicer.</p><p class="links"><a href="fdm-printing.html">FDM color printing</a></p></article>
+<article class="prep wide" id="supports"><figure><img src="assets/resin-guide/plate.jpg" width="1200" height="824" loading="lazy" alt="The six parts of a monster kit on a resin printer's plate, each tilted another way and held by thin supports" /><figcaption>Cthulhu Awakened, sculpt by NS&nbsp;Miniatures.</figcaption></figure><h3>Resin supports that adapt to the sculpt</h3><p>Every support leaves a mark. Chromatory tries more than a dozen ways to stand each part and picks the one that hides the most of them. It can hollow the big parts, and it checks the finished file before you slice it.</p><p class="links"><a href="resin-printing.html">Supports for resin</a></p></article>
+</div></div></section>
+<section class="chapter" id="simulation"><div class="wrap">
+<div class="chapter-head"><h2>Resin supports based on a physics simulation</h2><p>Before you print, Chromatory works out the force on every support. It puts that together with the angle of the model and the free space around it to find the best place and size for each tip, the end of a support that touches the model.</p></div>
+<article class="feature"><figure><img src="assets/resin-guide/pull.jpg" width="920" height="850" loading="lazy" alt="Cthulhu Awakened on its supports with a dot on every tip, from blue for a small load to pink for a large one. Beside it a curve of the pull at every height, 2.7 kg at the hardest layer" /><figcaption>The estimated pull at every height. The strongest pull in this print is 2.7 kg, before any extra for wide flats, and 521 tips share it. Each dot shows how much one tip carries. Cthulhu Awakened, sculpt by NS&nbsp;Miniatures.</figcaption></figure>
+<div><h3>The peel force</h3><p>Every layer sticks to the film at the bottom of the vat and has to be peeled off it. Chromatory cuts the model into layers and works out the pull of each: about 2 grams for every square millimeter of the layer, and up to five times that on a wide flat, where resin has to flow in from the rim before the layer lets go.</p><p>Then it shares the force between the supports that hold the model at that height.</p><p class="links"><a href="resin-printing.html#physics">How it all works</a></p></div></article>
+<div class="prep-grid reasons">
+<article class="prep"><h3>The angle of the model</h3><p>Turn the model and the forces change with it. So do the marks that show, and the spots where a new bit of the model starts with nothing under it. Chromatory weighs about 400 angles, plans the tips for a dozen or more of them, and works out the best few in detail.</p></article>
+<article class="prep"><h3>A path for every support</h3><p>It maps the free space around the model and finds a way from each spot down to the plate, clear of the sculpt. Supports that come close join into one pillar, if it can carry the load.</p></article>
+<article class="prep"><h3>The place and size of each tip</h3><p>A tip goes where it holds the most for the least visible mark. It's sized for its share of the force, and for what it would carry if a neighbor let go. If one tip isn't enough, Chromatory adds another and works out the forces again.</p></article>
 </div>
+<h3>The same rat in three programs</h3>
+<p class="compare-lead">Rat Monstrosity, sculpt by NS Miniatures, hollowed and standing at the same angle in all three. Every dot is a spot where a support touches it. The orange ones show: you can see them from 30% or more of the directions you'd look from.</p>
+<div class="compare">
+<figure><img src="assets/resin-guide/rat-marks-chitubox.jpg" width="584" height="572" loading="lazy" alt="The rat without its supports, with an orange dot on each of the 276 marks that show and a small green dot on the others: CHITUBOX" /><figcaption><strong>CHITUBOX</strong> <span class="how">Magic Support</span> <span class="count">276</span> marks that show, of 642 on the outside.<br />14.8 ml of resin in the supports.</figcaption></figure>
+<figure><img src="assets/resin-guide/rat-marks-lychee.jpg" width="584" height="572" loading="lazy" alt="The rat without its supports, with an orange dot on each of the 216 marks that show and a small green dot on the others: Lychee" /><figcaption><strong>Lychee</strong> <span class="how">Classic auto supports</span> <span class="count">216</span> marks that show, of 482 on the outside.<br />16.0 ml of resin in the supports.</figcaption></figure>
+<figure><img src="assets/resin-guide/rat-marks-chromatory.jpg" width="584" height="572" loading="lazy" alt="The rat without its supports, with an orange dot on each of the 73 marks that show and a small green dot on the others: Chromatory" /><figcaption><strong>Chromatory</strong> <span class="how">Resin supports</span> <span class="count">73</span> marks that show, of 628 on the outside.<br />6.9 ml of resin in the supports.</figcaption></figure>
+</div>
+<p class="fine">None of these three files has been printed yet: these are counts from the files, made by Chromatory's checker on December 29, 2026. Chromatory picked the angle, and at another one the others could do better or worse. Settings: CHITUBOX 1.4.1 with the Magic Profile for the Photon P1 Max; Lychee 7.5.5, free version, Medium preset; Chromatory with the smallest tip lowered from 0.20 to 0.15 mm. Lychee's paid Plus supports were not tried. Lychee made the fewest marks on the outside, Chromatory the fewest that show. CHITUBOX and Lychee also put supports inside the hollow: that resin is counted, but the marks in there are not. Chromatory reported one support it could not place.</p>
+<p class="links"><a href="resin-printing.html#compare">The whole comparison</a></p>
+</div></section>
+<section class="chapter" id="guides"><div class="wrap">
+<div class="chapter-head"><h2>A guide for every part of it</h2><p>Step by step, with pictures from the app. New to Chromatory? <a href="getting-started.html">Start with Getting started.</a></p></div>
+<!-- guide key --><div class="guide-key"><div class="g-a"><h3><a href="guides.html#a">Start here</a></h3><ul><li><a href="getting-started.html"><span class="chip">A1</span> Getting started</a></li><li><a href="paints.html"><span class="chip">A2</span> Your paints</a></li><li><a href="color-matching.html"><span class="chip">A3</span> Color matching</a></li><li><a href="projects.html"><span class="chip">A4</span> Projects</a></li></ul></div><div class="g-b"><h3><a href="guides.html#b">Plan the paint</a></h3><ul><li><a href="light-studio.html"><span class="chip">B1</span> The Light Studio</a></li><li><a href="painting-areas.html"><span class="chip">B2</span> Painting areas</a></li><li><a href="lighting.html"><span class="chip">B3</span> Light for NMM and OSL</a></li><li><a href="paint-by-numbers.html"><span class="chip">B4</span> Paint by numbers</a></li><li><a href="decals-and-masks.html"><span class="chip">B5</span> Decals and masks</a></li></ul></div><div class="g-c"><h3><a href="guides.html#c">Prepare the model</a></h3><ul><li><a href="workbench.html"><span class="chip">C1</span> The workbench</a></li><li><a href="cutting.html"><span class="chip">C2</span> Cutting a model</a></li><li><a href="repair.html"><span class="chip">C3</span> Repairing a mesh</a></li><li><a href="channels.html"><span class="chip">C4</span> Channels and magnets</a></li></ul></div><div class="g-d"><h3><a href="guides.html#d">Print it</a></h3><ul><li><a href="fdm-printing.html"><span class="chip">D1</span> FDM color printing</a></li><li><a href="fdm-supports.html"><span class="chip">D2</span> Supports for FDM</a></li><li><a href="filaments.html"><span class="chip">D3</span> Filaments and test chips</a></li><li><a href="resin-printing.html"><span class="chip">D4</span> Supports for resin</a></li></ul></div><div class="g-e"><h3><a href="guides.html#e">Around the desk</a></h3><ul><li><a href="phone.html"><span class="chip">E1</span> Your phone</a></li><li><a href="assistant.html"><span class="chip">E2</span> The assistant</a></li><li><a href="keyboard.html"><span class="chip">E3</span> Keyboard shortcuts</a></li><li><a href="your-data.html"><span class="chip">E4</span> Your data and backups</a></li></ul></div></div><!-- /guide key -->
+</div></section>
+<section class="chapter" id="get"><div class="wrap">
+<div class="chapter-head"><h2>Try Chromatory</h2><p>For Windows and Mac. The free version is for Windows. It has every tool, for one project and one scene at a time and ten files with supports (<a href="getting-started.html#editions">the details</a>). The full app is a one-time purchase, and it's 50% off until January 1: $9.99 instead of $19.99, in both stores.</p></div>
 <div class="stores">
-<div class="store"><h3>Microsoft Store</h3><p>Install the trial and receive updates through the Store. Buying the app removes the one-project limit.</p><a class="ms-badge" href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener"><img src="assets/ms-store-badge.svg" width="183" height="50" alt="Download from the Microsoft Store" /></a>
+<div class="store"><h3>Microsoft Store</h3><p>Install the trial and receive updates through the Store. Buying the app lifts the limits of the trial.</p><a class="ms-badge" href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener"><img src="assets/ms-store-badge.svg" width="183" height="50" alt="Download from the Microsoft Store" /></a></div>
+<div class="store"><h3>itch.io</h3><p>Download the full app for Windows or for the Mac (Apple Silicon and Intel), or the demo for Windows. If you bought version 1 here, version 2 is a free update.</p><a class="btn" href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">Get it on itch.io</a></div>
 </div>
-<div class="store"><h3>itch.io</h3><p>Download the Windows demo or full installer. If you bought version 1 here, version 2 is a free update.</p><a class="btn" href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">Get it on itch.io</a>
-</div>
-</div><p class="purchase-note">A purchase in one store does not transfer to the other.</p>
+<p class="purchase-note">A purchase in one store does not transfer to the other.</p>
 <div class="questions">
 <details>
-<summary>Supported files and graphics</summary><p>Open STL, OBJ and 3MF files, including supported colour data in OBJ and 3MF. Ray tracing adds soft shadows and reflections on supported graphics cards; the studio also works without it.</p><p>Colour-print exports support Bambu Studio, OrcaSlicer, Snapmaker Orca and PrusaSlicer. Print the test chip to check estimated filament blends.</p>
+<summary>Supported files and graphics</summary><p>Open STL, OBJ and 3MF files, including supported color data in OBJ and 3MF. Ray tracing adds soft shadows and reflections on supported graphics cards; the studio also works without it.</p><p>Color-print exports support Bambu Studio, OrcaSlicer, Snapmaker Orca and PrusaSlicer. Print the test chip to check estimated filament blends.</p>
 </details>
 <details>
-<summary>Local storage and optional AI</summary><p>Your library is stored on your PC, and you do not need a Chromatory account. The phone companion connects directly over your home network.</p><p>The optional painting assistant can use a local model or your own AI provider account. A cloud provider receives what you send to it. The painting and modelling tools work without AI. <a href="privacy.html">Read the privacy details.</a></p>
+<summary>Local storage and optional AI</summary><p>Your library is stored on your computer, and you do not need a Chromatory account. The phone companion connects directly over your home network.</p><p>The optional painting assistant can use a local model or an account you have with an AI provider. A cloud provider receives what you ask and what the assistant needs to answer it, such as your paints and your painting profile. It may also get some of your recent messages when you open the Assistant page, at most once a day, so it can suggest a question. The painting and modeling tools work without AI. <a href="privacy.html">Read the privacy details.</a></p>
 </details>
 </div>
 <p class="free-tools">Looking for the free browser tools? <a href="https://spiffcow.github.io/chromatory-light-studio/" target="_blank" rel="noopener">Light Studio</a> and <a href="https://spiffcow.github.io/chromatory-light-studio/assembly/" target="_blank" rel="noopener">Assembly Workbench</a> are still available.</p>
-</div>
-</section>
+</div></section>
+<!-- /content -->
 </main>
 <footer>
   <div class="wrap">
     <div>
       <a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a>
-      <p class="credits">&copy; <span id="yr"></span> Chromatory. <span data-credits>Miniatures shown, with thanks to their sculptors: The Price of Magic and Laura Bust by Nerikson, Lord Celestian Prime and Celestial Champion by Rescale Miniatures, Sereniel by spiffcow, Landy by Irnkman, First Stirring by NS Miniatures, Jenny Barnes by Loot Studios.</span></p>
+      <p class="credits">&copy; <span id="yr"></span> Chromatory. <span data-credits>Miniatures shown, with thanks to their sculptors: The Price of Magic by Nerikson, Lord Celestian Prime and Celestial Champion by Rescale Miniatures, Cthulhu Awakened by NS Miniatures, Sereniel by spiffcow, Landy by Irnkman.</span></p>
     </div>
     <div class="links">
-      <!-- two groups, so a narrow screen breaks the row between them and not before the last link -->
       <span>
-        <a href="tutorials.html">Tutorials</a>
+        <a href="guides.html">Guides</a>
+        <a href="tutorials.html">Videos</a>
         <a href="privacy.html">Privacy</a>
         <a href="mailto:support@chromatory.com">Support</a>
         <a href="https://discord.gg/UExX6gPhwM" target="_blank" rel="noopener">Discord</a>
@@ -159,6 +149,5 @@
     </div>
   </div>
 </footer>
-
-<script src="assets/site.js">
-</script></body></html>
+<script src="assets/site.js"></script>
+</body></html>

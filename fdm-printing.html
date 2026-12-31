@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>FDM color printing in Chromatory · print the shading, not only the shape</title>
+<meta name="description" content="Turn a painted model into a multi-color print with the shading in it. Bake what you see, load four spools or six, read which areas come out close, and export a 3MF for Bambu Studio, Orca or PrusaSlicer. Shown on Celestial Champion by Rescale Miniatures." />
+<link rel="canonical" href="https://chromatory.com/fdm-printing.html" />
+<meta property="og:title" content="FDM color printing in Chromatory" />
+<meta property="og:description" content="Turn a painted model into a multi-color print with the shading in it. Bake what you see, load four spools or six, read which areas come out close, and export a 3MF for Bambu Studio, Orca or PrusaSlicer. Shown on Celestial Champion by Rescale Miniatures." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://chromatory.com/fdm-printing.html" />
+<meta property="og:site_name" content="Chromatory" />
+<meta property="og:image" content="https://chromatory.com/assets/fdm-printing-guide/stage.jpg" />
+<meta property="og:image:alt" content="Celestial Champion, sculpt by Rescale Miniatures, planned as a color print in Chromatory: gold armor, blue skirt and white wings in flat printable shades" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#0b0d0f" />
+<link rel="icon" href="assets/chromatory-icon.png" />
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="stylesheet" href="assets/guide.css" />
+</head>
+<body class="guide-page g-d"><a class="skip" href="#content">Skip to content</a>
+<header class="nav"><div class="wrap"><a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a><nav aria-label="Main navigation"><a href="./">Overview</a><a href="guides.html" aria-current="page">Guides</a><a href="tutorials.html">Videos</a><a class="btn primary" href="./#get">Get Chromatory</a></nav></div></header>
+<div class="guide-layout">
+<details class="guide-list" open><summary>All guides</summary><nav aria-label="Guides"><p>Start here</p><ul><li><a class="g-a" href="getting-started.html"><span class="chip">A1</span> Getting started</a></li><li><a class="g-a" href="paints.html"><span class="chip">A2</span> Your paints</a></li><li><a class="g-a" href="color-matching.html"><span class="chip">A3</span> Color matching</a></li><li><a class="g-a" href="projects.html"><span class="chip">A4</span> Projects</a></li></ul><p>Plan the paint</p><ul><li><a class="g-b" href="light-studio.html"><span class="chip">B1</span> The Light Studio</a></li><li><a class="g-b" href="painting-areas.html"><span class="chip">B2</span> Painting areas</a></li><li><a class="g-b" href="lighting.html"><span class="chip">B3</span> Light for NMM and OSL</a></li><li><a class="g-b" href="paint-by-numbers.html"><span class="chip">B4</span> Paint by numbers</a></li><li><a class="g-b" href="decals-and-masks.html"><span class="chip">B5</span> Decals and masks</a></li></ul><p>Prepare the model</p><ul><li><a class="g-c" href="workbench.html"><span class="chip">C1</span> The workbench</a></li><li><a class="g-c" href="cutting.html"><span class="chip">C2</span> Cutting a model</a></li><li><a class="g-c" href="repair.html"><span class="chip">C3</span> Repairing a mesh</a></li><li><a class="g-c" href="channels.html"><span class="chip">C4</span> Channels and magnets</a></li></ul><p>Print it</p><ul><li><a class="g-d" href="fdm-printing.html" aria-current="page"><span class="chip">D1</span> FDM color printing</a></li><li><a class="g-d" href="fdm-supports.html"><span class="chip">D2</span> Supports for FDM</a></li><li><a class="g-d" href="filaments.html"><span class="chip">D3</span> Filaments and test chips</a></li><li><a class="g-d" href="resin-printing.html"><span class="chip">D4</span> Supports for resin</a></li></ul><p>Around the desk</p><ul><li><a class="g-e" href="phone.html"><span class="chip">E1</span> Your phone</a></li><li><a class="g-e" href="assistant.html"><span class="chip">E2</span> The assistant</a></li><li><a class="g-e" href="keyboard.html"><span class="chip">E3</span> Keyboard shortcuts</a></li><li><a class="g-e" href="your-data.html"><span class="chip">E4</span> Your data and backups</a></li></ul></nav></details>
+<main id="content">
+<p class="guide-code"><span class="chip">D1</span> FDM color printing</p>
+<details class="guide-here"><summary>On this page</summary><ol><li><a href="#idea">What a print can carry</a></li><li><a href="#paint">Baked shading or flat paint</a></li><li><a href="#bake">Step 1: bake</a></li><li><a href="#layers">Nozzle and layer height</a></li><li><a href="#colors">What kind of print: the Colors row</a></li><li><a href="#plan">Reading the plan</a></li><li><a href="#spools">A spool for the area that matters</a></li><li><a href="#shades">Choose where a shade prints</a></li><li><a href="#tops">Flat tops and shaded tops</a></li><li><a href="#lift">Lift for print</a></li><li><a href="#blends">What blends can and cannot do</a></li><li><a href="#kit">A kit of several prints</a></li><li><a href="#export">Step 2: export the 3MF</a></li><li><a href="#slicer">Step 3: in the slicer</a></li><li><a href="#grip">The painting grip</a></li><li><a href="#trouble">If it goes wrong</a></li></ol></details>
+<!-- content -->
+<div class="page-heading guide" id="top"><h1>Print the painting along with the model</h1>
+<p>A multi-color filament (FDM) printer can do more than one flat color per part. Lay two or three filaments in turn, layer by layer, and from arm's length a wall reads as a color in between. Put the right mix on every face and the print carries shading: a shadow in the fold of a cloak, a light edge on a pauldron, gold that goes dark where the light doesn't reach.</p>
+<p><strong>FDM tools</strong> in the studio plans that for you. It measures your painted, lit model, works out which filaments to load and which faces print in what, shows the result on the model, and saves a 3MF: a model file that opens in your slicer (Bambu Studio, say) with every face already assigned to a filament.</p>
+<p>This guide shows it on <strong>Celestial Champion by Rescale Miniatures</strong>, a six-part kit painted in gold, blue and white. How the parts stand on the plate and what holds them up has a separate guide, <a href="fdm-supports.html">Supports for FDM</a>, and so do <a href="filaments.html">your filaments and the test chips</a>.</p>
+</div>
+
+<div class="guide">
+
+<section id="idea"><h2>What a print can carry</h2>
+<figure class="shot-guide"><img src="assets/fdm-printing-guide/stage.jpg" width="1280" height="800" alt="The studio with FDM tools open: the settings of the print on the left, and on the stage the champion in the colors he would print in, gold armor, blue skirt and white wings" loading="lazy" /><figcaption>FDM tools (the printer icon in the left bar). While it's open the model shows the plan of the print. Every other view still shows your painting.</figcaption></figure>
+<p>Every face of the print ends up in one of these:</p>
+<ul>
+<li><strong>A spool</strong>: one filament, printed alone.</li>
+<li><strong>A blend</strong>: two or three spools taking turns layer by layer. A pair can mix at five ratios (3:1, 2:1, 1:1, 1:2 and 1:3), a trio at four (1:1:1, 2:1:1, 1:2:1 and 1:1:2). Four spools make 46 blends, on top of the four spools themselves.</li>
+<li><strong>A shaded top</strong>: on a flat top, a few layers of one filament with another showing through them.</li>
+</ul>
+<p>So four spools give the planner fifty colors to work with, not four. Its job is to pick the four filaments that give the best fifty for your painting, then pick one of them for every face.</p>
+<p>Blends need a slicer that reads them: <strong>Bambu Studio</strong> or <strong>Snapmaker Orca</strong>. For OrcaSlicer and PrusaSlicer the print is planned onto your spools alone. So pick yours under <strong>Slicer</strong>, near the foot of FDM tools, before you judge a plan.</p>
+<p>The colored pictures on this page are plans, not photos of prints. They show the color the planner expects. How close a real print comes depends on your filaments and your printer, and a <a href="filaments.html#mix">mix chip</a>, a small test print of your spools and their blends, is how you find out.</p>
+</section>
+
+<section id="paint"><h2>Baked shading or flat paint</h2>
+<div class="side">
+<figure><img src="assets/fdm-printing-guide/fdm-panel.jpg" width="560" height="1018" alt="The Paint and bake section: Paint on Baked shading, Bake for What you see, the Bake shading button, Spools 4, Nozzle 0.4 mm, Layer height 0.12 mm with a first layer of 0.18 mm, Stand, Supports, Colors From the painting, Prints All parts together, Blends All, Lift for print None, Pick from Any color, Ink, Smooth 2 and Brightness 0" loading="lazy" /></figure>
+<div>
+<p>The first row, <strong>Paint</strong>, is the big choice:</p>
+<ul>
+<li><strong>Baked shading</strong> prints the light too. The shadows and highlights you see on the stage become part of the print, so it looks shaded in any room.</li>
+<li><strong>Flat paint</strong> prints your painting as it is, each area in one color with no light on it. The room does the shading. It needs no <a href="#bake">bake</a>.</li>
+</ul>
+<p>Flat paint with <strong>Colors</strong> on <strong>One filament a color</strong> is the simplest file there is: a filament for every color you painted and no blends. Any slicer can print it, as long as your printer holds that many. With fewer spools than colors, set Colors to <strong>From the painting</strong> and the planner gets as near to the rest as your spools and their blends allow.</p>
+<p>Switching to Flat paint keeps your bake for when you go back.</p>
+</div>
+</div>
+<div class="trio">
+<figure><img src="assets/fdm-printing-guide/painted.jpg" width="640" height="730" alt="The painted model as the studio renders it, with shiny gold armor, a blue skirt, a brown leather grip and purple gems" loading="lazy" /><figcaption>The painting on the stage.</figcaption></figure>
+<figure><img src="assets/fdm-printing-guide/flat-paint.jpg" width="640" height="730" alt="Flat paint on five spools: even gold armor, even blue skirt, white wings, with no shading but the studio's light" loading="lazy" /><figcaption>Flat paint on five spools. The purple gems print blue.</figcaption></figure>
+<figure><img src="assets/fdm-printing-guide/baked.jpg" width="640" height="730" alt="Baked shading on five spools: gold in several shades, a skirt in dark and light blue, white wings with gray shadows" loading="lazy" /><figcaption>Baked shading on five spools.</figcaption></figure>
+</div>
+<p>The rest of this guide is mostly about baked shading. Everything about spools, blends, layer height and the file works the same for flat paint.</p>
+</section>
+
+<section id="bake"><h2>Step 1: bake</h2>
+<p>For a color print, first set <strong>Paint</strong> to <strong>Baked shading</strong>, <strong>Spools</strong> to as many as your printer holds, and <strong>Colors</strong> to <strong>From the painting</strong>. A new scene starts on Grayscale, and changing Colors later means baking again. What the choices mean is <a href="#colors">below</a>. With a kit, set <strong>Prints</strong> to <strong>All parts together</strong> to follow this page (<a href="#kit">the other choice</a> comes later).</p>
+<p>A bake turns the lit painting into a handful of printable shades. <strong>Bake for</strong> says what you want in it:</p>
+<ul>
+<li><strong>What you see (any look)</strong> measures the model as the studio draws it: your paint, your lights, the shadows and whatever look you have on. Colored light counts too, so a model lit warm prints warm. Bake from the angle the piece will mostly be seen from.</li>
+<li><strong>Value study (any angle)</strong> builds the shading from your lights alone, so it reads the same from every side. It follows your paint colors and puts lighter steps on the edges and folds that catch the light. Use it for a piece that gets picked up and turned around.</li>
+</ul>
+<div class="pair">
+<figure><img src="assets/fdm-printing-guide/baked.jpg" width="640" height="730" alt="What you see: soft steps that follow the studio's light" loading="lazy" /><figcaption>What you see: the light of the stage, from this side.</figcaption></figure>
+<figure><img src="assets/fdm-printing-guide/value-study.jpg" width="640" height="730" alt="Value study: stronger contrast, with light edges on the armor and dark folds in the skirt" loading="lazy" /><figcaption>Value study: more contrast, light edges, the same from every side.</figcaption></figure>
+</div>
+<p>What you see bakes the view on screen. If you locked the highlights (the lock above the stage), it bakes the locked view, wherever you have turned the camera since. <strong>Back to lock</strong> at the bottom left of the stage takes you there. That lets you walk around a bake without the next one changing.</p>
+<p>Every part on show is baked, all on one shared set of shades. To leave a part out, hide it first with the eye in the Parts list. Then press <strong>Bake shading</strong>. A value study of these six parts took about 25 seconds, What you see about a minute. When it's done, a line under the button sums it up:</p>
+<div class="says"><p>6 parts · what you see, measured off your render · 9 painted areas × 5 shades, planned onto 4 spools · no ink (this look draws no outline), bands 1,531,886 / 1,696,467 / 1,511,463 / 1,077,832 / 530,967 · model is 77.3 units tall</p></div>
+<p>Nine painted areas, each in five shades, planned onto four spools. The bands are how many faces landed in each shade. <strong>Clear bake</strong> throws the bake away.</p>
+<h3>The outline of a cel look</h3>
+<p>If the look is <strong>Cel shaded</strong> with an outline on, the bake prints that outline too, in the darkest spool. The <strong>Ink</strong> row says whether you'll get one. Any other look bakes no ink.</p>
+<div class="pair">
+<figure><img src="assets/fdm-printing-guide/cel.jpg" width="640" height="730" alt="The champion in the Cel shaded look, with flat bands of color and thin black outlines" loading="lazy" /><figcaption>The Cel shaded look on the stage, outline on.</figcaption></figure>
+<figure><img src="assets/fdm-printing-guide/cel-baked.jpg" width="640" height="730" alt="The same view baked: flat shades with black lines round the wings, armor and skirt" loading="lazy" /><figcaption>Baked: the line is ink, in spool 1.</figcaption></figure>
+</div>
+<p>On screen a cel outline follows the camera. A print has no camera, so the lines go where that one view put them.</p>
+<h3>The small rows</h3>
+<ul>
+<li><strong>Render mode</strong>: <strong>Standard</strong> is the studio's quick render. <strong>Ray tracing</strong> bakes with real shadows and light bouncing between surfaces. It needs <strong>Ray traced</strong> on above the stage and takes a little longer.</li>
+<li><strong>Smooth</strong> settles the bands into flat zones. At 0 each face keeps the band it was measured in, which speckles on organic sculpts.</li>
+<li><strong>Brightness</strong> shifts the whole bake up or down by steps when it reads darker or lighter than you want.</li>
+<li><strong>Reflections</strong> shows for a value study. Tick <strong>Lock to this view</strong> to freeze shiny reflections to the angle you are looking from.</li>
+</ul>
+</section>
+
+<section id="layers"><h2>Nozzle and layer height</h2>
+<p>Set these before you judge a plan, because the plan depends on them. A 1:1 blend lays one layer of each filament and starts over, so one turn of it is two layers. A turn of 2:1 is three layers, and of 3:1 four. On a steep wall the turns are thin lines and your eye mixes them. On a shallow slope they spread into stripes. The thicker the layer, the wider the stripe.</p>
+<p>Chromatory tries to keep one turn from showing wider than about 0.7 mm. This is how far from flat a face has to stand to keep a blend:</p>
+<table class="numbers">
+<thead><tr><th>Blend</th><th>0.06 mm</th><th>0.08 mm</th><th>0.12 mm</th><th>0.20 mm</th></tr></thead>
+<tbody>
+<tr><td>1:1</td><td>10°</td><td>13°</td><td>20°</td><td>35°</td></tr>
+<tr><td>2:1, 1:2, 1:1:1</td><td>15°</td><td>20°</td><td>31°</td><td>59°</td></tr>
+<tr><td>3:1, 1:3, 2:1:1, 1:2:1, 1:1:2</td><td>20°</td><td>27°</td><td>43°</td><td>60°</td></tr>
+</tbody>
+</table>
+<p>The 60° is a cap: a face that steep always keeps its blend. At 0.20 mm a turn of 3:1 is wider than 0.7 mm even there, so its stripes may show.</p>
+<p>A shallower face takes a blend with a shorter turn if one is close to its shade. If not, it takes the nearest spool. You can watch that happen on the stage:</p>
+<div class="pair">
+<figure><img src="assets/fdm-printing-guide/layer-06.jpg" width="640" height="560" alt="The skirt and base planned at 0.06 mm layers: dark and light blue folds, and rubble in many grays" loading="lazy" /><figcaption>0.06 mm: 6.9% of the surface too flat to blend, up to 8,185 changes.</figcaption></figure>
+<figure><img src="assets/fdm-printing-guide/layer-20.jpg" width="640" height="560" alt="The same place planned at 0.2 mm layers: the skirt is one flat blue and one slab of the base is plain white" loading="lazy" /><figcaption>0.2 mm: 15.6% too flat, 2,455 filament changes, and the folds of the skirt are gone.</figcaption></figure>
+</div>
+<p>At 0.12 mm the same plan has 10.1% too flat and up to about 4,095 filament changes. That layer height is a good place to start for a figure. At 0.2 mm the panel also warns you:</p>
+<div class="says"><p>Stripes may show: at 0.2 mm layers one turn of a 3:1 blend is wider than 0.7 mm even on a steep wall. Thinner layers, or Blends: 1:1 only, keeps them hidden.</p></div>
+<p>The layer height goes into the file, along with the first layer the panel names beside it (0.18 mm for 0.12 mm layers). <strong>Nozzle</strong> says which nozzle is on the printer. It decides how thin a detail can still be colored and how thick support rods are.</p>
+<p>How a part stands changes which faces are flat. A shield lying down is one flat top; standing on its edge it keeps nearly every shade. <strong>Stand the parts…</strong> works that out for you: see <a href="fdm-supports.html#stand">how a part stands</a>.</p>
+</section>
+
+<section id="colors"><h2>What kind of print: the Colors row</h2>
+<ul>
+<li><strong>From the painting</strong>: a color print. The planner picks spools for the colors of your painting and the light on it.</li>
+<li><strong>Grayscale</strong>: one ramp of grays, with blended shades between them. Load grays, or any filaments that run from dark to light, and the print carries the values.</li>
+<li><strong>Cyan, magenta, yellow</strong> (four spools or more): three process colors, and every other color mixed from them. Every color is then a blend, so it leans hardest on how your filaments really mix.</li>
+</ul>
+<div class="side">
+<figure><img src="assets/fdm-printing-guide/grayscale.jpg" width="640" height="730" alt="The champion as a grayscale print: every area in grays, from near black in the recesses to white on the wings" loading="lazy" /><figcaption>Grayscale on 4 spools: 13 shades.</figcaption></figure>
+<div>
+<p>A grayscale print is the easy way in. Four grays and all blends give thirteen shades, listed under <strong>Slots</strong> with how light each one is. It makes a good value study to hold while you paint, or a pre-shaded model to glaze over.</p>
+<p>The rest of this guide uses <strong>From the painting</strong>.</p>
+</div>
+</div>
+</section>
+
+<section id="plan"><h2>Reading the plan</h2>
+<p>A color bake fills the panel with the plan. <strong>Load</strong> is the list of spools to put in the printer. The number is the tool a spool goes on: its place in the filament changer, or the head that prints it. Point at a spool and everything that prints in something else goes dark on the model:</p>
+<figure class="shot-guide"><img src="assets/fdm-printing-guide/load-hover.jpg" width="1280" height="800" alt="FDM tools with the pointer on spool 4, a blue. On the model only the skirt and belt stay blue, and everything else goes dark" loading="lazy" /><figcaption>Pointing at spool 4 of four: this is where the blue prints. The darker folds are blends that use it.</figcaption></figure>
+<p>The planner names what it picks: a gray by its lightness (<strong>Gray 85</strong>), a color after the area it came from. The blue skirt's area is called Armor in this painting, so the blue spool is <strong>Armor</strong>. Click a spool's color box to set the filament you really have. A spool you set yourself says <strong>(yours)</strong>, with <strong>clear</strong> to hand it back.</p>
+<div class="side">
+<figure><img src="assets/fdm-printing-guide/plan.jpg" width="560" height="1076" alt="The plan on four spools. Load: Black, Gray 85, Unpainted mid 1 and Armor. Areas: Wings, Unpainted, Steel, Silver, Armor and Base close; Metal, Leather and Gem far, each with the color seen and the color it prints as. Below: Flat 10.1%, Tops 9 layers deep, Shaded tops waiting for known filaments, and up to about 3,276 filament changes" loading="lazy" /></figure>
+<div>
+<p>Under it, <strong>Areas</strong> says how each painted area will come out, measured as a color difference:</p>
+<ul>
+<li><strong>close</strong>: under 5 apart. A small difference.</li>
+<li><strong>near</strong>: 5 to 10. You'll notice it side by side.</li>
+<li><strong>far</strong>: over 10. Clearly another color. The row shows the color you see and the color it <strong>prints as</strong>.</li>
+</ul>
+<p>On this plan six areas are close and three are far. The gold, the leather and the gems all print gray. These four spools can't make all nine colors, and this is where you find out which ones they miss, before you spend any filament.</p>
+<p><strong>Flat</strong> is how much of the surface is too flat for any blend. <strong>Tops</strong> and <strong>Shaded tops</strong> are about <a href="#tops">flat tops</a>. <strong>Changes</strong> is the most filament changes the print could come to. On a printer with one nozzle each change is a purge. A tool changer swaps heads instead and wastes far less.</p>
+</div>
+</div>
+</section>
+
+<section id="spools"><h2>A spool for the area that matters</h2>
+<p>A champion in gray armor isn't what anyone painted. There are two ways to get the gold back.</p>
+<p><strong>Give it a spool.</strong> Each spool in Load has a list of areas. Pick one and that spool takes the color you see on that area. Here spool 4 went to Metal, and the gold is back, but it took the blue's place and now the skirt prints gray.</p>
+<p><strong>Add a spool.</strong> With five spools the planner loads black, two grays, a gold and the blue without being told. Everything is close but the leather and the gems. A sixth gives the gold a second spool, so its lights and darks separate better.</p>
+<div class="trio">
+<figure><img src="assets/fdm-printing-guide/plan-4.jpg" width="640" height="730" alt="Four spools, the planner's picks: gray armor, blue skirt" loading="lazy" /><figcaption>4 spools, the planner's picks: gray armor.</figcaption></figure>
+<figure><img src="assets/fdm-printing-guide/plan-4-gold.jpg" width="640" height="730" alt="Four spools with one given to Metal: gold armor, gray skirt" loading="lazy" /><figcaption>4 spools, one given to the gold: gray skirt.</figcaption></figure>
+<figure><img src="assets/fdm-printing-guide/plan-6.jpg" width="640" height="730" alt="Six spools: gold armor in light and dark golds, and a blue skirt" loading="lazy" /><figcaption>6 spools: two golds and the blue.</figcaption></figure>
+</div>
+<p>A spool you set stays yours until you clear it, and the planner works around it. That's the trade: every spool you pin is one it can't use for the rest of the painting. If you only have four, set <strong>Prints</strong> to <a href="#kit">Each part by itself</a>, and every part gets four spools picked for it.</p>
+<p>All of this is instant. Spools, blends, lift and layer height plan the same bake again, so try things.</p>
+</section>
+
+<section id="shades"><h2>Choose where a shade prints</h2>
+<p>Sometimes the planner's pick is right by the numbers and wrong to your eye. With spool 4 on the gold, the light edges of the armor went to a gray blend, because that gray is closer in lightness. On the model it looks like the gold has worn off.</p>
+<div class="side">
+<figure><img src="assets/fdm-printing-guide/shades.jpg" width="560" height="342" alt="The shades of Metal opened: 39 percent in slot 11, 31.9 percent and 17.8 percent in slot 4, 6 percent set to 4. Metal by hand, 5.3 percent in slot 12. The toggle reads 5 shades, 1 chosen" loading="lazy" /></figure>
+<div>
+<p>Click the area's <strong>5 shades</strong> to open them. Each row is one shade of the bake: its color, how much of the area it covers, the slot it prints in and that slot's color. The spools are the first slots and the blends come after them, so slot 13 is a mix, not a thirteenth spool. Point at the slot's swatch to see how far apart the two are:</p>
+<div class="says"><p>Prints in 13. Gray 85 + Unpainted mid 1 1:1, 21.8 apart on the color difference scale</p></div>
+<p>The list on the right puts the shade in any spool or blend of the print. Here the 6% shade was set to <strong>4. Metal</strong>. By the numbers that's a little further off (24.8), but it's gold.</p>
+</div>
+</div>
+<div class="pair">
+<figure><img src="assets/fdm-printing-guide/shade-before.jpg" width="600" height="625" alt="The helmet and shoulder with pale gray patches along every light edge" loading="lazy" /><figcaption>The planner's pick: gray along the lit edges.</figcaption></figure>
+<figure><img src="assets/fdm-printing-guide/shade-after.jpg" width="600" height="625" alt="The same place with most of the gray patches turned gold" loading="lazy" /><figcaption>That one shade put in the gold spool.</figcaption></figure>
+</div>
+<p>The model and the file follow at once, with no new bake. <strong>planner's pick</strong> takes it back.</p>
+</section>
+
+<section id="tops"><h2>Flat tops and shaded tops</h2>
+<p>A flat top has two problems. It can't blend, and a few thin layers let the color underneath show through, so a white top over a dark body comes out gray.</p>
+<p>For the second one the file tells the slicer how deep to paint. The <strong>Tops</strong> row gives the number and the filament it comes from:</p>
+<div class="says"><p>Flat tops are painted 6 layers deep at 0.12 mm layers: White covers in 0.66 mm, a fifth of its transmission distance.</p></div>
+<p>That show-through is useful too. At 0.12 mm, one layer of a typical white over black prints a mid gray, two a lighter one. With <strong>Blends</strong> on <strong>All</strong>, Chromatory tries every pair of your spools and every layer count, and where one lands clearly closer than the nearest spool alone, the top prints that way.</p>
+<div class="pair">
+<figure><img src="assets/fdm-printing-guide/tops-before.jpg" width="700" height="473" alt="The rubble of the base with its flat slabs speckled between spools" loading="lazy" /><figcaption>Every flat top in its nearest spool.</figcaption></figure>
+<figure><img src="assets/fdm-printing-guide/tops-after.jpg" width="700" height="473" alt="The same rubble with even gray slabs" loading="lazy" /><figcaption>With shaded tops: even grays on the slabs.</figcaption></figure>
+</div>
+<div class="side">
+<figure><img src="assets/fdm-printing-guide/shaded-tops.jpg" width="560" height="567" alt="The Tops row, and Shaded tops with a list: 1 layer of Gray over Black, 3 layers of Gray over White, 1 layer of White over Black, each with a swatch and the word estimated" loading="lazy" /></figure>
+<div>
+<p>The <strong>Shaded tops</strong> row lists what it chose. Point at a line to see where it prints.</p>
+<p>It only works with filaments Chromatory knows something about. A color the planner made up has no known depth, so the row says what it's waiting for. Set <strong>Pick from</strong> to <strong>My filaments</strong>, and give each filament a transmission distance or a cover depth. The <a href="filaments.html">filaments guide</a> shows how, and how to measure it with a small chip.</p>
+<p>In the slicer each shaded top is two small extra parts, named <em>Shaded top 1: 2 layers of White over Black</em> and so on. Leave them where they are, in their filaments.</p>
+</div>
+</div>
+<p class="note">Near a wall of a very different color, a shaded top drifts toward that color, because slicers push a wall's filament in under the top. A big slab shows its shade; a small ledge beside a dark wall may not.</p>
+</section>
+
+<section id="lift"><h2>Lift for print</h2>
+<p>Your screen lights its colors from behind. A print is lit by the room, and its folds cast real shadows on top of the shading the bake already put there. So a print usually looks darker in your hand than it did on screen.</p>
+<p><strong>Lift for print</strong> makes the print aim lighter than the bake, by 10 to 40%. Mid-tones move that far toward white, darks a little less, light colors less still. Every color keeps its hue. The bake isn't touched, so <strong>None</strong> puts everything back.</p>
+<div class="pair">
+<figure><img src="assets/fdm-printing-guide/baked.jpg" width="640" height="730" alt="The plan on five spools with no lift" loading="lazy" /><figcaption>None.</figcaption></figure>
+<figure><img src="assets/fdm-printing-guide/lift-30.jpg" width="640" height="730" alt="The same plan at 30 percent lift: brighter gold, a lighter blue skirt, near white wings" loading="lazy" /><figcaption>30%: the planner aims lighter and loads other grays for it.</figcaption></figure>
+</div>
+<p>How much your prints darken depends on your room and your filaments, so try a lift on a test piece before a whole figure.</p>
+</section>
+
+<section id="blends"><h2>What blends can and cannot do</h2>
+<p>Blends are what make a few spools look shaded instead of posterized. <strong>Blends</strong> says what a print may use: <strong>All (3:1 to 1:3)</strong>, <strong>1:1 only</strong> (equal turns, the shortest stripes) or <strong>None</strong>.</p>
+<div class="pair">
+<figure><img src="assets/fdm-printing-guide/baked.jpg" width="640" height="730" alt="Five spools with all blends: soft steps between the shades" loading="lazy" /><figcaption>Five spools with all blends.</figcaption></figure>
+<figure><img src="assets/fdm-printing-guide/no-blends.jpg" width="640" height="730" alt="Five spools with no blends: hard patches of black, gold, blue and white" loading="lazy" /><figcaption>Five spools and no blends, the way PrusaSlicer prints it.</figcaption></figure>
+</div>
+<ul>
+<li><strong>They only read on walls.</strong> See the table under <a href="#layers">layer height</a>.</li>
+<li><strong>They are estimates until you measure.</strong> The estimate comes from measurements of printed blends that Prusa Research published. The only chip measured for this guide came out 10.2 apart from the estimates on average, which the Areas list would call <strong>far</strong>. A <a href="filaments.html#mix">mix chip</a> of your spools settles it.</li>
+<li><strong>Dark spools win.</strong> A black layer swallows the light spreading out of a white one next to it, so blends with a dark spool are planned darker than an even mix.</li>
+<li><strong>They cost filament changes</strong>, on a printer with one nozzle.</li>
+</ul>
+</section>
+
+<section id="kit"><h2>A kit of several prints</h2>
+<p>With two or more parts on show, <strong>Prints</strong> says how they go on the plate:</p>
+<ul>
+<li><strong>All parts together</strong>: the whole kit on one set of spools. Everything above was planned this way.</li>
+<li><strong>Each part by itself</strong> (where a new scene starts): every part is a separate print. You load its spools when you print it, so the kit can use more colors than your printer holds. The wings don't need gold, and the armor doesn't need blue.</li>
+</ul>
+<div class="side">
+<figure><img src="assets/fdm-printing-guide/kit.jpg" width="640" height="730" alt="The kit planned as six prints of four spools: gold armor and a blue skirt" loading="lazy" /><figcaption>Six prints, four spools each: gold and blue.</figcaption></figure>
+<div>
+<p>With all parts together, four spools had to choose between the gold and the blue. As six prints the same four-spool printer has both.</p>
+<p>The price is swapping spools between prints. A filament keeps its tool from one print to the next where it can, so you swap fewer.</p>
+</div>
+</div>
+<h3>The kit's filament list</h3>
+<p><strong>Kit filaments</strong> lists everything the kit loads, over all its prints. Left alone, the planner is generous: thirteen filaments here, several of them nearly the same gray. Remove the near twins with their crosses and the list becomes yours. From then on every part is planned from your list only.</p>
+<div class="pair">
+<figure><img src="assets/fdm-printing-guide/kit-planner.jpg" width="560" height="698" alt="Kit filaments, the planner's: thirteen filaments from Black to Armor, each with the parts that load it and a cross" loading="lazy" /><figcaption>The planner's list: 13 filaments.</figcaption></figure>
+<figure><img src="assets/fdm-printing-guide/kit-yours.jpg" width="560" height="698" alt="Your list: seven filaments, with add a filament and planner's list below, and Load reading 7 filaments in all, at most 4 on a print" loading="lazy" /><figcaption>Trimmed to 7, still four on a print.</figcaption></figure>
+</div>
+<p>Click a color box to set the filament you really have. <strong>add a filament</strong> puts one on the list, and <strong>planner's list</strong> hands it all back. Under <strong>Load</strong> each part has its tools, with a box that can keep that part to fewer filaments. A tool you choose yourself no longer says <em>planner's pick</em> and stays that way, so if a part looks wrong later, look for a tool you set long ago.</p>
+<h3>The same paint on two prints</h3>
+<div class="side">
+<figure><img src="assets/fdm-printing-guide/kit-areas.jpg" width="560" height="502" alt="The kit's Areas: Wings close, Unpainted far on CelestialChampion_B_Legs, Metal and Leather far on CelestialChampion_B_Base, Steel near on the body and differs between prints, Silver near on the legs" loading="lazy" /></figure>
+<div>
+<p>Each print is planned for the spools it loads, so the same paint can come out differently on two parts. <strong>Areas</strong> says which print an area does worst on (<em>far on CelestialChampion_B_Legs</em>), and warns when it will look visibly different from one part to the next: <strong>differs between prints</strong>. Where two such parts meet, you'll see the seam change color. Give that area the same filament on both parts, or print them together.</p>
+</div>
+</div>
+</section>
+
+<section id="export"><h2>Step 2: export the 3MF</h2>
+<figure class="panel-shot"><img src="assets/fdm-printing-guide/export-panel.jpg" width="760" height="331" alt="The Export section: Export painted 3MF, Parts set to All of the scene, a plate each, Slicer Bambu Studio (Bambu P3C), and Single-color core not ticked" loading="lazy" /></figure>
+<p>Pick your slicer, pick what goes in the file, and press <strong>Export painted 3MF</strong>. <strong>Parts</strong> is everything on show or only one part. A single part keeps the spools and blends it has in the whole plan, so pieces you export one by one come out the same as they would together. This kit, a plate each, said:</p>
+<div class="says"><p>3MF of every print exported for Bambu Studio (Bambu P3C), a plate each, planned as 6 prints, at most 4 spools each, 7 filaments in all ✓ 0.12 mm layers, first layer 0.18 mm.</p></div>
+<p>The slicers don't all read the same things from a file:</p>
+<table class="numbers">
+<thead><tr><th></th><th>Bambu Studio (Bambu P3C)</th><th>OrcaSlicer (Bambu X1C)</th><th>Snapmaker Orca (mixing)</th><th>PrusaSlicer</th></tr></thead>
+<tbody>
+<tr><td>Blends</td><td>as mixed filament slots</td><td>none, planned onto your spools alone</td><td>as Color Mixing entries</td><td>none, planned onto your spools alone</td></tr>
+<tr><td>Shaded tops</td><td>yes</td><td>yes</td><td>yes</td><td>no, each top takes its nearest spool</td></tr>
+<tr><td>Layer height</td><td>in the file</td><td>in the file</td><td>in the file</td><td>type it in</td></tr>
+<tr><td>First layer</td><td>in the file</td><td>in the file</td><td>type it in</td><td>type it in</td></tr>
+<tr><td>Depth of flat tops</td><td>in the file</td><td>in the file</td><td>in the file</td><td>the slicer decides</td></tr>
+<tr><td>Single-color core</td><td>yes</td><td>yes</td><td>yes</td><td>no</td></tr>
+<tr><td>Opens on</td><td>a P3C project, 0.4 mm nozzle</td><td>an X1 Carbon project, 0.4 mm nozzle</td><td>with blends or a kit, a blank printer: pick yours</td><td>your printer</td></tr>
+<tr><td>Filaments it can name</td><td>32</td><td>32</td><td>32</td><td>15</td></tr>
+</tbody>
+</table>
+<p>For another printer or another nozzle, open the file and choose it in the slicer's printer box. The first two say a 0.4 mm nozzle whatever you set under Nozzle, and the first one needs a Bambu Studio new enough to know the P3C.</p>
+<p><strong>Single-color core</strong> is off unless you tick it. It keeps the paint in an outer skin, 1 mm deep, and prints everything deeper in one filament. On a thick model that saves the changes buried inside, where nobody sees them. A small part gains nothing from it.</p>
+<p>The file is made from your painting as you last saved it. If you've painted since, the export asks first: <strong>Save scene and export</strong>, or <strong>Cancel</strong>. If you painted after you baked the shading, it asks about that too: <strong>Bake again</strong>, or <strong>Export anyway</strong> with the older shading.</p>
+</section>
+
+<section id="slicer"><h2>Step 3: in the slicer</h2>
+<figure class="shot-guide"><img src="assets/v2-colour-print.jpg" width="1200" height="900" alt="Bambu Studio with the Celestial Champion kit exported a plate each: the plate named CelestialChampion_B_Body holds the gold torso beside a prime tower striped in yellow, gold, gray, white and black, and the next plate holds the rocky base" loading="lazy" /><figcaption>The kit in Bambu Studio (from an earlier plan): a plate for each print, named after its part, and the prime tower where each filament change purges.</figcaption></figure>
+<ul>
+<li><strong>Match the filaments.</strong> Load the spools the Load list names, in its tool order. The slots arrive as plain PLA in the plan's colors, so set your real filament types. With a plate each, match every plate to the spools you loaded for it.</li>
+<li><strong>Check the layer height, but don't change it.</strong> It should match FDM tools (the file's name ends with it). PrusaSlicer needs it typed in, with the first layer. Snapmaker Orca needs only the first layer. A plan for 0.12 mm prints its blends wrong at 0.2, so if you change your mind, change it in Chromatory and export again.</li>
+<li><strong>Look at a layer halfway up</strong> in the preview the first time. You should see your shades in the outer walls.</li>
+<li><strong>Print a small test piece first.</strong> A new set of spools deserves one before a weekend of filament.</li>
+</ul>
+</section>
+
+<section id="grip"><h2>The painting grip</h2>
+<div class="side">
+<figure><img src="assets/fdm-printing-guide/grip.jpg" width="600" height="667" alt="The champion's rubble base lifted above a printed cup that has its shape, with a round stem below the cup" loading="lazy" /><figcaption>The base and the cup made for it.</figcaption></figure>
+<div>
+<p>At the foot of FDM tools, <strong>Painting grip</strong> saves an STL of a cup that fits round the lowest few millimeters of a part (8 unless you change it), with a stem for a painting handle, a cork or a clamp. The mini drops in and lifts straight out, and your fingers never touch the sculpt.</p>
+<p>Keep the grip below anything you plan to paint.</p>
+<p>The cup is made along the up direction of the original file. If your STL was saved lying down, as some kits are, the cup comes out round its side. Look at the STL in your slicer before you print it.</p>
+</div>
+</div>
+</section>
+
+<section id="trouble"><h2>If it goes wrong</h2>
+<ul>
+<li><strong>The whole front bakes black in Cel shaded.</strong> That can happen with the highlights locked and the outline on. Press <strong>Highlights locked</strong> above the stage to let them go, stand where the outline should be taken from, and bake again.</li>
+<li><strong>An area prints its old color.</strong> After changing an area's color in Regions, bake again. If a Value study still shows the old one, use What you see, which reads the color off the stage.</li>
+<li><strong>The color you care about says far.</strong> Give it a spool, add a spool, or set <strong>Prints</strong> to <a href="#kit">Each part by itself</a>.</li>
+<li><strong>It speckles.</strong> Raise <strong>Smooth</strong> and bake again.</li>
+<li><strong>Stripes on the print.</strong> Thinner layers, <strong>1:1 only</strong>, or a steeper <a href="fdm-supports.html#stand">stand</a>.</li>
+<li><strong>The print is darker than the screen.</strong> Use <strong>Lift for print</strong>, and read a <a href="filaments.html#mix">mix chip</a> so the plan knows your filaments.</li>
+<li><strong>The bake looks off from behind.</strong> What you see is lit from one view. Use Value study for a piece that gets turned around.</li>
+<li><strong>The export stops at an area.</strong> A 3MF can name 32 filaments, or 15 for PrusaSlicer, and every area in your list counts, painted or not. Delete or merge areas until the painted ones are among the first 32 (or 15).</li>
+<li><strong>Glowing areas don't glow.</strong> A print can't. They bake to their printed shade.</li>
+</ul>
+</section>
+
+<section id="more"><h2>More guides</h2>
+<p>Next: <a href="fdm-supports.html">stand the parts and hold them up</a>, or <a href="filaments.html">tell Chromatory about your filaments</a>. The light you bake comes from the <a href="light-studio.html">Light Studio</a>, and the <a href="cutting.html">cutting guide</a> gets a big model down to plate size. Printing in resin instead? See <a href="resin-printing.html">Supports for resin</a>. Or see <a href="guides.html">all the guides</a>.</p>
+<p class="credit-line">Celestial Champion, sculpt by Rescale Miniatures.</p>
+</section>
+
+</div>
+<!-- /content -->
+<nav class="guide-step" aria-label="Next guide"><a class="g-c" href="channels.html"><small>Before this</small><span class="chip">C4</span> Channels and magnets</a><a class="g-d" href="fdm-supports.html"><small>Next</small><span class="chip">D2</span> Supports for FDM</a></nav>
+</main>
+<nav class="guide-toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#idea">What a print can carry</a></li><li><a href="#paint">Baked shading or flat paint</a></li><li><a href="#bake">Step 1: bake</a></li><li><a href="#layers">Nozzle and layer height</a></li><li><a href="#colors">What kind of print: the Colors row</a></li><li><a href="#plan">Reading the plan</a></li><li><a href="#spools">A spool for the area that matters</a></li><li><a href="#shades">Choose where a shade prints</a></li><li><a href="#tops">Flat tops and shaded tops</a></li><li><a href="#lift">Lift for print</a></li><li><a href="#blends">What blends can and cannot do</a></li><li><a href="#kit">A kit of several prints</a></li><li><a href="#export">Step 2: export the 3MF</a></li><li><a href="#slicer">Step 3: in the slicer</a></li><li><a href="#grip">The painting grip</a></li><li><a href="#trouble">If it goes wrong</a></li></ol></nav>
+</div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a>
+      <p class="credits">&copy; <span id="yr"></span> Chromatory. <span data-credits>Miniature shown, with thanks to the sculptor: Celestial Champion by Rescale Miniatures.</span></p>
+    </div>
+    <div class="links">
+      <span>
+        <a href="guides.html">Guides</a>
+        <a href="tutorials.html">Videos</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:support@chromatory.com">Support</a>
+        <a href="https://discord.gg/UExX6gPhwM" target="_blank" rel="noopener">Discord</a>
+      </span>
+      <span>
+        <a href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener">Microsoft Store</a>
+        <a href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">itch.io</a>
+      </span>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body></html>

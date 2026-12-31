@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Plan NMM and OSL on your miniature: lighting in Chromatory</title>
+<meta name="description" content="How to plan non-metallic metal and glow effects on a 3D model in Chromatory: placing and dragging lights, value study, locked highlights, glowing areas, far tint, halo and dark sources. Shown on Lord Celestian Prime by Rescale Miniatures and The Price of Magic by Nerikson." />
+<link rel="canonical" href="https://chromatory.com/lighting.html" />
+<meta property="og:title" content="Find the highlights before you paint them" />
+<meta property="og:description" content="Two worked examples: silver NMM on Lord Celestian Prime by Rescale Miniatures, and a glow on The Price of Magic by Nerikson." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://chromatory.com/lighting.html" />
+<meta property="og:site_name" content="Chromatory" />
+<meta property="og:image" content="https://chromatory.com/assets/lighting-guide/hero.jpg" />
+<meta property="og:image:alt" content="The Price of Magic by Nerikson lit by a yellow fireball in one hand and a magenta wave of magic" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#0b0d0f" />
+<link rel="icon" href="assets/chromatory-icon.png" />
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="stylesheet" href="assets/guide.css" />
+</head>
+<body class="guide-page g-b"><a class="skip" href="#content">Skip to content</a>
+<header class="nav"><div class="wrap"><a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a><nav aria-label="Main navigation"><a href="./">Overview</a><a href="guides.html" aria-current="page">Guides</a><a href="tutorials.html">Videos</a><a class="btn primary" href="./#get">Get Chromatory</a></nav></div></header>
+<div class="guide-layout">
+<details class="guide-list" open><summary>All guides</summary><nav aria-label="Guides"><p>Start here</p><ul><li><a class="g-a" href="getting-started.html"><span class="chip">A1</span> Getting started</a></li><li><a class="g-a" href="paints.html"><span class="chip">A2</span> Your paints</a></li><li><a class="g-a" href="color-matching.html"><span class="chip">A3</span> Color matching</a></li><li><a class="g-a" href="projects.html"><span class="chip">A4</span> Projects</a></li></ul><p>Plan the paint</p><ul><li><a class="g-b" href="light-studio.html"><span class="chip">B1</span> The Light Studio</a></li><li><a class="g-b" href="painting-areas.html"><span class="chip">B2</span> Painting areas</a></li><li><a class="g-b" href="lighting.html" aria-current="page"><span class="chip">B3</span> Light for NMM and OSL</a></li><li><a class="g-b" href="paint-by-numbers.html"><span class="chip">B4</span> Paint by numbers</a></li><li><a class="g-b" href="decals-and-masks.html"><span class="chip">B5</span> Decals and masks</a></li></ul><p>Prepare the model</p><ul><li><a class="g-c" href="workbench.html"><span class="chip">C1</span> The workbench</a></li><li><a class="g-c" href="cutting.html"><span class="chip">C2</span> Cutting a model</a></li><li><a class="g-c" href="repair.html"><span class="chip">C3</span> Repairing a mesh</a></li><li><a class="g-c" href="channels.html"><span class="chip">C4</span> Channels and magnets</a></li></ul><p>Print it</p><ul><li><a class="g-d" href="fdm-printing.html"><span class="chip">D1</span> FDM color printing</a></li><li><a class="g-d" href="fdm-supports.html"><span class="chip">D2</span> Supports for FDM</a></li><li><a class="g-d" href="filaments.html"><span class="chip">D3</span> Filaments and test chips</a></li><li><a class="g-d" href="resin-printing.html"><span class="chip">D4</span> Supports for resin</a></li></ul><p>Around the desk</p><ul><li><a class="g-e" href="phone.html"><span class="chip">E1</span> Your phone</a></li><li><a class="g-e" href="assistant.html"><span class="chip">E2</span> The assistant</a></li><li><a class="g-e" href="keyboard.html"><span class="chip">E3</span> Keyboard shortcuts</a></li><li><a class="g-e" href="your-data.html"><span class="chip">E4</span> Your data and backups</a></li></ul></nav></details>
+<main id="content">
+<p class="guide-code"><span class="chip">B3</span> Light for NMM and OSL</p>
+<details class="guide-here"><summary>On this page</summary><ol><li><a href="#start">Start with a preset</a></li><li><a href="#move">Take a light and drag it</a></li><li><a href="#nmm">Example one: silver NMM</a></li><li><a href="#values">Read the values</a></li><li><a href="#lock">Lock the highlights, then turn</a></li><li><a href="#osl">Example two: a glow</a></li><li><a href="#tint">Change color with distance</a></li><li><a href="#halo">The halo</a></li><li><a href="#smoke">Fire and smoke</a></li><li><a href="#dark">A light that takes light away</a></li><li><a href="#lightguide">The Light guide page</a></li><li><a href="#wrong">If it goes wrong</a></li></ol></details>
+<!-- content -->
+<div class="page-heading guide" id="top"><h1>Find the highlights before you paint them</h1>
+<p>Two things are hard to paint without a reference: metal done with ordinary paints (non-metallic metal, or NMM) and the light a glowing thing throws on what is near it (object source lighting, or OSL). Both come down to knowing where the light goes. In Chromatory you put the light there yourself, look, move it, and look again.</p>
+<p>This guide has two worked examples: silver NMM on Lord Celestian Prime by Rescale Miniatures, and a glow on The Price of Magic by Nerikson. The first part shows how to place a light, which the armor needs. In the second example the magic is the light.</p>
+</div>
+
+<div class="guide">
+<figure class="shot-guide"><img src="assets/lighting-guide/hero.jpg" width="1520" height="1199" alt="The Price of Magic in a dark room, lit by a yellow fireball and a magenta wave that glows along its whole length" loading="lazy" /><figcaption>The second example, finished. The Price of Magic, sculpt by Nerikson.</figcaption></figure>
+
+<section id="start"><h2>Start with a preset</h2>
+<p>Open a scene and press <span class="keys"><kbd>Alt</kbd>+<kbd>2</kbd></span> for the Lights view. A new scene has two lights: a white one in front and a cool blue one behind. If you do not know what you want yet, try the three presets. A preset replaces the lights you have, and <span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> brings them back.</p>
+<div class="trio">
+<figure><img src="assets/lighting-guide/preset-zenithal.jpg" width="520" height="366" alt="Lord Celestian Prime lit from straight above, with the shadow of the wings on the ground" loading="lazy" /><figcaption><strong>Zenithal</strong>: light from above, like a primed model with white sprayed from the top.</figcaption></figure>
+<figure><img src="assets/lighting-guide/preset-keyrim.jpg" width="520" height="366" alt="Lord Celestian Prime lit from the front right with a cool light from behind" loading="lazy" /><figcaption><strong>Key + rim</strong>: a main light, and a blue one behind that picks out the edges.</figcaption></figure>
+<figure><img src="assets/lighting-guide/preset-candle.jpg" width="520" height="366" alt="Lord Celestian Prime lit from low in front by a warm orange light" loading="lazy" /><figcaption><strong>Candle-low</strong>: one warm light, low and close.</figcaption></figure>
+</div>
+<p>Tick <strong>Ray traced</strong> above the model for the best picture. If it isn't there, your graphics card can't do it, and everything here works without. It takes a second or two to clear up each time you change something; wait until it says "settled". Nearly every picture on this page is ray traced.</p>
+<figure class="panel-shot"><img src="assets/lighting-guide/lights-panel.jpg" width="760" height="1174" alt="The Lights view: Preset, Point, Directional, Dark source, Glow region, Drag a light, the lights in the scene, the glowing areas and the room" loading="lazy" /><figcaption>The whole Lights view. Lights at the top, areas that glow in the middle, the room at the bottom.</figcaption></figure>
+<p>You can have up to six lights. <strong>Point</strong> is a lamp: it has a place, and it gets weaker with distance. <strong>Directional</strong> is the sun: it comes from one direction and lights everything the same, so only the direction matters. For a model on a desk, point lights are the ones you want most of the time.</p>
+</section>
+
+<section id="move"><h2>Take a light and drag it</h2>
+<p>Every light shows as a ball. Zoom out until you see it, then drag it. This is the best way to learn what a light does, because the highlights move while you drag.</p>
+<p>With <strong>Round the model</strong> chosen, the ball slides along a ring. Sideways takes it round, up and down makes it higher or lower, and only with <kbd>Shift</kbd> held does it come closer or go away. So you cannot lose it behind the model while you look for the angle.</p>
+<div class="pair">
+<figure><img src="assets/lighting-guide/drag-left.jpg" width="760" height="542" alt="The light ball on its ring to the left of Lord Celestian Prime" loading="lazy" /><figcaption>The light on the left.</figcaption></figure>
+<figure><img src="assets/lighting-guide/drag-right.jpg" width="760" height="542" alt="The same ball dragged along the ring to the right, with the light on the other wing" loading="lazy" /><figcaption>Dragged along the ring to the right.</figcaption></figure>
+</div>
+<p>With <strong>X/Y/Z</strong> you get arrows instead. Those are for putting a light at one exact spot, such as a lantern or a candle on the base.</p>
+<figure class="shot-guide"><img src="assets/lighting-guide/arrows.jpg" width="760" height="526" alt="A light ball with a red, a green and a blue arrow" loading="lazy" /><figcaption>The arrows of X/Y/Z.</figcaption></figure>
+<p>Right-click the ball and the light's settings open beside it: brightness, color, and a switch to turn it off. To put a new light somewhere, right-click the floor or the background there and choose <strong>Add a light here</strong>.</p>
+<p>Click a light in the list and its settings open under it. The same three things you do by dragging are there as numbers: <strong>Around</strong>, <strong>Height</strong> and <strong>Distance</strong>. The six <strong>Place</strong> buttons put it at a named spot, which is handy when a tutorial says "key light at 45 degrees".</p>
+<figure class="panel-shot"><img src="assets/lighting-guide/place-panel.jpg" width="760" height="664" alt="A light's settings: Around, Height, Distance, the Place buttons, Falloff, Far tint, Size and Bounce" loading="lazy" /><figcaption>One light's settings.</figcaption></figure>
+<table class="numbers">
+<tr><th>Button</th><th>Where the light goes</th></tr>
+<tr><td>Front</td><td>In front of the model</td></tr>
+<tr><td>Key</td><td>45 degrees round and 45 degrees up, the usual main light</td></tr>
+<tr><td>Side</td><td>From the side, for strong shadows</td></tr>
+<tr><td>Rim</td><td>Behind and above, for a thin bright edge</td></tr>
+<tr><td>Top</td><td>Straight above</td></tr>
+<tr><td>Under</td><td>From below: campfires, lava, horror</td></tr>
+</table>
+<ul>
+<li><strong>Falloff</strong> says how fast the light gets weaker with distance. 2 is what real light does. Lower carries farther, higher keeps it close.</li>
+<li><strong>Size</strong> makes the lamp bigger, so the highlights get broader and the shadows softer.</li>
+<li><strong>Bounce</strong> is light that comes back up from the ground. It takes the color of the <strong>Floor</strong>.</li>
+<li><strong>Ambient</strong>, in the Room section, is the light that is everywhere. Low gives deep shadows and drama, high makes everything easy to see and a bit flat.</li>
+</ul>
+</section>
+
+<section id="nmm"><h2>Example one: silver NMM</h2>
+<p>NMM is a picture of metal in flat, matte paint, painted for one viewpoint. To see what to paint you need two things: a surface that reflects like metal, and a light in a place you have chosen.</p>
+<ol>
+<li>In the Regions view, click <strong>Unpainted</strong>, the first row of the Areas list, and set its surface to <strong>Silver NMM</strong>. Everything you have not painted is now silver. A painted area shines the same way, in its color, while its surface is <strong>Same as Unpainted</strong>. Give gold parts an area with the <strong>Metal</strong> surface.</li>
+<li>In the Lights view, choose the <strong>Key + rim</strong> preset.</li>
+<li>Turn <strong>Ambient</strong> down to about 0.05. The darks in the metal go really dark, and that is what makes it look like metal.</li>
+<li>Turn the model so that you see it the way people will see it on the shelf.</li>
+<li>Drag the main light round until the highlights sit where you like them.</li>
+</ol>
+<div class="trio">
+<figure><img src="assets/lighting-guide/nmm-left.jpg" width="520" height="478" alt="Light from the left: the sword is bright and the shield is mostly dark with a bright rim" loading="lazy" /><figcaption>Light from the left. The sword is the star.</figcaption></figure>
+<figure><img src="assets/lighting-guide/nmm-right.jpg" width="520" height="478" alt="Light from the right: the emblem on the shield is bright and the sword is dark" loading="lazy" /><figcaption>From the right. The emblem on the shield comes out.</figcaption></figure>
+<figure><img src="assets/lighting-guide/nmm-top.jpg" width="520" height="478" alt="Light from above: the crest and the top edge of the shield are bright" loading="lazy" /><figcaption>From above. Crest, shoulders and the top of the shield.</figcaption></figure>
+</div>
+<p>Same model, same silver, three different paint jobs. Pick the one that tells your story. Here the sword should lead, so the light stays on the left.</p>
+<p>Look at the breastplate while you drag. A round shape has a bright spot, a fast change to dark, and then a softer light on the other side where the ground reflects in it. Flat plates change all at once. That is most of NMM, and you can see it happen here.</p>
+</section>
+
+<section id="values"><h2>Read the values</h2>
+<p>A shiny render is hard to copy with a brush. What you can copy is its values: how light or dark each spot is. Open the Look view with <span class="keys"><kbd>Alt</kbd>+<kbd>1</kbd></span> and set <strong>Mode</strong> to <strong>Value study</strong>. It starts with four grays.</p>
+<div class="pair">
+<figure><img src="assets/lighting-guide/values-lit.jpg" width="760" height="684" alt="Lord Celestian Prime in silver NMM with smooth reflections" loading="lazy" /><figcaption>What you want it to look like.</figcaption></figure>
+<figure><img src="assets/lighting-guide/values-study.jpg" width="760" height="684" alt="The same view in four flat grays" loading="lazy" /><figcaption>The same view in four values.</figcaption></figure>
+</div>
+<p>This is your painting plan. Black and dark gray are where you start, light gray is the midtone, white is the last few dots and edges. <strong>Steps</strong> goes from 2 to 8. Four or five is about as many as you can keep in your head. Untick <strong>Grayscale</strong> if you want the steps in color.</p>
+<p><strong>Cel shaded</strong> does something similar with bands and an ink line, if that is the style you are after. When you want paint names for each step, go on to <a href="paint-by-numbers.html">paint by numbers</a>. It uses the lights you set here.</p>
+</section>
+
+<section id="lock"><h2>Lock the highlights, then turn</h2>
+<p>Reflections move when you move. Turn a real spoon in your hand and watch. On screen that is a problem: you want to look at the back of the shoulder, but the highlight you planned walks away.</p>
+<p>Press <strong>Lock highlights</strong> above the model. The highlights now stay as you saw them from that spot, and you can turn the model as much as you like.</p>
+<div class="trio">
+<figure><img src="assets/lighting-guide/lock-from.jpg" width="520" height="544" alt="The helmet and breastplate from the front, with bright spots on the helmet" loading="lazy" /><figcaption>Locked from here.</figcaption></figure>
+<figure><img src="assets/lighting-guide/lock-turned.jpg" width="520" height="544" alt="The model turned, with the highlights still where they were seen from the front" loading="lazy" /><figcaption>Turned, and locked. The highlights are where you will paint them.</figcaption></figure>
+<figure><img src="assets/lighting-guide/lock-free.jpg" width="520" height="544" alt="The same turned view without the lock, with the highlights moved" loading="lazy" /><figcaption>Turned without the lock. They have moved along with you.</figcaption></figure>
+</div>
+<p>A <strong>Back to lock</strong> button appears at the bottom left. It puts the camera back where you locked from. Paint by numbers and the color prints use the locked view as well, so the spot you choose here follows you all the way to the paint.</p>
+</section>
+
+<section id="osl"><h2>Example two: a glow</h2>
+<p>Object source lighting, OSL, is light that comes from something on the model. For this you do not add a lamp. You make an area glow.</p>
+<p>The Price of Magic has two of them, a fireball in one hand and a long wave of magic. Both are <a href="painting-areas.html">painted areas</a>. Open each area in the Regions view and tick <strong>Gives off light</strong>. Or stay in the Lights view, choose the area next to <strong>Glow</strong> and press <strong>+ Glow region</strong>. It does the same.</p>
+<div class="pair">
+<figure><img src="assets/lighting-guide/glow-none.jpg" width="760" height="747" alt="The Price of Magic with a flat yellow fireball and a flat magenta wave" loading="lazy" /><figcaption>Painted, but nothing glows.</figcaption></figure>
+<figure><img src="assets/lighting-guide/glow-tick.jpg" width="760" height="747" alt="The same model with both areas giving off light: near the magenta wave the blue robe turns violet and the red boots hot pink" loading="lazy" /><figcaption>Both areas give off light. Look at the robe and the boots.</figcaption></figure>
+</div>
+<p>See what happened to the blue robe. Where the magenta light reaches it, it turns violet, and the red boots turn hot pink. That is the color you mix for the glow: not magenta on top of blue, but what magenta light does to blue.</p>
+<p>Now make the room dark: turn <strong>Ambient</strong> down in the Room section of the Lights view. A glow only looks bright next to something dark. In a bright room even a strong one looks like pink paint.</p>
+<figure class="shot-guide"><img src="assets/lighting-guide/halo-everywhere.jpg" width="520" height="511" alt="The same scene in a dark room, where the glow stands out" loading="lazy" /><figcaption><strong>Ambient</strong> from 0.50 down to 0.12. The glow has not changed at all.</figcaption></figure>
+<p>All of the light's settings are in the area's editor:</p>
+<figure class="panel-shot"><img src="assets/lighting-guide/glow-editor.jpg" width="760" height="1039" alt="The editor of the area Magenta Glow: Gives off light, Light color, Strength 0.50, Falloff 1.9, Far tint, Size, Clearance and Bounce" loading="lazy" /><figcaption>The Light section of the area.</figcaption></figure>
+<p><strong>Strength</strong> is how bright it is. <strong>Falloff</strong> is how far it reaches, and that is the one to play with:</p>
+<div class="pair">
+<figure><img src="assets/lighting-guide/falloff-low.jpg" width="760" height="747" alt="Falloff 0.8: the pink light reaches the whole robe and all of the ground" loading="lazy" /><figcaption>Falloff 0.8. The magic fills the room.</figcaption></figure>
+<figure><img src="assets/lighting-guide/falloff-high.jpg" width="760" height="747" alt="Falloff 3: the pink light stays close to the wave" loading="lazy" /><figcaption>Falloff 3. Only what is close gets any.</figcaption></figure>
+</div>
+<p>A short reach is easier to paint, and at the size of a miniature it often looks more real.</p>
+</section>
+
+<section id="tint"><h2>Change color with distance</h2>
+<p>Yellow light turns this blue robe green. Real light can do that too, but it looks wrong for fire. Painters solve it by going from yellow to orange to red as the light gets weaker. <strong>Far tint</strong> does that for you: it is the color the light changes to on its way. You find it among the glow's other settings: tick it and pick a red.</p>
+<div class="pair">
+<figure><img src="assets/lighting-guide/tint-off.jpg" width="760" height="694" alt="Yellow firelight on a blue robe: the lit folds are pale green" loading="lazy" /><figcaption>No far tint. Yellow on blue is green.</figcaption></figure>
+<figure><img src="assets/lighting-guide/tint-on.jpg" width="760" height="694" alt="The same light with a red far tint: the lit folds are pink and the ground is red" loading="lazy" /><figcaption>With a red far tint. This reads as fire.</figcaption></figure>
+</div>
+<p><strong>start</strong> says how soon the change happens. It only changes the color, not how bright the light is.</p>
+</section>
+
+<section id="halo"><h2>The halo</h2>
+<p>Bright things seem to have a soft shine round them. <strong>Glow halo</strong>, in the Room section, says where that shine may fall.</p>
+<div class="trio">
+<figure><img src="assets/lighting-guide/halo-everywhere.jpg" width="520" height="511" alt="A soft pink shine round the wave and in the air behind it" loading="lazy" /><figcaption><strong>Everywhere</strong>, for nice pictures.</figcaption></figure>
+<figure><img src="assets/lighting-guide/halo-surfaces.jpg" width="520" height="511" alt="The shine only on the model and the ground" loading="lazy" /><figcaption><strong>On surfaces</strong>.</figcaption></figure>
+<figure><img src="assets/lighting-guide/halo-off.jpg" width="520" height="511" alt="No shine at all, only the light that falls on things" loading="lazy" /><figcaption><strong>Off</strong>, for planning.</figcaption></figure>
+</div>
+<p>You cannot paint the air. So for planning, set it to On surfaces or Off, and what is left is what goes on the model.</p>
+</section>
+
+<section id="smoke"><h2>Fire and smoke</h2>
+<p>For flames, give the area the <strong>Smoke</strong> surface. It has fire inside: the deep folds are bright, the outside is the color of the smoke, and the fire lights what is around it.</p>
+<figure class="shot-guide"><img src="assets/lighting-guide/smoke.jpg" width="1200" height="864" alt="A small campfire under a kettle, bright orange deep between the logs, lighting the kettle and the stones, in cold blue moonlight" loading="lazy" /><figcaption>The campfire in A Moment of Rest. A cold blue light from outside makes the small fire look warm. Sculpt by Nerikson.</figcaption></figure>
+<p><strong>Outer smoke</strong> is the color on the outside and <strong>Depth</strong> says how thick the smoke is before the fire shows. The rest is the same as for any other glow. Look at how little fire there is in this picture. Most of the effect comes from the cold light round it.</p>
+</section>
+
+<section id="dark"><h2>A light that takes light away</h2>
+<p><strong>Dark source</strong> is the opposite of a lamp. Its surroundings go dark. Nothing like it exists in the real world, but painters do it all the time: you darken one side of a model so that the other side draws the eye.</p>
+<div class="pair">
+<figure><img src="assets/lighting-guide/dark-off.jpg" width="760" height="407" alt="Lord Celestian Prime evenly lit, with the purple ball of a dark source next to one wing" loading="lazy" /><figcaption>The purple ball is a dark source, turned down to 0.</figcaption></figure>
+<figure><img src="assets/lighting-guide/dark-on.jpg" width="760" height="407" alt="The same view with that wing and the shield sunk into darkness" loading="lazy" /><figcaption>Turned up. The wing and the shield sink away, and the sword arm stays.</figcaption></figure>
+</div>
+<p>Press <strong>Dark source</strong> in the Lights view to add one, and drag it like a light. <strong>Radius</strong> is how far it reaches, <strong>Wrap</strong> says which surfaces go dark (at 0 everything in reach, at 1 only what faces it), and its color is the tint of the dark. Try a deep blue or violet instead of black.</p>
+</section>
+
+<section id="lightguide"><h2>The Light guide page</h2>
+<p>If you have a picture of a color scheme you like, there is one more way to go. Press <strong>Light guide</strong> above the model. It takes a picture of this view (the fast one, not the ray traced one) to a separate page, <strong>Shadow &amp; highlight guide</strong>, where you add a photo of the scheme.</p>
+<figure class="shot-guide"><img src="assets/lighting-guide/light-guide.jpg" width="1520" height="773" alt="The Shadow and highlight guide page with an empty slot for a photo of the paint scheme and the lit render of Lord Celestian Prime" loading="lazy" /><figcaption>A photo of your colors goes on the left. Your lit model is on the right.</figcaption></figure>
+<p>This one uses an AI, twice per guide. The line above the pictures says which one, and whether it runs on your PC or in the cloud. Add the photo on the left, press <strong>Build guide</strong>, and for each part of the model you get a shadow, a midtone and a highlight from the paints you have, with a note on where each one falls. It can be wrong about where things are, so treat it as advice.</p>
+</section>
+
+<section id="wrong"><h2>If it goes wrong</h2>
+<h3>The light is not in sight</h3>
+<p>It is probably outside the window, so zoom out. If no light shows a ball, tick <strong>Light source dots</strong> in the Room section. To bring one back, click it in the list and press <strong>Front</strong>: that moves it to the front of the model.</p>
+<h3>Everything near the light is pure white</h3>
+<p>A lamp that is close is a lot brighter. Turn its brightness down, or move it away.</p>
+<h3>The glow does nothing</h3>
+<p>An area can only shine if something is painted with it. Look at <strong>Glowing areas</strong> in the Lights view: the bulb in the row switches the light off and on. If the bulb is on, the room is probably too bright.</p>
+<h3>The highlights stay put when the model turns</h3>
+<p>They are locked. Click <strong>Highlights locked</strong> to free them. Paint by numbers asks first, because the patches and the paints would then follow every turn.</p>
+<h3>The picture is grainy</h3>
+<p>Ray tracing is still working. Wait for "settled". On a slow computer, untick it while you look for the angle and tick it again at the end.</p>
+<h3>What it cannot do</h3>
+<ul>
+<li>It shows light as light falls. Many great NMM paint jobs cheat, with an extra highlight where the eye wants one. Use this as a start and trust your eye.</li>
+<li>Locked highlights are right from one side. If people will walk round your model, choose the side they see first and lock from there.</li>
+<li>Six lights is the limit, glowing areas not counted.</li>
+</ul>
+</section>
+
+<section id="more"><h2>More guides</h2>
+<p>When the light is right, <a href="paint-by-numbers.html">paint by numbers</a> turns it into numbered patches and a list of paints. The <a href="light-studio.html">Light Studio guide</a> covers the rest of the studio. Or see <a href="guides.html">all the guides</a>.</p>
+<p class="credit-line">Lord Celestian Prime, sculpt by Rescale Miniatures. The Price of Magic and A Moment of Rest, sculpts by Nerikson.</p>
+</section>
+
+</div>
+<!-- /content -->
+<nav class="guide-step" aria-label="Next guide"><a class="g-b" href="painting-areas.html"><small>Before this</small><span class="chip">B2</span> Painting areas</a><a class="g-b" href="paint-by-numbers.html"><small>Next</small><span class="chip">B4</span> Paint by numbers</a></nav>
+</main>
+<nav class="guide-toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#start">Start with a preset</a></li><li><a href="#move">Take a light and drag it</a></li><li><a href="#nmm">Example one: silver NMM</a></li><li><a href="#values">Read the values</a></li><li><a href="#lock">Lock the highlights, then turn</a></li><li><a href="#osl">Example two: a glow</a></li><li><a href="#tint">Change color with distance</a></li><li><a href="#halo">The halo</a></li><li><a href="#smoke">Fire and smoke</a></li><li><a href="#dark">A light that takes light away</a></li><li><a href="#lightguide">The Light guide page</a></li><li><a href="#wrong">If it goes wrong</a></li></ol></nav>
+</div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a>
+      <p class="credits">&copy; <span id="yr"></span> Chromatory. <span data-credits>Miniatures shown, with thanks to their sculptors: Lord Celestian Prime by Rescale Miniatures, The Price of Magic and A Moment of Rest by Nerikson.</span></p>
+    </div>
+    <div class="links">
+      <span>
+        <a href="guides.html">Guides</a>
+        <a href="tutorials.html">Videos</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:support@chromatory.com">Support</a>
+        <a href="https://discord.gg/UExX6gPhwM" target="_blank" rel="noopener">Discord</a>
+      </span>
+      <span>
+        <a href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener">Microsoft Store</a>
+        <a href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">itch.io</a>
+      </span>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body></html>

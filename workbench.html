@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The workbench in Chromatory · fit, mate and merge the parts of a miniature kit</title>
+<meta name="description" content="Load a multi-part STL kit, group parts, stand them on the floor, snap or mate them together to a proven fit, merge them into one closed solid, and export STL files for your slicer." />
+<link rel="canonical" href="https://chromatory.com/workbench.html" />
+<meta property="og:title" content="The workbench in Chromatory" />
+<meta property="og:description" content="Load a multi-part STL kit, group parts, stand them on the floor, snap or mate them together to a proven fit, merge them into one closed solid, and export STL files for your slicer." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://chromatory.com/workbench.html" />
+<meta property="og:site_name" content="Chromatory" />
+<meta property="og:image" content="https://chromatory.com/assets/workbench-guide/bench.jpg" />
+<meta property="og:image:alt" content="Cthulhu Awakened, sculpt by NS Miniatures, painted and on the workbench, six parts put together, with the Parts list beside it" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#0b0d0f" />
+<link rel="icon" href="assets/chromatory-icon.png" />
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="stylesheet" href="assets/guide.css" />
+</head>
+<body class="guide-page g-c"><a class="skip" href="#content">Skip to content</a>
+<header class="nav"><div class="wrap"><a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a><nav aria-label="Main navigation"><a href="./">Overview</a><a href="guides.html" aria-current="page">Guides</a><a href="tutorials.html">Videos</a><a class="btn primary" href="./#get">Get Chromatory</a></nav></div></header>
+<div class="guide-layout">
+<details class="guide-list" open><summary>All guides</summary><nav aria-label="Guides"><p>Start here</p><ul><li><a class="g-a" href="getting-started.html"><span class="chip">A1</span> Getting started</a></li><li><a class="g-a" href="paints.html"><span class="chip">A2</span> Your paints</a></li><li><a class="g-a" href="color-matching.html"><span class="chip">A3</span> Color matching</a></li><li><a class="g-a" href="projects.html"><span class="chip">A4</span> Projects</a></li></ul><p>Plan the paint</p><ul><li><a class="g-b" href="light-studio.html"><span class="chip">B1</span> The Light Studio</a></li><li><a class="g-b" href="painting-areas.html"><span class="chip">B2</span> Painting areas</a></li><li><a class="g-b" href="lighting.html"><span class="chip">B3</span> Light for NMM and OSL</a></li><li><a class="g-b" href="paint-by-numbers.html"><span class="chip">B4</span> Paint by numbers</a></li><li><a class="g-b" href="decals-and-masks.html"><span class="chip">B5</span> Decals and masks</a></li></ul><p>Prepare the model</p><ul><li><a class="g-c" href="workbench.html" aria-current="page"><span class="chip">C1</span> The workbench</a></li><li><a class="g-c" href="cutting.html"><span class="chip">C2</span> Cutting a model</a></li><li><a class="g-c" href="repair.html"><span class="chip">C3</span> Repairing a mesh</a></li><li><a class="g-c" href="channels.html"><span class="chip">C4</span> Channels and magnets</a></li></ul><p>Print it</p><ul><li><a class="g-d" href="fdm-printing.html"><span class="chip">D1</span> FDM color printing</a></li><li><a class="g-d" href="fdm-supports.html"><span class="chip">D2</span> Supports for FDM</a></li><li><a class="g-d" href="filaments.html"><span class="chip">D3</span> Filaments and test chips</a></li><li><a class="g-d" href="resin-printing.html"><span class="chip">D4</span> Supports for resin</a></li></ul><p>Around the desk</p><ul><li><a class="g-e" href="phone.html"><span class="chip">E1</span> Your phone</a></li><li><a class="g-e" href="assistant.html"><span class="chip">E2</span> The assistant</a></li><li><a class="g-e" href="keyboard.html"><span class="chip">E3</span> Keyboard shortcuts</a></li><li><a class="g-e" href="your-data.html"><span class="chip">E4</span> Your data and backups</a></li></ul></nav></details>
+<main id="content">
+<p class="guide-code"><span class="chip">C1</span> The workbench</p>
+<details class="guide-here"><summary>On this page</summary><ol><li><a href="#bench">The workbench</a></li><li><a href="#parts">Loading parts</a></li><li><a href="#select">Selecting parts, and groups</a></li><li><a href="#move">Moving and turning</a></li><li><a href="#look">Seeing inside: Slice, X-ray, Paint and Floor</a></li><li><a href="#snap">Snap it: the last few millimeters</a></li><li><a href="#mate">Mate faces: this face onto that one</a></li><li><a href="#merge">Merging parts into one</a></li><li><a href="#blender">Editing a part in Blender</a></li><li><a href="#save">Saving and exporting</a></li><li><a href="#next">Cutting, repair and channels</a></li><li><a href="#trouble">If it goes wrong</a></li></ol></details>
+<!-- content -->
+<div class="page-heading guide" id="top"><h1>Put the kit together before you print it</h1>
+<p>A kit arrives as a folder of STL files. Some parts slot together, some almost do, and one of them is probably lying on its back. It's cheaper to find that out on the screen than with a file and a tube of glue.</p>
+<p>The <strong>workbench</strong> is where the parts of a scene stand on a table. You move them, stand them up, fit them to each other and merge them, and the paint stays on through all of it.</p>
+</div>
+
+<div class="guide">
+
+<section id="bench"><h2>The workbench</h2>
+<figure class="shot-guide"><img src="assets/workbench-guide/bench.jpg" width="1400" height="875" alt="A painted Cthulhu kit standing on the workbench: a green figure with teal wings and red tentacles on a base of ruins. The Fit view is on the left and the Parts list, with six parts, on the right" loading="lazy" /><figcaption>Cthulhu Awakened by NS Miniatures, a kit of six parts, painted and on the workbench.</figcaption></figure>
+<p>The studio shows your scene on two stages. The lit one (Look, Lights, Regions and the rest) shows your painted model under its lights. Pick <strong>Fit</strong>, <strong>Split</strong>, <strong>Repair</strong>, <strong>Channel</strong>, <strong>Merge</strong> or <strong>Export</strong> in the bar down the left and the stage becomes the bench. The line at the foot of the stage says what the last tool did, in numbers. Most of the quotes on this page come from there.</p>
+<p>A few things are the same in every view:</p>
+<ul>
+<li><strong>Switching saves nothing.</strong> Your changes come along from one stage to the other, unsaved, until you press <strong>Save scene</strong>. After a cut, a merge, a repair or a part added or removed, the lit stage needs a save first, so it asks.</li>
+<li><strong>One undo for both stages.</strong> <span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> walks back through everything since you last saved a cut or a merge. If your last move was a brush stroke, it takes the stroke.</li>
+<li><strong>You can leave without saving.</strong> Unsaved work is kept as a draft, and a dot on the scene's tab says there is some. The one time to save first is before a part <a href="#blender">comes back from Blender</a>.</li>
+<li><strong>Most long jobs can be canceled.</strong> A fit or a cut shows a cancel button over the stage, and <kbd>Esc</kbd> does the same. The parts stay as they were, but a repair of several parts keeps the ones it has finished.</li>
+</ul>
+</section>
+
+<section id="parts"><h2>Loading parts</h2>
+<div class="side">
+<figure class="panel-shot"><img src="assets/workbench-guide/parts-dock.jpg" width="560" height="983" alt="The Parts list with six Cthulhu parts. Each row has a color swatch, the name, four buttons, a size slider with a box reading 1, and the triangle count. Below are Turn by, Step, Put on the floor and Collide" loading="lazy" /></figure>
+<div>
+<p><strong>Add part files</strong> takes a whole folder of STL or OBJ files at once. You can also drop the files on the stage. They land where the sculptor exported them, so many kits come in already assembled.</p>
+<p>The buttons on a part's row, from the left:</p>
+<ul>
+<li><strong>Eye.</strong> Hides the part. It keeps its paint and its place, and renders, prints and exports leave it out.</li>
+<li><strong>Download.</strong> Saves the part as an STL, turned the way it stands here.</li>
+<li><strong>Pencil.</strong> Opens the part in <a href="#blender">Blender</a>, and is there only if Blender is installed.</li>
+<li><strong>Cross.</strong> Takes the part off the table.</li>
+</ul>
+<p>Under the name is its size. 1 is the size it came in, and you can type anything from 0.05 to 20. The part grows from the middle of its base, so it stays on the table.</p>
+</div>
+</div>
+<p><strong>OBJ files with colors</strong> keep them. When you press Save scene each color becomes a painted area, and parts of one kit that use the same color share the area.</p>
+<p><strong>A part under 4 mm across</strong> was most likely written in inches, centimeters or meters. A notice shows what size each unit would make it. Look at those sizes first, since one press resizes all the small parts together. If it really is that small, a pin for example, press <strong>leave</strong>.</p>
+<p><strong>A part with holes or other mesh defects</strong> gets a notice too, with a button that repairs it. Nothing is repaired until you ask. <a href="repair.html#notice">Repair</a> covers what to press and in what order.</p>
+</section>
+
+<section id="select"><h2>Selecting parts, and groups</h2>
+<p>Click a part, on the model or in the list, to select it. <kbd>Ctrl</kbd>-click adds another or takes one out. <span class="keys"><kbd>Ctrl</kbd>+<kbd>A</kbd></span> selects them all, hidden ones too, and a click on an empty place lets go.</p>
+<figure class="shot-guide"><img src="assets/workbench-guide/two-selected.jpg" width="1100" height="765" alt="Both Cthulhu wings selected, one box and one set of arrows and rings round the two of them. The Parts panel says 2 parts move and turn as one, 161 by 97 by 113 mm" loading="lazy" /><figcaption>Both wings selected. They share one box, one set of arrows and one size.</figcaption></figure>
+<p>What you have selected moves, turns and is sized as one, and the <strong>Size</strong> row measures it. Those are the numbers your slicer will show.</p>
+<h3 id="menu">Right-click a part</h3>
+<div class="side">
+<figure class="panel-shot"><img src="assets/workbench-guide/part-menu.jpg" width="504" height="1214" alt="The menu of one part on the stage: Set this face down, Fit, Cut, Repair, Frame it, Hide, Show only this, Rename, Duplicate, Group together, Save to a file, Edit in Blender and Remove, with their keys" loading="lazy" /></figure>
+<div>
+<p>Everything you can do to a part is in its menu, on the stage and in the Parts list. Right-click the part, and the menu says which one it is about.</p>
+<ul>
+<li><strong>Set this face down</strong> puts the flat place under the pointer on the floor in one go.</li>
+<li><strong>Fit</strong>, <strong>Cut</strong> and <strong>Repair</strong> open the tools on this page and the next ones.</li>
+<li><strong>Show only this</strong> hides the rest of the kit while you work on one part.</li>
+<li><strong>Save to a file&hellip;</strong> writes one STL of it, turned the way it stands here.</li>
+</ul>
+<p>The menu shows the keys too, so you learn them on the way. With several parts selected it offers what works on all of them, like <strong>Merge&hellip;</strong> and <strong>Save to one file&hellip;</strong>. On an empty place it has <strong>Add part files</strong>, <strong>Frame everything</strong> and the view switches. Dragging with the right button still moves the view.</p>
+</div>
+</div>
+<h3 id="groups">Groups</h3>
+<p>If you keep selecting the same parts, make them a group. Right-click one of them and pick <strong>Group together</strong>, then type a name.</p>
+<div class="side">
+<figure class="panel-shot"><img src="assets/workbench-guide/group-menu.jpg" width="494" height="912" alt="The right-click menu on several selected parts: Merge, Put on the floor, Frame them, Hide, Show only these, Duplicate, Group together, Save to one file and Remove" loading="lazy" /></figure>
+<div>
+<p>From then on a click on either wing takes both. For one part of a group, <kbd>Alt</kbd>-click it, or click its row. The eye on the group's row hides all of it, and the group is saved with the scene. <strong>Move parts</strong> on the lit stage moves a group too.</p>
+<p>A group changes nothing about printing or exporting. Each part in it is still a separate part.</p>
+<p><strong>Duplicate</strong> puts a copy beside the original, paint included.</p>
+</div>
+</div>
+<figure class="shot-guide"><img src="assets/workbench-guide/group-moved.jpg" width="1100" height="765" alt="The two wings lifted off the figure together. In the Parts list they sit under a row named Wings" loading="lazy" /><figcaption>The group Wings, lifted off with one drag on the arrow.</figcaption></figure>
+</section>
+
+<section id="move"><h2>Moving and turning</h2>
+<p>Drag a selected part, pull its arrows, or turn it with the rings. The rings turn freely. Set <strong>Turn by</strong> to 1, 5, 15, 45 or 90 degrees and they turn in steps of that. Hold <kbd>Shift</kbd> to swap for a moment: steps where it was free, free where it was steps. For exactly a quarter turn, set 90 and click a <strong>Step</strong> button once.</p>
+<h3 id="floor">Put on the floor</h3>
+<p>Parts often come in lying down, because print files usually count Z as up and the workbench counts Y. Select the part, press <strong>Put on the floor</strong> and click the flat place it should stand on.</p>
+<div class="pair">
+<figure><img src="assets/workbench-guide/floor-before.jpg" width="720" height="834" alt="Hastur lying on its back, with the flat underside of its tentacle base facing us" loading="lazy" /><figcaption>Hastur lying on its back. The button waits for a click on the flat underside.</figcaption></figure>
+<figure><img src="assets/workbench-guide/floor-after.jpg" width="720" height="834" alt="Hastur standing up, its tentacles lit pink where they rest on the floor" loading="lazy" /><figcaption>After the click. The place that went down is lit pink for a moment.</figcaption></figure>
+</div>
+<div class="says"><p>floor: the flat place you clicked lies on the floor; the 2 selected parts turned 90.0° and raised 17.00 mm as one</p></div>
+<p>It takes the shortest turn and doesn't slide the part sideways. Several selected parts go down together and keep their places against each other. If the spot you clicked isn't flat, only the one triangle under your click goes down, and the line says so. It also says when something ends up below the floor.</p>
+<h3 id="collide">Collide</h3>
+<p>Two real parts can't be in the same place. With <strong>collide</strong> ticked, which is how it starts, a part you drag stops where it touches another.</p>
+<div class="pair">
+<figure><img src="assets/workbench-guide/collide-off.jpg" width="720" height="790" alt="A golden knight's arm pushed right into his shoulder plate, the mail coming out through the front" loading="lazy" /><figcaption>Collide off: the arm goes straight through the shoulder plate.</figcaption></figure>
+<figure><img src="assets/workbench-guide/collide-on.jpg" width="720" height="790" alt="The same arm resting against the edge of the shoulder plate, tipped over to one side" loading="lazy" /><figcaption>Collide on, the same drag: it meets the plate and tips.</figcaption></figure>
+</div>
+<p>The tipping is <strong>tilt</strong>, 45 degrees to start with. It lets a part you push roll off an edge the way a real one would. Set it to <strong>off</strong> and the part just stops. A part that already overlaps another can be pulled out, never pushed deeper.</p>
+</section>
+
+<section id="look"><h2>Seeing inside: Slice, X-ray, Paint and Floor</h2>
+<p>These sit over the stage. When there's no room for them they're in the <strong>···</strong> menu beside the scene tabs.</p>
+<div class="trio">
+<figure><img src="assets/workbench-guide/look-paint.jpg" width="600" height="600" alt="The knight's bust in plain colors: a tan helmet, a pink torso and a green arm" loading="lazy" /><figcaption>Paint off: every part in one plain color. The seams are easy to see.</figcaption></figure>
+<figure><img src="assets/workbench-guide/look-slice.jpg" width="600" height="600" alt="The knight cut open through the shoulder. The inside is dark, and a gray cylinder lies across the joint" loading="lazy" /><figcaption>Slice, through the shoulder. The gray cylinder is two <a href="channels.html#magnets">magnet pockets</a>, meeting across the joint.</figcaption></figure>
+<figure><img src="assets/workbench-guide/look-xray.jpg" width="600" height="600" alt="A mass of tentacles seen through in violet, with yellow and orange shapes inside" loading="lazy" /><figcaption>X-ray, on a different part. The bright shapes are air inside.</figcaption></figure>
+</div>
+<ul>
+<li><strong>Paint</strong> hides the paint so you can judge shapes and joints. It stays on the parts all the while, and it shows again the next time you open the scene.</li>
+<li><strong>Slice</strong> opens every part along a plane facing you. The plane stays put while you turn the view, and <strong>from here</strong>, beside the button, aims it again from where you look now. If two parts really touch, there's no line between them. Clicks land on what you see, not on the half that's hidden.</li>
+<li><strong>X-ray</strong> looks inside the selected part, or all of them when nothing is selected, and lights up trapped air. What the colors mean is under <a href="repair.html#xray">Repair</a>.</li>
+<li><strong>Floor</strong> hides the solid floor, for a kit that hangs below the grid.</li>
+</ul>
+</section>
+
+<section id="snap"><h2>Snap it: the last few millimeters</h2>
+<p>Get the part roughly in place, select it, and press <strong>Snap it</strong> in the Fit view.</p>
+<div class="pair">
+<figure><img src="assets/workbench-guide/snap-before.jpg" width="760" height="548" alt="Hastur's body hovering crooked over its tentacle base, a gap under one side of the robe" loading="lazy" /><figcaption>Placed by hand: up to 7 mm off, and leaning by 5 degrees.</figcaption></figure>
+<figure><img src="assets/workbench-guide/snap-after.jpg" width="760" height="548" alt="The same body sitting straight on the base, the robe meeting the tentacles all round" loading="lazy" /><figcaption>After Snap it.</figcaption></figure>
+</div>
+<p>It first looks for the one place where the two surfaces match. It turns and slides the part a little, brings the faces that look at each other together, and checks that they lie on each other with nothing crossing. The app calls that a proved fit. These two halves were cut from one model:</p>
+<div class="says"><p>snapped cthulu.ctp__00 · B onto cthulu.ctp__00 · A: the two surfaces prove one seat (0.000 mm apart over 977 mm², found at try 1 of 10)</p></div>
+<p>Many kits leave a gap on purpose, for glue. Then no place matches exactly, and Snap it does what you'd do by hand: push until the parts touch, then nudge and turn until they sit as close as they can. The line says the fit was not proved, so look at the joint from a few sides. Looking for a proof takes a few seconds, up to about 14 on a dense sculpt.</p>
+<p>Tick <strong>auto-snap</strong> and a part you let go near its neighbor is snapped for you.</p>
+</section>
+
+<section id="mate"><h2>Mate faces: this face onto that one</h2>
+<p>When the parts are nowhere near each other, or you want to say exactly which faces belong together, use <strong>Mate faces</strong>. The first click is on the part that should move.</p>
+<div class="trio">
+<figure><img src="assets/workbench-guide/mate-first.jpg" width="600" height="600" alt="Hastur's body seen from below, the whole cut face under its robe lit pink" loading="lazy" /><figcaption>1. Click the face on the part to move. All of it lights up.</figcaption></figure>
+<figure><img src="assets/workbench-guide/mate-second.jpg" width="600" height="600" alt="The tentacle base from above, with the body waiting at the side" loading="lazy" /><figcaption>2. Click the face it belongs on.</figcaption></figure>
+<figure><img src="assets/workbench-guide/mate-landed.jpg" width="600" height="600" alt="Hastur's body standing on the tentacle base" loading="lazy" /><figcaption>3. The body comes over and sits down.</figcaption></figure>
+</div>
+<p>A click on a cut face takes the whole face, and two halves of one cut go back exactly as they were cut. That holds even if they've been through a slicer as separate files in between.</p>
+<p>On any other face the color spreads out from your click, and what is colored will be compared. If that's too much or too little, change <strong>Selection</strong>, or hold <kbd>Ctrl</kbd> and scroll over the part. A big smooth surface with no edge to stop at is too much to compare. Unless the two faces come from one cut, Mate faces says so after your second click and moves nothing. That's a job for Snap it.</p>
+<h3>Pins, domes and balls</h3>
+<p>Click a dome, a ball or a round socket and the whole connector is picked, to its rim. One click a part is usually enough: click a dome, click the other part's face, and the domes find their sockets. If they pair up wrong, pick the pairs: click the first dome and <kbd>Shift</kbd>-click the second, then click their sockets in the same order.</p>
+<p>A ball in a cup is a joint for posing. The ball goes to the middle of the cup and the part keeps the turn you gave it.</p>
+<h3 id="joint">Adjusting the joint</h3>
+<p>After a mate the Fit view has a few more rows.</p>
+<div class="side">
+<figure class="panel-shot"><img src="assets/workbench-guide/fit-panel.jpg" width="620" height="534" alt="The Fit view after a mate, with rows for Spin, Slide, Gap, Tilt, Landed off, Magnets and Pin guides" loading="lazy" /></figure>
+<div>
+<ul>
+<li><strong>Spin</strong> turns the part about the joint.</li>
+<li><strong>Slide</strong> moves it across the joint face.</li>
+<li><strong>Gap</strong> leaves air between the faces. 0 means touching. With collide off this row is called <strong>Lift</strong>, and a number below 0 presses the parts together.</li>
+<li><strong>Tilt</strong> leans it over, about the middle of the joint.</li>
+<li><strong>Retry fit</strong> tries the same two clicks again, a little differently.</li>
+<li><strong>Move the other part instead</strong> puts this part back and brings the other one over.</li>
+</ul>
+<p>The numbers count from where the mate landed, so 0 takes you back.</p>
+</div>
+</div>
+<div class="trio">
+<figure><img src="assets/workbench-guide/joint-fit.jpg" width="560" height="619" alt="The knight's arm as it was mated, hanging straight from the shoulder" loading="lazy" /><figcaption>As mated.</figcaption></figure>
+<figure><img src="assets/workbench-guide/joint-spin.jpg" width="560" height="619" alt="The arm turned about the joint, the back of the hand now facing us" loading="lazy" /><figcaption>Spin 35°.</figcaption></figure>
+<figure><img src="assets/workbench-guide/joint-tilt.jpg" width="560" height="619" alt="The arm leaning in toward the body, with a slit open on the outside of the joint" loading="lazy" /><figcaption>Tilt 20°.</figcaption></figure>
+</div>
+<p>Collide was off for these. This cut isn't flat, so with collide on the arm stopped after about one degree of spin, where the two faces met. If you want to change a pose at a cut, cut it flat (see <a href="cutting.html#face">the shape of the cut face</a>).</p>
+<p><a href="channels.html#magnets">Find magnet spots</a> and <a href="channels.html#guides">Pin guides</a> are in this view as well, and have a page to themselves.</p>
+</section>
+
+<section id="merge"><h2>Merging parts into one</h2>
+<p>A resin figure usually prints as one piece, and one file is easier on the slicer than six. Select the parts and open <strong>Merge</strong>. Then decide what you want:</p>
+<ul>
+<li><strong>Only one file.</strong> Press <strong>Merge selected parts</strong>. The parts become one row in the list, paint and all, and the seams between them stay.</li>
+<li><strong>One closed solid.</strong> Tick <strong>Close joint gaps</strong> before you merge. The bench measures every place where the parts come within 2 mm of each other and lists the joints. Look the list over, since only the ticked ones close, then press <strong>Merge selected parts</strong>.</li>
+</ul>
+<figure class="shot-guide"><img src="assets/workbench-guide/merge-joints.jpg" width="1200" height="854" alt="The Merge view with the knight's helmet, arm and torso selected. Two joints are listed: 1, the neck, not ticked and gray on the model, and 2, the shoulder, ticked and amber" loading="lazy" /><figcaption>Three parts, two joints. The shoulder is ticked to close. The neck is unticked, so it stays open.</figcaption></figure>
+<p>Each joint has a number on the model and a row in the panel, with the gap measured there. Joints under 1 mm start ticked. Click a number or its row to change that: amber ones close, gray ones stay open. You don't type a width: Chromatory goes by the gap it measured.</p>
+<p>The dropdown says how:</p>
+<table class="numbers">
+<thead><tr><th>How</th><th>What it does</th></tr></thead>
+<tbody>
+<tr><td>fuse into one solid</td><td>Fills each ticked joint and makes the parts one closed solid. The surface you can see stays as it was, and the joint line stays as a fine groove.</td></tr>
+<tr><td>nudge parts together</td><td>Moves the two faces until they overlap.</td></tr>
+<tr><td>add bridge geometry</td><td>Leaves the parts alone and lays filler across the gap.</td></tr>
+</tbody>
+</table>
+<p>Start with the first. The other two are older, and close every joint at the width of the widest one you ticked.</p>
+<p>Measuring takes its time on dense parts. On Hastur's two halves, 1.6 million triangles, it was a little over two minutes. You can undo a merge until you save the scene.</p>
+<h3>When fuse can't</h3>
+<p>Fuse is exact, so it's picky. Every part has to be a closed solid, with exactly two faces at every edge, and a sculpt full of chains and straps may not be. The parts are merged into one file anyway, and the line under the button says why they weren't fused:</p>
+<div class="says"><p>Not fused: piece 1 of 2 (330,606 triangles) is not a closed solid (open or non-manifold edges)&hellip;</p></div>
+<p>An open edge has one face, and a non-manifold edge has three or more, usually where two surfaces touch. Undo, run <strong>Repair mesh</strong> and then <strong>Make solid</strong> on that part (see <a href="repair.html#order">Repair</a>), and merge again. If it still won't, you do have the one file. Look at the joint in your slicer's layer view before you print it.</p>
+<p>Two halves of a cut you made here are a special case. Put back exactly, they have no gap to fill, so fuse says <em>one solid already: nothing to join</em> and the cut stays inside as two walls back to back. <strong>Make solid</strong> takes those walls out where it can. If it can't, go back to a scene you saved before the cut.</p>
+</section>
+
+<section id="blender"><h2>Editing a part in Blender</h2>
+<p>For anything Chromatory doesn't do, like sculpting, press the pencil on the part's row. The part opens in Blender in a clean scene, in millimeters.</p>
+<p><strong>Save the scene in Chromatory before you send the part back.</strong> The bench then loads the saved scene again, and changes you hadn't saved are lost. In Blender, press <kbd>N</kbd>, open the <strong>Chromatory</strong> tab and press <strong>Send back to Chromatory</strong>.</p>
+<p>The part takes the new mesh and keeps its paint wherever the surface didn't change. The old mesh stays in the trash for a week.</p>
+<p>The pencil is gray on a part you cut, merged or filled here and haven't saved yet. Save the scene, then it works.</p>
+<p>Blender is found by itself in the usual places. If yours lives somewhere else, set the environment variable <code>CHROMATORY_BLENDER</code> to its program file. If you don't have it, the Parts panel has an <strong>Install Blender</strong> button. It downloads the official free build, about 400 MB, checks it, and unpacks it into Chromatory's folder without an installer.</p>
+</section>
+
+<section id="save"><h2>Saving and exporting</h2>
+<p><strong>Save scene</strong> keeps everything: the parts and where they stand, cuts, merges, paint, lights and look. Once a cut or a merge is saved, undo no longer takes it back. Before something risky, open the menu beside the button and pick <strong>Save as a new scene</strong>. On the bench your changes, painting included, go into the copy only, and the scene you came from stays as you last saved it. On the lit stage it saves the open scene first and then makes the copy, so both have your changes.</p>
+<p>The <strong>Export</strong> view writes files. The line under the buttons says what goes in: all the visible parts, or, for the first two, only the selected ones when you have two or more selected. For a file of just one part, right-click it and pick <strong>Save to a file&hellip;</strong>.</p>
+<div class="side">
+<figure class="panel-shot"><img src="assets/workbench-guide/export-panel.jpg" width="620" height="380" alt="The Export view: a box for the model name, Save to project models, Save STL file, Each part to files, a line saying one model or file takes all 6 visible parts, and Scene file (.ctscene)" loading="lazy" /></figure>
+<div>
+<ul>
+<li><strong>Save to project models</strong> makes one model of those parts and puts it in your project.</li>
+<li><strong>Save STL file…</strong> does the same into one STL on your disk.</li>
+<li><strong>Each part to files…</strong> asks for a folder once (on a Mac or Linux, for a place for each file) and writes one STL for each visible part, named after it. If files with those names are already there, it asks before it writes over them. That's the one for a kit you'll glue.</li>
+<li><strong>Scene file (.ctscene)</strong> packs the whole scene, paint and lights included, for Chromatory on another computer. A slicer can't read it.</li>
+</ul>
+</div>
+</div>
+<p>Every STL comes out turned the way the part stands here. For a print in color, use <a href="fdm-printing.html">FDM tools</a>, which writes a 3MF with the filaments already assigned. For resin with supports, use <a href="resin-printing.html">Supports</a>.</p>
+</section>
+
+<section id="next"><h2>Cutting, repair and channels</h2>
+<p>The other views of the bench have pages to themselves:</p>
+<ul>
+<li><a href="cutting.html">Cutting a model</a>: Split, for a part that's too tall or easier to paint in pieces, and the alignment pin. Video: <a href="tutorials.html#scissor-cut">a scissor cut</a>.</li>
+<li><a href="repair.html">Repairing a mesh</a>: holes, sealed air, Make solid, Fill gaps. Videos: <a href="tutorials.html#review-openings">review openings</a>, <a href="tutorials.html#fill-cavities">fill cavities</a>, <a href="tutorials.html#make-solid">make solid</a>.</li>
+<li><a href="channels.html">Channels and magnets</a>: holes for wires, light fibers and pins. Video: <a href="tutorials.html#channels">a channel through a lamp</a>.</li>
+</ul>
+</section>
+
+<section id="trouble"><h2>If it goes wrong</h2>
+<ul>
+<li><strong>A part won't move any further.</strong> It's touching something. Pull it away first, or untick collide.</li>
+<li><strong>You can't find a part.</strong> Look for its row in the Parts list. If the eye is crossed out, the part is hidden: click the eye. Then click the row and press <kbd>Z</kbd> to bring the part into view.</li>
+<li><strong>Snap it put the part in the wrong place.</strong> <span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span>, move it closer, and try again. It searches around where you left it. If it keeps finding the wrong spot, use Mate faces.</li>
+<li><strong>A mate landed crooked.</strong> One of the clicks took more than the joint. Lower <strong>Selection</strong> and click both faces again. <strong>Retry fit</strong> is worth a press too.</li>
+<li><strong>The merged model still shows a line at the joint.</strong> Read the line under the merge button. If the parts were fused, that's the fine groove fuse leaves, so that no surface you can see has to move, and they are solid behind it. If they weren't, the line is a real seam.</li>
+<li><strong>No joints are listed.</strong> The parts are more than 2 mm apart. Snap them first.</li>
+<li><strong>Collide is on and parts still overlap.</strong> They overlapped when they were loaded, or a new size or Put on the floor made them. Dragging with collide on doesn't push parts apart, it only stops them going deeper.</li>
+</ul>
+</section>
+
+<section id="more"><h2>More guides</h2>
+<p>When the kit stands, <a href="painting-areas.html">paint its areas</a>, light it in the <a href="light-studio.html">Light Studio</a>, or <a href="fdm-printing.html">print it</a>. The <a href="tutorials.html#joining-parts">Joining parts</a> video shows a kit aligned and merged from start to end. Or see <a href="guides.html">all the guides</a>.</p>
+<p class="credit-line">Cthulhu Awakened and Hastur, sculpts by NS Miniatures. Celestial Champion, sculpt by Rescale Miniatures. Jenny Barnes, sculpt by Loot Studios.</p>
+</section>
+
+</div>
+<!-- /content -->
+<nav class="guide-step" aria-label="Next guide"><a class="g-b" href="decals-and-masks.html"><small>Before this</small><span class="chip">B5</span> Decals and masks</a><a class="g-c" href="cutting.html"><small>Next</small><span class="chip">C2</span> Cutting a model</a></nav>
+</main>
+<nav class="guide-toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#bench">The workbench</a></li><li><a href="#parts">Loading parts</a></li><li><a href="#select">Selecting parts, and groups</a></li><li><a href="#move">Moving and turning</a></li><li><a href="#look">Seeing inside: Slice, X-ray, Paint and Floor</a></li><li><a href="#snap">Snap it: the last few millimeters</a></li><li><a href="#mate">Mate faces: this face onto that one</a></li><li><a href="#merge">Merging parts into one</a></li><li><a href="#blender">Editing a part in Blender</a></li><li><a href="#save">Saving and exporting</a></li><li><a href="#next">Cutting, repair and channels</a></li><li><a href="#trouble">If it goes wrong</a></li></ol></nav>
+</div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a>
+      <p class="credits">&copy; <span id="yr"></span> Chromatory. <span data-credits>Miniatures shown, with thanks to the sculptors: Cthulhu Awakened and Hastur by NS Miniatures, Celestial Champion by Rescale Miniatures and Jenny Barnes by Loot Studios.</span></p>
+    </div>
+    <div class="links">
+      <span>
+        <a href="guides.html">Guides</a>
+        <a href="tutorials.html">Videos</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:support@chromatory.com">Support</a>
+        <a href="https://discord.gg/UExX6gPhwM" target="_blank" rel="noopener">Discord</a>
+      </span>
+      <span>
+        <a href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener">Microsoft Store</a>
+        <a href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">itch.io</a>
+      </span>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body></html>

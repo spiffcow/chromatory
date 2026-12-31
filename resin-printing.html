@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Resin supports in Chromatory · stand, hollow and support a miniature for resin printing</title>
+<meta name="description" content="Stand each part of a kit so its support marks hide, keep the face clean, hollow big parts with holes and plugs, generate the supports, check them layer by layer and save STL files your resin slicer opens as they are." />
+<link rel="canonical" href="https://chromatory.com/resin-printing.html" />
+<meta property="og:title" content="Resin supports in Chromatory" />
+<meta property="og:description" content="Stand each part of a kit so its support marks hide, keep the face clean, hollow big parts with holes and plugs, generate the supports, check them layer by layer and save STL files your resin slicer opens as they are." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://chromatory.com/resin-printing.html" />
+<meta property="og:site_name" content="Chromatory" />
+<meta property="og:image" content="https://chromatory.com/assets/resin-guide/stage.jpg" />
+<meta property="og:image:alt" content="The six parts of Cthulhu Awakened, sculpt by NS Miniatures, on a printer's plate, with the settings for resin supports on the left and a layer slider on the right" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#0b0d0f" />
+<link rel="icon" href="assets/chromatory-icon.png" />
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="stylesheet" href="assets/guide.css" />
+</head>
+<body class="guide-page g-d"><a class="skip" href="#content">Skip to content</a>
+<header class="nav"><div class="wrap"><a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a><nav aria-label="Main navigation"><a href="./">Overview</a><a href="guides.html" aria-current="page">Guides</a><a href="tutorials.html">Videos</a><a class="btn primary" href="./#get">Get Chromatory</a></nav></div></header>
+<div class="guide-layout">
+<details class="guide-list" open><summary>All guides</summary><nav aria-label="Guides"><p>Start here</p><ul><li><a class="g-a" href="getting-started.html"><span class="chip">A1</span> Getting started</a></li><li><a class="g-a" href="paints.html"><span class="chip">A2</span> Your paints</a></li><li><a class="g-a" href="color-matching.html"><span class="chip">A3</span> Color matching</a></li><li><a class="g-a" href="projects.html"><span class="chip">A4</span> Projects</a></li></ul><p>Plan the paint</p><ul><li><a class="g-b" href="light-studio.html"><span class="chip">B1</span> The Light Studio</a></li><li><a class="g-b" href="painting-areas.html"><span class="chip">B2</span> Painting areas</a></li><li><a class="g-b" href="lighting.html"><span class="chip">B3</span> Light for NMM and OSL</a></li><li><a class="g-b" href="paint-by-numbers.html"><span class="chip">B4</span> Paint by numbers</a></li><li><a class="g-b" href="decals-and-masks.html"><span class="chip">B5</span> Decals and masks</a></li></ul><p>Prepare the model</p><ul><li><a class="g-c" href="workbench.html"><span class="chip">C1</span> The workbench</a></li><li><a class="g-c" href="cutting.html"><span class="chip">C2</span> Cutting a model</a></li><li><a class="g-c" href="repair.html"><span class="chip">C3</span> Repairing a mesh</a></li><li><a class="g-c" href="channels.html"><span class="chip">C4</span> Channels and magnets</a></li></ul><p>Print it</p><ul><li><a class="g-d" href="fdm-printing.html"><span class="chip">D1</span> FDM color printing</a></li><li><a class="g-d" href="fdm-supports.html"><span class="chip">D2</span> Supports for FDM</a></li><li><a class="g-d" href="filaments.html"><span class="chip">D3</span> Filaments and test chips</a></li><li><a class="g-d" href="resin-printing.html" aria-current="page"><span class="chip">D4</span> Supports for resin</a></li></ul><p>Around the desk</p><ul><li><a class="g-e" href="phone.html"><span class="chip">E1</span> Your phone</a></li><li><a class="g-e" href="assistant.html"><span class="chip">E2</span> The assistant</a></li><li><a class="g-e" href="keyboard.html"><span class="chip">E3</span> Keyboard shortcuts</a></li><li><a class="g-e" href="your-data.html"><span class="chip">E4</span> Your data and backups</a></li></ul></nav></details>
+<main id="content">
+<p class="guide-code"><span class="chip">D4</span> Supports for resin</p>
+<details class="guide-here"><summary>On this page</summary><ol><li><a href="#stage">The plate</a></li><li><a href="#stand">How a part stands</a></li><li><a href="#marks">Marks that show, marks that hide</a></li><li><a href="#locked">Weighting toward your locked view</a></li><li><a href="#clean">Places to keep clean</a></li><li><a href="#physics">The physics: where each tip goes and how big it is</a></li><li><a href="#contacts">How the supports touch</a></li><li><a href="#generate">Generate supports and read the report</a></li><li><a href="#tips">Put tips in or take them out</a></li><li><a href="#hollow">Hollowing a big part</a></li><li><a href="#closing">Closing up the bad spots</a></li><li><a href="#islands">Pieces in mid-air: walls, pillars or supports</a></li><li><a href="#layers">Look inside, layer by layer</a></li><li><a href="#save">Save and slice</a></li><li><a href="#compare">The same rat in CHITUBOX, Lychee and Chromatory</a></li><li><a href="#trouble">If it goes wrong</a></li></ol></details>
+<!-- content -->
+<div class="page-heading guide" id="top"><h1>Resin supports that adapt to the sculpt</h1>
+<p>Every support on a resin print leaves a mark where it touched. A mark under a cloak costs you nothing. A mark on a cheek costs you an evening with a sanding stick.</p>
+<p>The <strong>Supports</strong> view, set to <strong>Resin</strong>, tries more than a dozen ways to stand each part of your kit and picks the one that hides the most support marks. It can hollow the big parts, with holes so they drain. Then it makes the supports, reads the finished file layer by layer and tells you what still needs a look. You get one STL file for each part. Open them in your resin slicer, the program that turns a model into layers for your printer.</p>
+<p>Where each tip goes and how big it is comes from a <a href="#physics">physics simulation of the print</a>. Further down you can see <a href="#compare">the same model supported by CHITUBOX, Lychee and Chromatory</a>.</p>
+<p>This guide does all of it on one kit, <strong>Cthulhu Awakened by NS Miniatures</strong>: six parts, from a head covered in thin tentacles to a rock base that would take 218 ml of resin printed solid.</p>
+</div>
+
+<div class="guide">
+
+<section id="stage"><h2>The plate</h2>
+<p><strong>Supports</strong> sits in the bar down the left of the studio, under the workbench's views. It is a separate stage: the parts of your scene stand on a printer's plate, one beside the other, and nothing you do here moves them in your scene. Go back to another view and the kit is assembled the way you left it, paint and all.</p>
+<figure class="shot-guide"><img src="assets/resin-guide/stage.jpg" width="1520" height="950" alt="The Supports view set to Resin: a panel of settings on the left, the six parts of the kit on a printer's plate with light blue supports, and a layer slider on the right" loading="lazy" /><figcaption>The kit on the plate with its supports made. The panel on the left is for the part in hand. The slider on the right cuts the view layer by layer.</figcaption></figure>
+<h3>Printer: Resin or FDM</h3>
+<p>The first row says which printer the stage is for. Everything on this page is about <strong>Resin</strong>. With <strong>FDM</strong> the panel shows other rows, for prints in filament: see <a href="fdm-supports.html">supports for an FDM print</a>. The two never mix. A part keeps one way to stand for resin and another for FDM.</p>
+<h3>The panel, from top to bottom</h3>
+<div class="side">
+<figure class="panel-shot"><img src="assets/resin-guide/panel.jpg" width="640" height="475" alt="The top of the panel: Printer set to Resin, Generate supports for every part, Part set to Cthulhu_Base, Stand, Turn by hand, View, Keep clean and Hollow" loading="lazy" /></figure>
+<div>
+<ul>
+<li><strong>Generate supports for every part</strong> does every visible part that has none yet, in one go. Before you press it, mark the <a href="#clean">places to keep clean</a> and <a href="#hollow">hollow</a> the parts you want as a shell. More on the button <a href="#every">further down</a>.</li>
+<li><strong>Part</strong>: the part you are working on. Clicking a part on the plate picks it too.</li>
+<li><strong>Stand</strong>, <strong>View</strong> and <strong>Keep clean</strong>: which way up it prints, and what you care about seeing.</li>
+<li><strong>Hollow</strong>: for big parts that are better printed as a shell. Holes, Overhangs and Inside show up once a part is hollow.</li>
+<li><strong>Contact</strong>: how the supports touch the part.</li>
+<li><strong>Supports</strong>, <strong>Tips</strong> and <strong>Save</strong>: make them, adjust them, write the file.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="stand"><h2>How a part stands</h2>
+<p>Pick a part and Chromatory tries a good dozen ways to stand it, counts what each would cost you, and takes the best. A line in the panel counts them off as it goes. The <strong>Stand</strong> list then shows the best few. Here is the list for the base:</p>
+<div class="stand-list" role="img" aria-label="The Stand list for the base">
+<div>1: 1 mark shows, 91 mm, best without the locked view</div>
+<div>2: 373 marks show, 122 mm</div>
+<div>3: 396 marks show, 100 mm</div>
+<div>4: 359 marks show, 127 mm</div>
+<div>5: 330 marks show, 106 mm, 1 weak tip</div>
+<div>As the file stands: 869 marks show, 103 mm, 2 weak tips</div>
+</div>
+<ul>
+<li><strong>marks show</strong> is how many support tips (the thin ends that touch the part) would land where someone looking at the finished model can see them. That's the number Chromatory tries hardest to keep low. It also weighs how plainly each mark shows and how tall the print gets, so the list isn't sorted by that number alone.</li>
+<li><strong>mm</strong> is how tall the part is that way up. Its supports lift it another 6 mm. Every layer is peeled off the clear film at the bottom of the resin vat, so a taller print takes longer. At 0.05 mm a layer, 91 mm is a little over 1,800 layers.</li>
+<li><strong>weak tip</strong>: a tip that would hold less than three times the pull of that peel. Chromatory <a href="#physics">aims for six</a>. It may well hold, but a way that leaves one comes after the ways that leave none.</li>
+<li><strong>As the file stands</strong> is the way the sculptor's file was saved. For this base that would put 869 marks where they show, against 1 the best way up.</li>
+<li>A line can also end with <strong>N on a clean place</strong> (see <a href="#clean">clean places</a>) or <strong>N places in the air</strong>, spots that no support could reach standing that way.</li>
+</ul>
+<p>Tips in places nobody sees don't count here, so the total is a different, bigger number. The base gets about 1,700 tips in all, nearly every one of them under its plinth.</p>
+<p>Choose another line and the part stands that way. <strong>Turn by hand</strong> puts rings round it instead: drag one to turn it, hold <kbd>Shift</kbd> for steps of 15 degrees, and the marks are counted again when you let go. The round arrow at the end of the row looks for the ways again.</p>
+</section>
+
+<section id="marks"><h2>Marks that show, marks that hide</h2>
+<p>Before any supports are made, the part shows a dot wherever a support would touch it:</p>
+<div class="side">
+<figure><img src="assets/resin-guide/head-marks.jpg" width="760" height="962" alt="The head of the kit on the plate, seen from the front, with orange and blue dots on its tentacles" loading="lazy" /><figcaption>The head, the best way up for it: 171 marks, 30 of them where they show.</figcaption></figure>
+<div>
+<ul class="legend">
+<li><span class="dot orange"></span><strong>Orange</strong>: a mark that shows.</li>
+<li><span class="dot blue"></span><strong>Blue</strong>: a mark nobody will see.</li>
+<li><span class="dot red"></span><strong>Red</strong>: a mark on a place you asked to keep clean.</li>
+<li><span class="dot green"></span><strong>Green</strong>: a tip you put in yourself.</li>
+</ul>
+<p>Chromatory looks at the part the way your saved scene shows it. If a part stands upright in your scene, people look at it upright, walking round it, whichever way the sculptor saved the file.</p>
+</div>
+</div>
+<ul>
+<li>Undersides, deep folds and the inside of a cloak hardly count. Nobody looks there.</li>
+<li>The underside of a base or a plinth is hidden: it stands on the table.</li>
+<li>Flat faces you cut on the workbench count as hidden, since they get glued.</li>
+<li>Parts within about 15 mm of it in the scene hide what they cover. An arm glued against a body keeps the skin under it out of the count. A part you moved off to one side to paint hides nothing.</li>
+</ul>
+<p>So the better your scene is set up, the better the count. If you <a href="workbench.html">put the kit together</a> in Chromatory first, you are already done.</p>
+</section>
+
+<section id="locked"><h2>Weighting toward your locked view</h2>
+<p>Most miniatures have a front. If you locked the highlights in the studio (<strong>Lock highlights</strong>, then <strong>Save scene</strong>), Chromatory takes that camera as the view that matters most, and weighs every mark by how easily you'd see it from there:</p>
+<table class="numbers">
+<tr><th>Where the mark is</th><th>How much it counts</th></tr>
+<tr><td>Seen by the locked camera itself</td><td>In full</td></tr>
+<tr><td>Seen if you turn the model up to 30 degrees left or right</td><td>About half</td></tr>
+<tr><td>Seen only from further round</td><td>About a quarter</td></tr>
+<tr><td>Right where your lights put a highlight from there</td><td>Extra</td></tr>
+</table>
+<figure class="shot-guide"><img src="assets/resin-guide/locked-view.jpg" width="1520" height="1349" alt="The kit painted green with orange and gold, ray traced in the studio from the locked view" loading="lazy" /><figcaption>The locked view of this kit in the studio. The supports keep out of this view first.</figcaption></figure>
+<p>That changes what "best" means. Chromatory picks the stand and places the supports to keep them out of that view first, even if that puts more marks on the back or underneath. Here is the list for the Body with the lock on:</p>
+<div class="stand-list" role="img" aria-label="The Stand list for the Body">
+<div>1: 53 marks show, 94 mm</div>
+<div>2: 39 marks show, 96 mm</div>
+<div>3: 43 marks show, 95 mm, best without the locked view</div>
+<div>4: 73 marks show, 89 mm</div>
+<div>5: 96 marks show, 95 mm</div>
+<div>6: 42 marks show, 99 mm</div>
+<div>As the file stands: 386 marks show, 68 mm</div>
+</div>
+<p>The first way up shows more marks than the next two, but they are on the back and underneath, away from the locked camera. The stand Chromatory would pick with no lock stays in the list, marked <strong>best without the locked view</strong>: here the third. Taking it only changes how the part stands. The supports still keep out of the locked view.</p>
+<p>The <strong>View</strong> row has a checkbox, <strong>Weighted for locked viewpoint</strong>. It is ticked when the saved scene has a lock, and grayed out when it has none. Untick it and the part is stood and supported as if the scene had no lock. If you locked the view but haven't saved, the row says so and nothing changes until you save.</p>
+<p class="note">Nothing about this goes into your painting. It only changes how the print is supported.</p>
+</section>
+
+<section id="clean"><h2>Places to keep clean</h2>
+<p>Chromatory can tell an underside from an open surface, but it can't tell a face from a kneecap. So you tell it. Press <strong>Mark a place</strong>, hold <kbd>Ctrl</kbd> and scroll until the ring covers the face, and click its middle. Scrolling without <kbd>Ctrl</kbd> zooms, as everywhere else.</p>
+<div class="pair">
+<figure><img src="assets/resin-guide/mark-ring.jpg" width="760" height="760" alt="A teal ring drawn over the face of the head" loading="lazy" /><figcaption>Mark a place: the ring follows the surface. This one reaches 9.8 mm from its middle.</figcaption></figure>
+<figure><img src="assets/resin-guide/marked.jpg" width="760" height="876" alt="The head with its face tinted teal and labeled place 1, tilted back, with the dots now along the tentacles" loading="lazy" /><figcaption>The face is "place 1" now, and the head stands another way.</figcaption></figure>
+</div>
+<p>The place is tinted, and it gets a row in the panel where you can name it, change its size or let supports touch it again. Right-clicking the face and picking <strong>Keep this place clean</strong> gets you there in one go. Every way to stand the part is weighed again. On the head, that made a real difference:</p>
+<table class="numbers">
+<tr><th></th><th>Marks that show</th><th>On the face</th><th>Height</th></tr>
+<tr><td>Before marking the face</td><td>30</td><td>Not counted</td><td>52 mm</td></tr>
+<tr><td>After marking it</td><td>69</td><td>1</td><td>40 mm</td></tr>
+</table>
+<p>More marks show, but nearly all of them are out on the tentacles, where you'd be cleaning up anyway, and the print is 12 mm shorter. That's the kind of trade you can only make once Chromatory knows what you care about.</p>
+<p>One mark stayed on the face, and the report says why: standing this way, nothing else holds it there. When that happens you decide. Take another line of the list, or keep it and spend a careful minute with a fresh blade.</p>
+</section>
+
+<section id="physics"><h2>The physics: where each tip goes and how big it is</h2>
+<p>Three things decide it: how hard the film pulls, which way the model stands, and where a support can get through. Chromatory works them out together, because each one changes the others.</p>
+<h3 id="peel">The peel force</h3>
+<p>Each layer sticks to the film at the bottom of the vat and has to be peeled off it before the next one. Chromatory cuts the part into layers, the way the printer will, and works out that force for every one of them:</p>
+<div class="says"><p>pull of a layer = area of the layer x about 2 grams per mm² x 1 to 5 for a wide flat</p></div>
+<p>A layer of 10 by 10 mm pulls with about 200 grams, before the extra for wide flats. A wide flat holds on harder than its area alone says, because resin has to flow in from the rim before it lets go, so it counts for up to five times as much.</p>
+<figure class="shot-guide"><img src="assets/resin-guide/pull.jpg" width="920" height="850" loading="lazy" alt="Cthulhu Awakened on its supports with a dot on every tip, from blue for a small load to pink for a large one. Beside it a curve of the pull at every height, 2.7 kg at the hardest layer" /><figcaption>Cthulhu Awakened in one piece. The strongest pull in this print is an estimated 2.7 kg, shared by 521 tips. Each dot is a tip, blue for a small load and pink for a large one, by the most it carries at any height. This is the <a href="#pull">Pull</a> view, which leaves out the extra for wide flats.</figcaption></figure>
+<p>The pull of a layer is shared between the supports that already hold that piece at that height. When the pull is off to one side, the supports on that side carry more of it, like the legs of a table with something heavy on one corner.</p>
+<h3 id="angle">The angle of the part</h3>
+<p>Turn a part and its layers get larger or smaller, so the forces change. So do the spots that start in the air, and the marks that would show. Chromatory weighs about 400 angles by how much underside each leaves to hold, and how plainly marks would show there. It picks a dozen of the best that really differ, and adds the way the part stands in its file and the way your scene shows it. For each of those it plans the tips and the forces. If you marked a <a href="#clean">place to keep clean</a>, it also tries leaning that place back. The best few are then worked out again in full detail, and those are the ones in the <a href="#stand">Stand</a> list.</p>
+<h3 id="paths">A path for every support</h3>
+<p>For each angle, Chromatory divides the air around the part into small cells, 0.3 mm wide in the final plan and a little larger on a big part. For every cell it knows how far away the sculpt is and what the cheapest path down to the plate is. Straight down is cheapest. Leaning costs more, and so does passing close to the sculpt. Where a pillar doesn't fit, the way is closed.</p>
+<ul>
+<li>A support that comes up from the plate can only touch the model where a clear path starts. Its tip, the end that touches, is tried in up to 18 directions and three lengths until one fits.</li>
+<li>The highest supports are routed first. One that comes close to a pillar already there joins it, if that pillar can carry the extra load. That saves resin and leaves room for your cutters.</li>
+<li>Neighbors are tied together with braces at 45 degrees. A tall, thin pillar bends before it breaks, so each one is made thick enough not to buckle between its braces.</li>
+<li>Where nothing from the plate gets through, a short post can stand on the part itself.</li>
+</ul>
+<h3 id="places">Where each tip goes</h3>
+<p>Every spot that starts in the air gets a tip. Undersides less than 45 degrees from level need holding too, and there Chromatory can choose the spots. Each possible spot has a price: the more plainly a mark would show, the higher. It takes the spot that holds the most for its price, then the next, until everything is held. Then it takes out the tips that turned out not to be needed.</p>
+<h3 id="sizes">How big each tip is</h3>
+<ul>
+<li><strong>The load.</strong> Each tip is sized for the hardest layer it has to hold.</li>
+<li><strong>If one lets go.</strong> Chromatory takes away one tip at a time, works out what the others would have to carry, and sizes them for that. A piece that hangs from only a few tips gets thicker ones on top of that.</li>
+<li><strong>The margin.</strong> Until you cure the finished print, the resin is weaker. Each tip is sized to carry six times its load at that strength.</li>
+<li><strong>Not enough?</strong> Where a tip would have to be wider than the <a href="#advanced">largest size</a>, it becomes an oval or gets another tip beside it. Then the forces are worked out again with the new tips, for up to five more rounds.</li>
+</ul>
+<p>Where there is no room for all that, a tip holds less, and the report tells you about the ones that fall under three times their load.</p>
+<h3 id="limits">What it doesn't know</h3>
+<p>We set these numbers against twelve professionally supported sculpts, and corrected them after test prints. It is still a simplified simulation. It doesn't know your resin, your exposure, your film or how fast your printer lifts. That's what the <a href="#advanced">Peel force</a> setting is for: 100% is an ordinary printer, and you raise it if yours pulls harder and lower it if it pulls more gently.</p>
+</section>
+
+<section id="contacts"><h2>How the supports touch</h2>
+<p>Every support ends in a small contact on the part, and the contact is what leaves the mark. Chromatory works out how big each one has to be from the pull it takes while the print grows: a fingertip gets a fine one, a heavy torso thicker ones. On the head they run from 0.20 to 0.47 mm.</p>
+<p>The <strong>Contact</strong> row lets you change two things:</p>
+<ul>
+<li><strong>Rod or ball.</strong> A rod goes straight into the skin and breaks off there. It leaves the smallest trace, but it can pull a little resin out with it: a small dent. A ball sits on the skin and breaks at a thinner neck just above it: a small bump, which you sand off. Many people use balls where a mark shows, since a bump is easier to fix than a dent. Hair or a strap too thin for a ball gets a rod anyway.</li>
+<li><strong>The size, in percent.</strong> 100% is what Chromatory worked out. Go lower for smaller marks, higher if supports let go on your printer. Under 100% the report tells you how many contacts have little to spare.</li>
+</ul>
+<p>Neither one moves a support or adds one. You get the same marks in the same places, smaller, larger, or of the other kind. <strong>Use for all parts</strong> gives this part's contact to the whole kit.</p>
+<h3 id="advanced">Advanced: peel force, smallest, largest and strategy</h3>
+<div class="side">
+<figure class="panel-shot"><img src="assets/resin-guide/contact.jpg" width="640" height="376" alt="Contact set to Rod, small dent at 100 percent, with Advanced open: Peel force 100 percent, Smallest 0.20 mm, Largest 0.60 mm, Strategy set to Ovals where marks show" loading="lazy" /></figure>
+<div>
+<p>Open <strong>Advanced</strong> under Contact for three numbers about your printer and resin, and one choice. Leave them alone unless you have a reason: six large figures printed fine at the defaults.</p>
+<ul>
+<li><strong>Peel force</strong>: 100% is an ordinary printer. Lower it for one that peels gently (a tilting vat, a low-pull film), raise it for thick resin or a cold room.</li>
+<li><strong>Smallest</strong>: most tips on a figure carry very little and get this size, 0.20 mm. Smaller leaves smaller marks but may let go, so try it on a test piece first.</li>
+<li><strong>Largest</strong>: no round contact is wider than this, 0.60 mm, and no oval is wider across its narrow side. The report gives an oval the width of a round tip of the same area, which is why the table below can say 0.79 mm.</li>
+</ul>
+</div>
+</div>
+<p><strong>Strategy</strong> says what happens where a tip carries more than one round contact of the largest size can hold:</p>
+<ul>
+<li><strong>Ovals where marks show</strong>, the default. On places that show, the tip stretches into an oval, so those places get as few marks as possible, each a little larger. On places that don't show, more round tips go in instead.</li>
+<li><strong>Round tips only.</strong> Every mark is small, but there are more of them, also where they show.</li>
+<li><strong>Ovals anywhere.</strong> Ovals on every place, shown or not: the fewest marks, and the largest.</li>
+</ul>
+<p>Here is the Body, standing the same way, with each. The contact areas are in mm², the widest tip in mm:</p>
+<table class="numbers">
+<tr><th>Strategy</th><th>Marks</th><th>That show</th><th>Area</th><th>Area that shows</th><th>Widest</th></tr>
+<tr><td>Ovals where marks show</td><td>333</td><td>53</td><td>31.0</td><td>4.5</td><td>0.53</td></tr>
+<tr><td>Round tips only</td><td>335</td><td>60</td><td>30.9</td><td>5.1</td><td>0.53</td></tr>
+<tr><td>Ovals anywhere</td><td>326</td><td>57</td><td>32.0</td><td>5.0</td><td>0.79</td></tr>
+</table>
+<p>Small differences, and on the head there were none at all, since hardly a tip there carries that much. Heavy parts with few places to hold them are where it matters. While Advanced is folded, its line names whatever isn't the default, for example "Advanced: round tips only", and <strong>Default</strong> puts it all back.</p>
+</section>
+
+<section id="generate"><h2>Generate supports and read the report</h2>
+<p>If you want a part hollow, <a href="#hollow">hollow it first</a>. Then press <strong>Generate supports</strong>. The head took a few seconds, the hollowed base a minute and a half. When it's done, the supports stand on the plate in light blue, and the report is under the button.</p>
+<figure class="shot-guide"><img src="assets/resin-guide/head-supports.jpg" width="900" height="938" alt="The head on a light blue raft, held by thin crossed supports" loading="lazy" /><figcaption>The head with its supports. Each tip is sized for what it carries.</figcaption></figure>
+<div class="side">
+<figure class="panel-shot"><img src="assets/resin-guide/report.jpg" width="640" height="485" alt="The report for the head: Ready to print. 224 marks, 69 where they show, 0 from your locked view, 0.20 to 0.47 mm wide. Contact area on the model 14.3 square millimeters, on places that show 4.6. 1 mark on a clean place. Nothing starts in the air" loading="lazy" /></figure>
+<div>
+<ul>
+<li><strong>Ready to print</strong>, or what stops it.</li>
+<li><strong>The marks</strong>: all of them, how many show, how many the locked camera sees, and how wide the contacts are.</li>
+<li><strong>Contact area</strong>: how much of the part's surface the tips touch, in all and on places that show. Two settings with the same number of marks can differ a lot here, so compare this line too.</li>
+<li><strong>Nothing starts in the air.</strong> Every bit of the part is joined to something below it or held by a support. A spot that couldn't be held is marked red on the part, and the part is not ready.</li>
+</ul>
+</div>
+</div>
+<ul>
+<li><strong>The supports are closed solids beside the part.</strong> Your part goes into the file exactly as it was, every triangle of it. The supports are separate solids whose tips reach a hair into it, and the slicer prints them as one.</li>
+<li><strong>Short supports that stand on the part.</strong> Where nothing from the plate can get to a spot, a short post stands on the part below it. If you press Repair in your slicer, check they are still there afterward: some slicers throw small loose pieces away.</li>
+<li><strong>A wide flat on the film.</strong> On the Body one flat piece of 899 mm² lies on the film from 82.3 to 88.1 mm up, and the film pulls harder on a flat that wide. The tips under it are made for that, and the report gives the heights so you can slow the lift for those layers if your slicer lets you.</li>
+<li><strong>Tips with little to spare</strong>, and pillars that carry more than they should. Worth a look if your printer pulls hard.</li>
+<li><strong>A hollow closed all round.</strong> Some files come with one sealed inside. Resin stays in there and can crack the print later. <strong>Fill it</strong> makes the print solid there. If you hollow the part instead, that space becomes part of the new hollow, and a line under <strong>Holes</strong> says so if any of it <a href="#drain">won't drain</a>.</li>
+</ul>
+<figure class="shot-guide"><img src="assets/resin-guide/body-supports.jpg" width="900" height="771" alt="The body of the kit standing on a raft inside a cage of thin crossed supports, light blue" loading="lazy" /><figcaption>The Body: 333 marks, 53 where they show, none of them from the locked view.</figcaption></figure>
+<h3 id="repair">Repair first?</h3>
+<p>If the part's file has open edges, holes in the mesh that a slicer may close wrong, Chromatory asks before it makes anything.</p>
+<figure class="shot-guide"><img src="assets/resin-guide/repair-ask.jpg" width="1100" height="293" alt="A dialog: Repair Cthulhu_Body first? Cthulhu_Body has 90 open edges. A slicer may fill them wrong. Buttons: Cancel, Generate supports without repairing, Repair, save the scene and generate supports" loading="lazy" /><figcaption>The Body came with 90 open edges.</figcaption></figure>
+<p><strong>Repair, save the scene and generate supports</strong> runs the workbench's <a href="repair.html">Repair mesh</a>, keeps your paint, saves, and comes straight back to make the supports. For the Body all of that took about three minutes. <strong>Generate supports without repairing</strong> makes them on the part as it is.</p>
+<p>A repair changes the shape of the part, so supports you already made for a part that sits close to it may have to be made again. With a whole kit, use the button for every part instead: it asks about all the repairs first and then makes everything.</p>
+<h3 id="every">Every part at once</h3>
+<div class="side">
+<figure class="panel-shot"><img src="assets/resin-guide/every-said.jpg" width="640" height="543" alt="The summary after Generate supports for every part: Body ready to print, 333 marks, 53 where they show. Head, LeftWing, RightWing and Tentacle ready to print too, each with its marks" loading="lazy" /></figure>
+<div>
+<p><strong>Generate supports for every part</strong> at the top does every part on show that has none yet, one after another. A part you haven't stood yet gets the best way it found. If several parts need repairing, a box in the repair question, <strong>The same for the other parts</strong>, gives them all the same answer.</p>
+<p>At the end you get one line a part: ready to print, made but not ready and why, or not made. Here the base had its supports already. The other five parts, two of them repaired first, took five and a half minutes. You can go and paint in the meantime, or press <strong>Cancel</strong>.</p>
+</div>
+</div>
+<figure class="shot-guide"><img src="assets/resin-guide/plate.jpg" width="1200" height="824" alt="All six parts of the kit on the plate, each on a raft with crossed supports" loading="lazy" /><figcaption>The whole kit, supported and ready to save.</figcaption></figure>
+</section>
+
+<section id="tips"><h2>Put tips in or take them out</h2>
+<p>Chromatory puts every tip where it thinks best, but you know your printer and your model. Press <strong>Edit tips</strong>, then click the part where you want a tip, or click a tip to take it out. A tip you put in shows green. Each click is one step of <span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span>, and <kbd>Esc</kbd> ends the editing.</p>
+<p>For a single tip you can skip that button. Right-click a support close to where it touches and pick <strong>Take out this tip</strong>, or right-click the part and pick <strong>Put a tip here</strong>.</p>
+<p>After each click Chromatory plans the tips again with your change, which takes a few seconds on a big part. A tip you take out keeps Chromatory's tips 2 mm away from that spot from then on, and a tip you put in stays wherever a support can reach it. If none can, you are told. The line under the supports counts them, for example <em>With your changes: 225 marks, 70 where they show</em>.</p>
+<div class="pair">
+<figure><img src="assets/resin-guide/tip-removed.jpg" width="900" height="938" alt="The head after a tip was taken out: a red disc on the end of a tentacle" loading="lazy" /><figcaption>Taking out the wrong tip: the end of this tentacle would now start in mid-air.</figcaption></figure>
+<figure class="panel-shot"><img src="assets/resin-guide/tip-alert.jpg" width="640" height="309" alt="Removing a tip left 1 spot in mid-air, marked red. It would fall into the vat. Put the tip back, or put one in nearby. Spot 1: 4.89 square millimeters starts in the air. Put the tip back" loading="lazy" /><figcaption>You are told right away, with the way back beside it.</figcaption></figure>
+</div>
+<p><strong>Put the tip back</strong> brings back the tip that held it, or all of them if you took out several round that piece. Or put one in nearby. Nothing is fixed behind your back: until you do, the part isn't ready to print.</p>
+<p><strong>Undo all</strong>, there once you end the editing, puts every tip back the way Chromatory plans it. <strong>Generate supports</strong> and <strong>Save scene</strong> both keep your changes. Turn the part another way and the changes are let go, since they were for the old way. <span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> brings them back.</p>
+</section>
+
+<section id="hollow"><h2>Hollowing a big part</h2>
+<p>The base is a big lump of rock. Printed solid it takes 218 ml of resin, and every layer is a big flat slab that pulls hard on the film. That's the case for <strong>Hollow it</strong>: print the part as a shell instead.</p>
+<figure class="shot-guide"><img src="assets/resin-guide/base.jpg" width="1520" height="1168" alt="The base of the kit, a tall rocky column on a round plinth, standing on the plate" loading="lazy" /><figcaption>The base before hollowing.</figcaption></figure>
+<p>Before you press anything, the line under <strong>Hollow</strong> says what it would save:</p>
+<div class="says"><p>Hollowed with a 2 mm wall, it takes about 145.0 ml less resin, 66% of its 218.2 ml.</p></div>
+<p>Once the supports of a solid part are made, the line under <strong>Save</strong> suggests a hollow too, but only when it pays: at least 10 ml saved, and at least a quarter of the resin. A hollow needs at least one hole, and a plug for every hole that shows. That's a lot of work to save a few ml.</p>
+<div class="side">
+<figure class="panel-shot"><img src="assets/resin-guide/hollowed.jpg" width="640" height="634" alt="The panel after Hollow it: a 2.0 mm wall, Hole 1 at 44 mm, the X-ray button, and the lines Hollow with a 2 mm wall, 2.0 mm at its thinnest: 145 of 218.2 ml of resin saved, and In this orientation 18 spots inside the hollow would start in mid-air" loading="lazy" /></figure>
+<div>
+<p>What you get:</p>
+<ul>
+<li><strong>Only the print's copy is hollowed.</strong> The part in your painting stays exactly as it was.</li>
+<li><strong>The outside is untouched</strong>, apart from the holes. Everywhere else the surface goes into the file exactly as it was, so no detail is lost.</li>
+<li><strong>The wall you set is a minimum</strong>, from 1.2 to 4 mm. It gets thicker where Chromatory <a href="#closing">fills in a spot</a> that would print badly, and narrow places like a thin arm stay solid.</li>
+<li><strong>No supports go inside</strong>, unless you ask for them, because you can only get them out through a wide hole.</li>
+</ul>
+<p><strong>Solid</strong> takes the hollow away again.</p>
+</div>
+</div>
+<h3 id="holes">Holes, vents and plugs</h3>
+<p>Resin has to get out of the hollow and air has to get in, so a hollow needs holes. Chromatory proposes them for the way the part stands, near the plate first:</p>
+<ul>
+<li>If there's a flat face near the plate that won't show, like the underside of a base, that face gets one wide hole. It's half as wide as the hollow behind that face, and never under 6 mm. A hole like that drains the hollow by itself: air gets in round the resin running out, so there's no need for a vent. The base got a 44 mm hole in the bottom of its plinth. A face you cut to glue to another part gets a 6 mm hole instead, which leaves more surface for the glue.</li>
+<li>If there is no such face near the plate, it makes a 3 mm hole where the hollow comes nearest the plate, and a vent (a second hole, which lets air in) at the other end. Both go wherever they are least seen.</li>
+<li>Any arm of the hollow that holds 1 ml or more and would otherwise close over like a cup gets a hole at its lowest point too. Smaller pockets can be <a href="#closing">filled in instead</a>.</li>
+</ul>
+<p>Every hole that shows gets a <strong>plug</strong>, printed standing on the plate beside the part: the bit of skin the hole took out, on a stem that leaves a tenth of a millimeter of room all round. Leave the plug for last. With gloves on, let the resin out, wash the part inside and out, then let the washing liquid run out and the inside dry completely. Cure the inside through the open hole. Only then press the plug in with a drop of resin, and cure that. Resin or liquid shut in a hollow can crack the print later. A hole on a glued face gets no plug, since the join covers it. The round <strong>plug</strong> button on a hole's row turns its plug off or on.</p>
+<p>The Body shows the other case. Hollowed, it saves 14.8 of its 37.1 ml, and no hidden face near the plate has room for a wide hole, so it gets a 3 mm hole low down and a 3 mm vent at the top. The low one doesn't show, so only the vent gets a plug.</p>
+<h3 id="hole-size">When to go bigger</h3>
+<p>Chromatory's size is a starting point. Where the hole won't show, a bigger one is often better: the resin runs out faster, you can rinse the inside and see that it's clean, and light gets in to cure it. If you want supports inside the hollow, you need a hole your cutters fit through.</p>
+<p>Leave a rim wide enough to glue, or for the model to stand on. A hole too close to an edge isn't bored, and the panel says so. On a face that leans steeply, stay small, because the top edge of a wide hole would hang there with nothing under it.</p>
+<h3>Adding and moving holes</h3>
+<div class="side">
+<figure class="panel-shot"><img src="assets/resin-guide/holes-panel.jpg" width="640" height="561" alt="The Holes rows for the body: Add a hole pressed, a size box at 7.5 mm, Hole 1 and Vent 2 at 3 mm, each with a plug button, a pin and a cross. A red line says a pocket of 0.1 ml inside the hollow keeps its resin whichever hole you turn down" loading="lazy" /></figure>
+<div>
+<p>The holes are yours to change. Press <strong>Add a hole</strong>, hold <kbd>Ctrl</kbd> and scroll to the size you want (or type it in the box), and click where it should come out. The ring shows the hole's size on the part before you click.</p>
+<p>Each hole in the list has a box for its size (1 mm or more), a pin to move it and a cross to take it away. You can also right-click a hole on the part to do the same, or right-click anywhere else on it for <strong>Add a hole here</strong>. <strong>Proposed</strong> puts Chromatory's holes back.</p>
+<p>Boring a big part takes a few seconds. <strong>Cancel</strong> or <kbd>Esc</kbd> while it works takes the change back.</p>
+</div>
+</div>
+<figure class="shot-guide"><img src="assets/resin-guide/add-hole.jpg" width="1400" height="1000" alt="A teal ring on the side of the body showing where a 7.5 mm hole would go, with purple dots on the body" loading="lazy" /><figcaption>Adding a 7.5 mm hole to the Body. The purple dots mark spots inside the hollow that can be closed up.</figcaption></figure>
+<h3 id="drain">Will it drain?</h3>
+<p>Once it's printed you hold the part hole-down to let the resin out, tipping it about. The panel checks that for you:</p>
+<ul>
+<li><strong>A pocket that would keep its resin</strong> whichever hole you hold down is named, with how much it keeps and how high up it is. A hole at its lowest point lets it out.</li>
+<li><strong>A hole under 2 mm</strong> lets air in, but resin barely runs out of it.</li>
+<li><strong>One small hole</strong> drains slowly, since air has to get in the same way the resin leaves. A vent far from it helps, or make that hole 6 mm or more.</li>
+<li><strong>No hole near the plate</strong> is trouble while it prints. The end of the hollow nearest the plate, even if that's the top of the finished model, is then an upside-down cup: at every layer the film has to tear away from a sealed pocket of resin, which can rip the print off its supports. A red line under the holes says which part of the hollow that is, and where there is room for a hole, <strong>Add a hole there</strong> puts one in.</li>
+</ul>
+</section>
+
+<section id="closing"><h2>Closing up the bad spots</h2>
+<p>A hollow that drains fine can still print badly. A resin printer adds one layer at a time, starting at the plate, and every new bit of the hollow's ceiling needs something in the layer before it to hold on to. Once the part stands the way you want, Chromatory slices the hollow at the printer's layers and looks for three kinds of trouble:</p>
+<ul>
+<li><strong>A suction cup</strong>: a pocket that closes over before a hole opens it.</li>
+<li><strong>A trap</strong>: a pocket no hole ever opens.</li>
+<li><strong>A piece that would start in mid-air</strong>: a bit of the inside ceiling with nothing under it. It would print as a loose flake and end up in your vat.</li>
+</ul>
+<p>The base has 18 pieces in mid-air, where the rock juts out above the inside of the plinth, so it asks:</p>
+<div class="says"><p>In this orientation 18 spots inside the hollow would start in mid-air. Close them up? It uses 4.4 ml more resin.</p></div>
+<h3>See them with X-ray</h3>
+<p>Press <strong>X-ray</strong> on the Inside row. The part goes see-through, the hollow's wall shows faintly inside it, and solid shapes show what closing up adds:</p>
+<ul class="legend">
+<li><span class="dot violet"></span><strong>Purple</strong> is what it would add.</li>
+<li><span class="dot green"></span><strong>Green</strong> is what it added, once you've generated the supports.</li>
+<li><span class="dot gold"></span><strong>Gold</strong> is the one you point at, on the part or in the list, with a line saying what's wrong there.</li>
+</ul>
+<div class="pair">
+<figure><img src="assets/resin-guide/xray.jpg" width="760" height="901" alt="The base in X-ray: see-through, with purple solids inside the plinth, a wide round hole in the middle of the underside and small blue dots all over it" loading="lazy" /><figcaption>Before: the purple solids are what closing up would add. The big ring is the 44 mm hole, and the blue dots are where supports will touch.</figcaption></figure>
+<figure><img src="assets/resin-guide/xray-closed.jpg" width="760" height="901" alt="The base in X-ray on its raft, with blue supports round it and green solids inside the plinth" loading="lazy" /><figcaption>After Generate supports: closed up, in green.</figcaption></figure>
+</div>
+<p>Pointing works without the X-ray too, on the part or on a spot's row in the list.</p>
+<figure class="shot-guide"><img src="assets/resin-guide/xray-hover.jpg" width="900" height="900" alt="A close-up of the X-ray with the 44 mm hole, one solid lit gold and a label: 13 mm up, starts in mid-air, 37 square millimeters, closing up grows a ledge out of the wall under it" loading="lazy" /><figcaption>Point at one and it lights up gold, with what it is and what it will get. This one starts in mid-air 13 mm up, and gets a ledge.</figcaption></figure>
+<h3>Close them up when you generate supports</h3>
+<p><strong>Close them up</strong> fills a cup up to where it opens, and a trap completely. Under a piece in mid-air it grows the wall out into a ledge that the whole piece sits on. The ledge's underside slopes down to the nearest wall it can reach, somewhere between 20 and 45 degrees from level, whatever takes the least resin. Resin prints a slope like that without anything under it, so the inside stays smooth with no pillars standing in it.</p>
+<div class="side">
+<figure class="panel-shot"><img src="assets/resin-guide/closed-when.jpg" width="640" height="633" alt="Closed up when you generate supports: 18 pieces in mid-air, all with ledges. It uses 4.4 ml more resin. Below it, a list of Mid-air 1 to 3 with heights and a Leave open button each" loading="lazy" /></figure>
+<div>
+<p>Finding the spots is quick. Closing them up is the slow part, so that waits until you press <strong>Generate supports</strong>. Until then you can still move holes or change the wall, and the line just updates.</p>
+<p>Every spot has a row, from the lowest up, with what it will get and a <strong>Leave open</strong> button, in case you'd rather deal with one yourself.</p>
+</div>
+</div>
+<p>Then, when you generate the supports, it closes them up, checks the result again (up to four times, since a fix can leave a new small piece hanging) and then makes the supports. If you'd rather print the hollow as it is, press <strong>Leave them</strong> instead of <strong>Close them up</strong>. The report still names every spot left open.</p>
+<p>If you turn the part, different spots are in trouble. Chromatory drops the fixes it made for the old way, says so in the report, and asks you again.</p>
+<h3>Slope flat ceilings inside</h3>
+<p>Tick <strong>Slope flat ceilings inside</strong> on the Overhangs row and the check also finds every part of the inside ceiling flatter than 20 degrees from level, and puts a slope under each when the spots are closed up. A flat inside ceiling prints, but it sags and pulls. The slopes take more resin: closing up a 9 cm tall base with one very wide hole took about 6 ml with them and 3 ml without.</p>
+</section>
+
+<section id="islands"><h2>Pieces in mid-air: walls, pillars or supports</h2>
+<p>Most pieces in mid-air have a wall or a ceiling nearby to grow a ledge from. A few don't: the only thing under them is the floor of the hollow. A hollowed part gets one more row under Advanced, <strong>Islands inside</strong>, which says what holds those:</p>
+<div class="side">
+<figure class="panel-shot"><img src="assets/resin-guide/islands-panel.jpg" width="640" height="486" alt="Advanced open on a hollowed part, with Islands inside set to Pillars, 3 mm apart and auto mm thick" loading="lazy" /></figure>
+<div>
+<ul>
+<li><strong>Grow walls</strong> (the default): the wall grows out into a ledge under the piece, however far it has to reach.</li>
+<li><strong>Pillars</strong>: a round pillar stands on the floor under the piece. It keeps at least 3 mm from the walls, the ledges and the other pillars, so resin drains round it and a brush gets in. Where it can't, the piece gets a ledge. You set how far apart, and how thick.</li>
+<li><strong>Supports inside</strong>: an ordinary support tip inside the hollow. You will have to reach in and snip them off, so this is for a hollow with a wide hole.</li>
+</ul>
+</div>
+</div>
+<p>Pieces that a side wall or a ceiling can reach get a ledge whatever you pick. Here is what each choice did on the base, after <strong>Generate supports</strong>:</p>
+<table class="numbers">
+<tr><th>Islands inside</th><th>What closing up did</th><th>Extra resin</th></tr>
+<tr><td>Grow walls</td><td>28 pieces in mid-air, all on ledges, and 3 suction cups filled</td><td>4.6 ml</td></tr>
+<tr><td>Pillars</td><td>24 pieces: 23 on ledges, 1 on a pillar from the floor, and 3 suction cups filled</td><td>3.1 ml</td></tr>
+<tr><td>Supports inside</td><td>20 pieces: 16 on ledges, 4 held by tips inside</td><td>2.8 ml</td></tr>
+</table>
+<p class="note">The offer counted 18 pieces. A ledge can leave a new small piece or cup beside it, which gets closed too. That's why the final counts are a little higher, and differ from one choice to the next.</p>
+<div class="trio">
+<figure><img src="assets/resin-guide/islands-walls.jpg" width="900" height="640" alt="X-ray of the inside of the base plinth with green ledges, one of them a wide block standing on the floor of the hollow" loading="lazy" /><figcaption>Grow walls: one wide ledge from the floor.</figcaption></figure>
+<figure><img src="assets/resin-guide/islands-pillars.jpg" width="900" height="640" alt="The same view with a short green pillar and a smaller ledge instead of the block" loading="lazy" /><figcaption>Pillars: a pillar on the left, and a smaller ledge beside it.</figcaption></figure>
+<figure><img src="assets/resin-guide/islands-supports.jpg" width="900" height="640" alt="The same view with a thin support tip standing where the pillar was, and a flatter ledge beside it" loading="lazy" /><figcaption>Supports inside: thin tips you snip off later.</figcaption></figure>
+</div>
+<p>The differences are small here, since almost every piece has a wall nearby. On a wide, low hollow with a lot of ceiling far from the walls they matter more.</p>
+</section>
+
+<section id="layers"><h2>Look inside, layer by layer</h2>
+<p>Down the right edge of the stage is a slider with two handles, like a slicer's layer preview. Each reads its height above the plate and its layer, at 0.05 mm a layer. Drag the upper handle down and everything above it is cut away, so you look into the part from the top. Drag the lower one up and you can look in from underneath. With both, only the slice between them is left.</p>
+<figure class="shot-guide"><img src="assets/resin-guide/layers.jpg" width="900" height="748" alt="The hollowed base cut open 17 mm up by the layer slider: the wall is a tan ring with thicker ledges, the hollow inside is gray, a wide round hole in its floor shows the light blue raft below, and light blue supports stand round it" loading="lazy" /><figcaption>The base cut 17 mm up, at layer 341. The tan ring is the wall, thicker where ledges grew. The wide round hole in the floor lets the resin out, and the blue in it is the raft underneath.</figcaption></figure>
+<p>The cut goes through the print as it will print, hollow, holes, supports, the raft under them and plugs all together. Where it cuts through resin you see a flat face: tan for the part in hand, gray for the others, light blue for supports. Click a handle to use the keys: arrows move one layer, <kbd>Page Up</kbd> and <kbd>Page Down</kbd> one millimeter. <strong>Show all</strong> puts every layer back. Only the view is cut. The files you save are always whole.</p>
+<h3 id="pull">See the pull on the supports</h3>
+<p>Every layer sticks to the film a little, and lifting it off pulls on the supports. The more of the part a layer cures, the harder it pulls. Press <strong>Pull</strong> under the slider and a curve beside it shows the pull at every height. The weight above the curve is the strongest pull of all. The dots on the part show how much each tip carries, from small and blue for little to large and pink for the most.</p>
+<p>The pull is an estimate, worked out from the area each layer cures. Your film, resin and lift speed change the real one, which is why Chromatory aims to make each tip several times stronger than it should need to be.</p>
+<p>To see how strong a tip is, point at it: "0.42 mm wide, holds up to about 170 g (6.0 oz)" means it would take about that weight, hung from the tip, to break it before you cure the print.</p>
+</section>
+
+<section id="save"><h2>Save and slice</h2>
+<p><strong>Save STL</strong> writes the part in hand, standing as it does here, with its supports and, if you hollowed it, its holes and plugs. <strong>Each part to files</strong> writes one file for every part that has supports. The Save row tells you what you're about to print, for example for the hollowed base:</p>
+<div class="says"><p>113 x 112 x 97 mm with its supports, about 90.4 ml of resin, 15.6 ml of it supports.</p></div>
+<ol>
+<li>Open the files in your resin slicer.</li>
+<li>Set the exposure for your printer and resin. The supports are sized for layers of 0.03 to 0.05 mm.</li>
+<li>Don't add supports there, and don't turn the parts: everything above was worked out for the way they stand.</li>
+<li>Every printer and resin is a bit different, so print one small part of a kit first. After that, put as many on the plate as fit.</li>
+</ol>
+<p>A part prints at the size it has in your scene. If you change its size, cut it or repair it, its supports have to be made again, and the list says so. <strong>Save scene</strong> keeps how each part stands, its clean places, its contacts, its hollow and holes and your tip changes with the scene.</p>
+<h3 id="trial">In the free trial</h3>
+<p>Supports are generated and shown exactly as here, and you can save <strong>10 different files with supports</strong> for free, enough to print some and judge them before you buy. Saving the same file again doesn't use up another one. A color print's 3MF that brings supports counts as one of the same ten. The line at the top of the window counts them down.</p>
+<p>If a part came with supports by its sculptor, theirs are still worth trying first. A lot of what Chromatory does was learned from sculptors who support their files well.</p>
+</section>
+
+<section id="compare"><h2>The same rat in CHITUBOX, Lychee and Chromatory</h2>
+<p>This is the Rat Monstrosity by NS Miniatures, hollowed with a 2 mm wall and one hole. Each program got the same model at the same angle and made supports for it. First, what holds it up while it prints:</p>
+<div class="compare">
+<figure><img src="assets/resin-guide/rat-supports-chitubox.jpg" width="584" height="584" loading="lazy" alt="The rat standing on the supports CHITUBOX made" /><figcaption><strong>CHITUBOX</strong> <span class="how">Magic Support</span> <span class="count">14.8 ml</span> of resin in the supports</figcaption></figure>
+<figure><img src="assets/resin-guide/rat-supports-lychee.jpg" width="584" height="584" loading="lazy" alt="The rat standing on the supports Lychee made" /><figcaption><strong>Lychee</strong> <span class="how">Classic auto supports</span> <span class="count">16.0 ml</span> of resin in the supports</figcaption></figure>
+<figure><img src="assets/resin-guide/rat-supports-chromatory.jpg" width="584" height="584" loading="lazy" alt="The rat standing on the supports Chromatory made" /><figcaption><strong>Chromatory</strong> <span class="how">Resin supports</span> <span class="count">6.9 ml</span> of resin in the supports</figcaption></figure>
+</div>
+<p>And every spot where those supports touch it. <span class="dot orange"></span>On the orange ones the mark would show on the finished model. <span class="dot teal"></span>The green ones are hidden, or in sight from only a few directions.</p>
+<div class="compare">
+<figure><img src="assets/resin-guide/rat-marks-chitubox.jpg" width="584" height="572" loading="lazy" alt="The rat without its supports, with an orange dot on each of the 276 marks that show and a small green dot on the others: CHITUBOX" /><figcaption><strong>CHITUBOX</strong> <span class="how">Magic Support</span> <span class="count">276</span> marks that show, of 642 on the outside</figcaption></figure>
+<figure><img src="assets/resin-guide/rat-marks-lychee.jpg" width="584" height="572" loading="lazy" alt="The rat without its supports, with an orange dot on each of the 216 marks that show and a small green dot on the others: Lychee" /><figcaption><strong>Lychee</strong> <span class="how">Classic auto supports</span> <span class="count">216</span> marks that show, of 482 on the outside</figcaption></figure>
+<figure><img src="assets/resin-guide/rat-marks-chromatory.jpg" width="584" height="572" loading="lazy" alt="The rat without its supports, with an orange dot on each of the 73 marks that show and a small green dot on the others: Chromatory" /><figcaption><strong>Chromatory</strong> <span class="how">Resin supports</span> <span class="count">73</span> marks that show, of 628 on the outside</figcaption></figure>
+</div>
+<table class="numbers">
+<tr><th>Rat Monstrosity, hollowed</th><th>CHITUBOX</th><th>Lychee</th><th>Chromatory</th></tr>
+<tr><td>Marks that show</td><td>276</td><td>216</td><td>73</td></tr>
+<tr><td>All marks on the outside</td><td>642</td><td>482</td><td>628</td></tr>
+<tr><td>Surface the marks that show cover, together</td><td>79.7 mm²</td><td>84.4 mm²</td><td>11.6 mm²</td></tr>
+<tr><td>Resin in the supports</td><td>14.8 ml</td><td>16.0 ml</td><td>6.9 ml</td></tr>
+<tr><td>Width of the middle mark, half are smaller</td><td>0.56 mm</td><td>0.58 mm</td><td>0.23 mm</td></tr>
+</table>
+<h3>How we counted, and what to keep in mind</h3>
+<ul>
+<li>Chromatory's checker read all three finished files the same way on December 29, 2026. A mark is a spot where support resin touches the model. It shows if you can see it from 30% or more of the directions you'd look from.</li>
+<li><strong>Settings.</strong> CHITUBOX 1.4.1: Magic Support with the Magic Profile for the Photon P1 Max. Lychee 7.5.5: the free version, Classic auto supports, Medium preset. We didn't try the paid Plus supports. Chromatory: the smallest tip lowered from the usual 0.20 to 0.15 mm.</li>
+<li><strong>Lychee made the fewest marks.</strong> On the outside Chromatory made about as many as CHITUBOX, but fewer of them where they show, and with thinner tips.</li>
+<li><strong>Chromatory picked the angle</strong> for all three. At another angle the others could do better or worse.</li>
+<li>CHITUBOX and Lychee also put supports inside the hollow. That resin is counted. Their marks in there, 165 and 112, are left out of the table.</li>
+<li>On this rat Chromatory reported one support it could not place.</li>
+<li><strong>None of these three files has been printed yet.</strong> The numbers are counts from the files, and they don't say which one holds best. A thinner tip leaves a smaller mark, but it also holds less.</li>
+<li>It is one model. Another one will give other numbers.</li>
+</ul>
+</section>
+
+<section id="trouble"><h2>If it goes wrong</h2>
+<ul>
+<li><strong>Every way to stand it reads "0 marks show".</strong> The parts of your scene sit inside one another, so each hides the other. Move them apart on the workbench, save the scene, and they are counted again.</li>
+<li><strong>The part is made but "not ready".</strong> The report says why, in red. A red spot on the part needs a tip nearby or another way to stand. Open edges need <a href="repair.html">Repair</a> first.</li>
+<li><strong>The list says "make again" beside a part.</strong> You changed its size, cut it, repaired it, turned it in the scene, moved it or a part close beside it, or changed the locked view or its lights since. Press <strong>Generate supports</strong> again.</li>
+<li><strong>Supports let go of the print.</strong> Raise the contact's percent or the peel force for that printer, one step at a time. If the report named a wide flat on the film, slow the lift for those layers.</li>
+<li><strong>The marks are too big to clean up.</strong> Try another line of the <strong>Stand</strong> list first, then <strong>Round tips only</strong> or a lower <strong>Largest</strong>. Turning the percent down makes every mark smaller, but the tips hold less.</li>
+<li><strong>A support won't go where you clicked.</strong> A tip on a face that looks up, or where no support can reach, is left out and you are told. <strong>Take it away</strong> drops it from your list.</li>
+<li><strong>A hole won't go where you clicked.</strong> There is no hollow behind it, it would cut across an edge or another hole, or the skin slants too much for a hole that wide. It is left out, never moved, and the report says why. Try a smaller one, or a flatter spot.</li>
+<li><strong>Small posts are gone in the slicer.</strong> Its Repair threw them away as loose pieces. Load the file again and don't repair it there.</li>
+<li><strong>X-ray is grayed out.</strong> The app no longer has the picture of the inside. Press <strong>Generate supports</strong> and it comes back.</li>
+</ul>
+</section>
+
+<section id="more"><h2>More guides</h2>
+<ul>
+<li><a href="workbench.html">The workbench</a>: put the kit together first, so the count knows what hides what.</li>
+<li><a href="cutting.html">Cutting</a>: a part that won't stand well in one piece often does in two.</li>
+<li><a href="repair.html">Repair</a>: what Repair mesh does to open edges.</li>
+<li><a href="fdm-supports.html">Supports for an FDM print</a>: the same stage with the other printer.</li>
+</ul>
+</section>
+
+</div>
+<p class="credit-line">Cthulhu Awakened, sculpt by NS Miniatures.</p>
+<!-- /content -->
+<nav class="guide-step" aria-label="Next guide"><a class="g-d" href="filaments.html"><small>Before this</small><span class="chip">D3</span> Filaments and test chips</a><a class="g-e" href="phone.html"><small>Next</small><span class="chip">E1</span> Your phone</a></nav>
+</main>
+<nav class="guide-toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#stage">The plate</a></li><li><a href="#stand">How a part stands</a></li><li><a href="#marks">Marks that show, marks that hide</a></li><li><a href="#locked">Weighting toward your locked view</a></li><li><a href="#clean">Places to keep clean</a></li><li><a href="#physics">The physics: where each tip goes and how big it is</a></li><li><a href="#contacts">How the supports touch</a></li><li><a href="#generate">Generate supports and read the report</a></li><li><a href="#tips">Put tips in or take them out</a></li><li><a href="#hollow">Hollowing a big part</a></li><li><a href="#closing">Closing up the bad spots</a></li><li><a href="#islands">Pieces in mid-air: walls, pillars or supports</a></li><li><a href="#layers">Look inside, layer by layer</a></li><li><a href="#save">Save and slice</a></li><li><a href="#compare">The same rat in CHITUBOX, Lychee and Chromatory</a></li><li><a href="#trouble">If it goes wrong</a></li></ol></nav>
+</div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a>
+      <p class="credits">&copy; <span id="yr"></span> Chromatory. <span data-credits>Miniature shown, with thanks to its sculptor: Cthulhu Awakened by NS Miniatures.</span></p>
+    </div>
+    <div class="links">
+      <span>
+        <a href="guides.html">Guides</a>
+        <a href="tutorials.html">Videos</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:support@chromatory.com">Support</a>
+        <a href="https://discord.gg/UExX6gPhwM" target="_blank" rel="noopener">Discord</a>
+      </span>
+      <span>
+        <a href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener">Microsoft Store</a>
+        <a href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">itch.io</a>
+      </span>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body></html>

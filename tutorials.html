@@ -19,10 +19,7 @@
 <meta name="twitter:image" content="https://chromatory.com/assets/v2-hero.jpg" />
 <meta name="theme-color" content="#0b0d0f" />
 <link rel="icon" href="assets/chromatory-icon.png" />
-
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="assets/site.css" />
 <!-- Cloudflare Web Analytics (cookieless, no consent banner) -->
 <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "ab1ea526538d40adb19aada8721da039"}'>
@@ -30,14 +27,10 @@
 <!-- End Cloudflare Web Analytics -->
 </head>
 <body><a class="skip" href="#content">Skip to content</a>
-<header class="nav">
-<div class="wrap"><a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a>
-<nav aria-label="Main navigation"><a href="./">Overview</a><a href="tutorials.html" aria-current="page">Tutorials</a><a class="btn primary" href="./#get">Get Chromatory</a>
-</nav>
-</div>
-</header>
+<header class="nav"><div class="wrap"><a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a><nav aria-label="Main navigation"><a href="./">Overview</a><a href="guides.html">Guides</a><a href="tutorials.html" aria-current="page">Videos</a><a class="btn primary" href="./#get">Get Chromatory</a></nav></div></header>
 <main id="content" class="wrap">
-<div class="page-heading" id="top"><p class="eyebrow">Learn Chromatory</p><h1>Tutorials and demonstrations</h1><p>Getting Started walks through adding paints, creating a project and loading a model. After that, choose the task you want to try.</p>
+<!-- content -->
+<div class="page-heading" id="top"><h1>Tutorials and demonstrations</h1><p>Getting Started walks through adding paints, creating a project and loading a model. After that, choose the task you want to try. Each tutorial has a written guide to go with it.</p>
 <nav class="lesson-nav" aria-label="Tutorial topics"><a href="#painting">Painting and planning</a><a href="#assembly">Model preparation</a><a href="#trailers">Feature trailers</a>
 </nav>
 </div>
@@ -49,13 +42,15 @@
         <h3>Getting Started<small data-length-of="v2-tutorial-getting-started">2:13</small></h3>
         <p>Add your paints, make a project, load a model and put a light on it.</p>
         <p class="by">Laura Bust, sculpt by Nerikson</p>
+        <p class="read"><a href="getting-started.html">Read the guide: Getting started</a></p>
       </article>
 <article class="lesson" id="painting-tutorial">
         <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-painting-materials.jpg" src="assets/v2-tutorial-painting-materials.mp4" aria-label="Tutorial: Painting Materials"></video>
 </div>
         <h3>Painting Materials<small data-length-of="v2-tutorial-painting-materials">1:52</small></h3>
-        <p>Fill the big areas of a bare sculpt and brush in the details. Then change a colour, blend two areas and give one a gloss finish.</p>
+        <p>Fill the big areas of a bare sculpt and brush in the details. Then change a color, blend two areas and give one a gloss finish.</p>
         <p class="by">Cthulhu Awakened, sculpt by NS Miniatures</p>
+        <p class="read"><a href="painting-areas.html">Read the guide: Painting areas</a></p>
       </article>
 <article class="lesson" id="paint-by-numbers">
         <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-paint-by-numbers.jpg" src="assets/v2-tutorial-paint-by-numbers.mp4" aria-label="Tutorial: paint by numbers"></video>
@@ -63,10 +58,11 @@
         <h3>Paint by numbers<small data-length-of="v2-tutorial-paint-by-numbers">1:43</small></h3>
         <p>Make a numbered painting guide using paints you own.</p>
         <p class="by">The Price of Magic, sculpt by Nerikson</p>
+        <p class="read"><a href="paint-by-numbers.html">Read the guide: Paint by numbers</a></p>
       </article>
 </div>
 </section>
-<section class="tutorial-section" id="assembly"><h2>Model preparation</h2><p class="section-intro">Start with Patch open holes if the mesh has a break in its surface. Joining parts and Make solid follow the same kit from separate pieces to one solid.</p>
+<section class="tutorial-section" id="assembly"><h2>Model preparation</h2><p class="section-intro">For a hole in the surface, watch Patch open holes. For a sealed pocket inside the model, watch Fill cavities. Joining parts and Make solid follow the same kit from separate pieces to one solid.</p>
 <div class="lessons">
 <article class="lesson" id="review-openings">
         <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-review-openings.jpg" src="assets/v2-tutorial-review-openings.mp4" aria-label="Tutorial: Patch open holes"></video>
@@ -74,20 +70,23 @@
         <h3>Patch open holes<small data-length-of="v2-tutorial-review-openings">1:08</small></h3>
         <p>Preview four patches on the Jenny Barnes sculpt and choose which holes to close.</p>
         <p class="by">Jenny Barnes, sculpt by Loot Studios</p>
+        <p class="read"><a href="repair.html">Read the guide: Repairing a mesh</a></p>
       </article>
 <article class="lesson" id="joining-parts">
         <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-joining-parts.jpg" src="assets/v2-tutorial-joining-parts.mp4" aria-label="Tutorial: joining parts"></video>
 </div>
         <h3>Joining parts<small data-length-of="v2-tutorial-joining-parts">1:51</small></h3>
         <p>Align the parts of a kit and merge them into one model.</p>
-        <p class="by">Cthulhu kit</p>
+        <p class="by">Cthulhu Awakened, sculpt by NS Miniatures</p>
+        <p class="read"><a href="workbench.html">Read the guide: The workbench</a></p>
       </article>
 <article class="lesson" id="make-solid">
         <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-make-solid.jpg" src="assets/v2-tutorial-make-solid.mp4" aria-label="Tutorial: Make solid"></video>
 </div>
         <h3>Make solid<small data-length-of="v2-tutorial-make-solid">1:45</small></h3>
-        <p>Turn a merged kit into one closed solid for the printer. It follows on from Joining parts.</p>
-        <p class="by">Cthulhu kit</p>
+        <p>Take the merged kit from Joining parts and turn it into one closed solid for the printer.</p>
+        <p class="by">Cthulhu Awakened, sculpt by NS Miniatures</p>
+        <p class="read"><a href="repair.html">Read the guide: Repairing a mesh</a></p>
       </article>
 <article class="lesson" id="fill-cavities">
         <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-fill-cavities.jpg" src="assets/v2-tutorial-fill-cavities.mp4" aria-label="Tutorial: Fill cavities"></video>
@@ -95,13 +94,15 @@
         <h3>Fill cavities<small data-length-of="v2-tutorial-fill-cavities">1:39</small></h3>
         <p>Find the sealed pockets of air inside a model and fill the ones you pick.</p>
         <p class="by">Jenny Barnes, sculpt by Loot Studios</p>
+        <p class="read"><a href="repair.html">Read the guide: Repairing a mesh</a></p>
       </article>
 <article class="lesson" id="channels">
         <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-channels.jpg" src="assets/v2-tutorial-channels.mp4" aria-label="Tutorial: channels"></video>
 </div>
         <h3>Channels<small data-length-of="v2-tutorial-channels">1:55</small></h3>
-        <p>Make a channel for a wire, fibre optic or pin.</p>
+        <p>Make a channel for a wire, fiber optic or pin.</p>
         <p class="by">First Stirring, sculpt by NS Miniatures</p>
+        <p class="read"><a href="channels.html">Read the guide: Channels and magnets</a></p>
       </article>
 <article class="lesson" id="scissor-cut">
         <div class="media"><video controls playsinline preload="none" poster="assets/v2-tutorial-scissor-cut.jpg" src="assets/v2-tutorial-scissor-cut.mp4" aria-label="Tutorial: scissor cut and the alignment pin"></video>
@@ -109,11 +110,12 @@
         <h3>Scissor cut and the alignment pin<small data-length-of="v2-tutorial-scissor-cut">2:38</small></h3>
         <p>Split a painted model and add a pin to align the printed pieces.</p>
         <p class="by">Sereniel, sculpt by spiffcow</p>
+        <p class="read"><a href="cutting.html">Read the guide: Cutting a model</a></p>
       </article>
 </div>
 </section>
 <section class="tutorial-section" id="trailers">
-  <h2>Feature trailers</h2><p class="section-intro">See how to place lights for non-metallic metal (NMM) and object-source lighting (OSL), or choose a demonstration below.</p>
+  <h2>Feature trailers</h2><p class="section-intro">Short demonstrations of lighting in the studio, paint by numbers, assembly and the phone. The last one puts non-metallic metal (NMM) on a filament (FDM) print. The sculpts in them: The Price of Magic by Nerikson (studio, paint by numbers and phone), Lord Celestian Prime by Rescale Miniatures (studio), Sereniel by spiffcow (assembly) and Celestial Champion by Rescale Miniatures (NMM).</p>
 <div class="trailer-body">
 
     <div class="films" role="group" aria-label="Choose a trailer">
@@ -128,7 +130,7 @@
     </div>
   </div>
 </section>
-<p class="section-link"><a href="./#get">Get Chromatory for Windows</a></p>
+<!-- /content -->
 </main>
 <footer>
   <div class="wrap">
@@ -137,9 +139,9 @@
       <p class="credits">&copy; <span id="yr"></span> Chromatory. <span data-credits>Miniatures shown, with thanks to their sculptors: The Price of Magic and Laura Bust by Nerikson, Lord Celestian Prime and Celestial Champion by Rescale Miniatures, Sereniel by spiffcow, First Stirring and Cthulhu Awakened by NS Miniatures, Jenny Barnes by Loot Studios.</span></p>
     </div>
     <div class="links">
-      <!-- two groups, so a narrow screen breaks the row between them and not before the last link -->
       <span>
-        <a href="tutorials.html">Tutorials</a>
+        <a href="guides.html">Guides</a>
+        <a href="tutorials.html">Videos</a>
         <a href="privacy.html">Privacy</a>
         <a href="mailto:support@chromatory.com">Support</a>
         <a href="https://discord.gg/UExX6gPhwM" target="_blank" rel="noopener">Discord</a>
@@ -151,6 +153,5 @@
     </div>
   </div>
 </footer>
-
-<script src="assets/site.js">
-</script></body></html>
+<script src="assets/site.js"></script>
+</body></html>

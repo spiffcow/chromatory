@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8" />
@@ -7,37 +7,17 @@
 <meta name="description" content="What Chromatory and re-Support do with your data. It is kept on your PC, and this page lists when they go online, what is sent and why." />
 <link rel="canonical" href="https://chromatory.com/privacy.html" />
 <link rel="icon" href="assets/chromatory-icon.png" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Inter:wght@400;600&display=swap" rel="stylesheet" />
-<style>
-  :root { --bg:#0b0d0f; --rule:#252b31; --ink:#f1ece3; --text:#c9d1d8; --dim:#8696a2; --teal:#3be4e7; }
-  * { box-sizing:border-box }
-  body { margin:0; background:var(--bg); color:var(--text); font:16.5px/1.62 Inter, "Segoe UI", system-ui, -apple-system, sans-serif; }
-  .wrap { max-width:70ch; margin:0 auto; padding:40px 24px 80px; }
-  a { color:var(--teal); text-decoration:none }
-  a:hover { text-decoration:underline }
-  a:focus-visible { outline:2px solid var(--teal); outline-offset:3px }
-  h1, h2 { font-family:Poppins, Inter, sans-serif; color:var(--ink); font-weight:600; line-height:1.2; }
-  h1 { font-size:clamp(28px,4vw,38px); margin:0 0 14px; }
-  h2 { font-size:20px; margin:0 0 12px; padding-top:30px; border-top:1px solid var(--rule); }
-  section { margin-top:34px }
-  .brand { display:inline-flex; align-items:center; gap:10px; color:var(--ink); font-family:Poppins, sans-serif; font-weight:600; letter-spacing:.14em; font-size:14.5px; margin-bottom:40px; }
-  .brand img { width:28px; height:28px; }
-  .lede { font-size:18px; margin:0; }
-  ul { padding-left:20px; margin:0 } li { margin:10px 0; }
-  b, strong { color:var(--ink); font-weight:600 }
-  code { font:14px Consolas, monospace; color:var(--ink); }
-  .dim { color:var(--dim); font-size:14px; margin-top:40px }
-</style>
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="stylesheet" href="assets/guide.css" />
 </head>
-<body>
-<div class="wrap">
-  <a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" /> CHROMATORY</a>
-
-  <h1>Privacy</h1>
-<p class="lede">Chromatory runs on your PC and keeps your models, your paint library, your projects and your photos there. This page explains when data leaves your PC, what is sent and who gets it. AI is entirely optional. There is no account to sign in to, and no telemetry. For the program that checks and makes print supports, see <a href="#re-support">re-Support</a>.</p>
-
+<body><a class="skip" href="#content">Skip to content</a>
+<header class="nav"><div class="wrap"><a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a><nav aria-label="Main navigation"><a href="./">Overview</a><a href="guides.html">Guides</a><a href="tutorials.html">Videos</a><a class="btn primary" href="./#get">Get Chromatory</a></nav></div></header>
+<main id="content" class="wrap">
+<!-- content -->
+<div class="page-heading"><h1>Privacy</h1>
+<p class="lead">Chromatory runs on your PC and keeps your models, your paint library, your projects and your photos there. This page explains when data leaves your PC, what is sent and who gets it. AI is entirely optional. There is no account to sign in to, and no telemetry. For the program that checks and makes print supports, see <a href="#re-support">re-Support</a>.</p></div>
+<div class="guide">
 <section id="stays"><h2>What Chromatory keeps on your computer</h2>
 <ul>
 <li>Every model file you load, every render, every project, painting log and photo.</li>
@@ -64,12 +44,12 @@
 <li><strong>Cloud AI, only if you set it up.</strong> Chromatory can use an AI provider with your key or your subscription. What you ask goes to that provider, under its privacy terms, together with what the assistant needs to answer: photos or colors you attach, pictures of your model for the tools that work from them, your painting profile, the project's notes and steps, and the paints on your shelf. You can use a local model instead.</li>
 <li><strong>An assistant you connect.</strong> If you connect Claude, Codex or another assistant to Chromatory, it can read what its tools return, such as your paints and projects, and that goes to the assistant's provider.</li>
 <li><strong>Photographing a paint label.</strong> The AI model you chose for photos reads the label. If it is a cloud model, the photo goes to that provider. When an artist paint's label doesn't give the pigments, the app looks them up: the brand, the range and the color name go to the DuckDuckGo search engine, and the app opens the maker's or a shop's page about that paint. If that finds nothing, it asks your AI model. The search also happens with a local model, and when an assistant looks up the pigments of a paint on your shelf.</li>
-<li><strong>Software you ask for.</strong> When you press the button for it, Chromatory downloads Blender from a mirror listed on blender.org and checks it against its published checksum. It can also fetch the Blender add-on and its packages, Ollama and the local models you pick, and, in the version from itch.io, the Claude Code or Codex command line program from its maker. The installer offers local AI programs as an option too.</li>
+<li><strong>Software you ask for.</strong> When you press the button for it, Chromatory downloads Blender from a mirror listed on blender.org and checks it against its published checksum. It can also fetch the Blender add-on and its packages, Ollama and the local models you pick, and, in the version from itch.io, the Claude Code, Codex or Antigravity command line program from its maker. The installer offers local AI programs as an option too.</li>
 <li><strong>Spoolman.</strong> If you import filaments from a Spoolman server, the app talks to the address you type.</li>
 <li><strong>Your phone.</strong> Pairing a phone happens on your home network with a short-lived code shown on your screen. The phone talks directly to your PC, with no server in between.</li>
 </ul></section>
 <section id="re-support"><h2>re-Support</h2>
-<p>re-Support checks the supports on a model before you print it and can make new ones. It sends nothing over the internet, and there is no account. You can buy it separately in the Microsoft Store. The copy that comes with Chromatory Pro has no trial and shows no ads.</p>
+<p>re-Support checks the supports on a model before you print it and can make new ones. It sends nothing over the internet, and there is no account. You can buy it separately in the Microsoft Store.</p>
 <ul>
 <li><strong>Your files stay on your PC.</strong> re-Support opens the models you pick, works on them on your computer and saves where you tell it to.</li>
 <li><strong>What it keeps.</strong> Your settings and an error log, which includes file names. It also keeps copies of models it has read and supports it has made, so they open faster next time. All of that is in one folder on your PC. If you uninstall the Microsoft Store version, Windows deletes that folder.</li>
@@ -81,7 +61,30 @@
 <p>Neither program reports anything to the developer, and there are no analytics in them. If you choose a cloud model, the data it needs goes to its provider. A local model works on your PC. An outside assistant you connect can send what it reads in Chromatory to its provider. If you ask for help, the developer gets what you write and the files you choose to send. Purchases are handled by the store you bought it from, under that store's terms.</p></section>
 <section id="questions"><h2>Questions</h2>
 <p>Write to <a href="mailto:support@chromatory.com">support@chromatory.com</a>, or ask on the <a href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">Chromatory page on itch.io</a> or the <a href="https://discord.gg/UExX6gPhwM" target="_blank" rel="noopener">Chromatory Discord</a>. The Report a problem page in the app makes the support bundle and links to the Discord.</p>
-<p class="dim">Last updated 29 December 2026.</p></section>
+<p class="note">Last updated 29 December 2026.</p></section>
 </div>
-</body>
-</html>
+<!-- /content -->
+</main>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a>
+      <p class="credits">&copy; <span id="yr"></span> Chromatory.</p>
+    </div>
+    <div class="links">
+      <span>
+        <a href="guides.html">Guides</a>
+        <a href="tutorials.html">Videos</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:support@chromatory.com">Support</a>
+        <a href="https://discord.gg/UExX6gPhwM" target="_blank" rel="noopener">Discord</a>
+      </span>
+      <span>
+        <a href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener">Microsoft Store</a>
+        <a href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">itch.io</a>
+      </span>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body></html>

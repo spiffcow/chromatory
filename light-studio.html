@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Light Studio guide: light it before you paint it | Chromatory</title>
+<meta name="description" content="A tour of the Chromatory Light Studio: the window, scenes and drafts, four looks, ray tracing, the unpainted surface, parts, captures, scene files and the AI paint mockup. Shown on The Price of Magic by Nerikson." />
+<link rel="canonical" href="https://chromatory.com/light-studio.html" />
+<meta property="og:title" content="Light it before you paint it: the Chromatory Light Studio" />
+<meta property="og:description" content="Try a scheme on screen, move the lights, and see it before you open a pot. Shown on The Price of Magic by Nerikson." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://chromatory.com/light-studio.html" />
+<meta property="og:site_name" content="Chromatory" />
+<meta property="og:image" content="https://chromatory.com/assets/light-studio-guide/workbench.jpg" />
+<meta property="og:image:alt" content="The Price of Magic by Nerikson, painted and ray traced in the Chromatory Light Studio, with the Lights view open" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#0b0d0f" />
+<link rel="icon" href="assets/chromatory-icon.png" />
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="stylesheet" href="assets/guide.css" />
+</head>
+<body class="guide-page g-b"><a class="skip" href="#content">Skip to content</a>
+<header class="nav"><div class="wrap"><a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a><nav aria-label="Main navigation"><a href="./">Overview</a><a href="guides.html" aria-current="page">Guides</a><a href="tutorials.html">Videos</a><a class="btn primary" href="./#get">Get Chromatory</a></nav></div></header>
+<div class="guide-layout">
+<details class="guide-list" open><summary>All guides</summary><nav aria-label="Guides"><p>Start here</p><ul><li><a class="g-a" href="getting-started.html"><span class="chip">A1</span> Getting started</a></li><li><a class="g-a" href="paints.html"><span class="chip">A2</span> Your paints</a></li><li><a class="g-a" href="color-matching.html"><span class="chip">A3</span> Color matching</a></li><li><a class="g-a" href="projects.html"><span class="chip">A4</span> Projects</a></li></ul><p>Plan the paint</p><ul><li><a class="g-b" href="light-studio.html" aria-current="page"><span class="chip">B1</span> The Light Studio</a></li><li><a class="g-b" href="painting-areas.html"><span class="chip">B2</span> Painting areas</a></li><li><a class="g-b" href="lighting.html"><span class="chip">B3</span> Light for NMM and OSL</a></li><li><a class="g-b" href="paint-by-numbers.html"><span class="chip">B4</span> Paint by numbers</a></li><li><a class="g-b" href="decals-and-masks.html"><span class="chip">B5</span> Decals and masks</a></li></ul><p>Prepare the model</p><ul><li><a class="g-c" href="workbench.html"><span class="chip">C1</span> The workbench</a></li><li><a class="g-c" href="cutting.html"><span class="chip">C2</span> Cutting a model</a></li><li><a class="g-c" href="repair.html"><span class="chip">C3</span> Repairing a mesh</a></li><li><a class="g-c" href="channels.html"><span class="chip">C4</span> Channels and magnets</a></li></ul><p>Print it</p><ul><li><a class="g-d" href="fdm-printing.html"><span class="chip">D1</span> FDM color printing</a></li><li><a class="g-d" href="fdm-supports.html"><span class="chip">D2</span> Supports for FDM</a></li><li><a class="g-d" href="filaments.html"><span class="chip">D3</span> Filaments and test chips</a></li><li><a class="g-d" href="resin-printing.html"><span class="chip">D4</span> Supports for resin</a></li></ul><p>Around the desk</p><ul><li><a class="g-e" href="phone.html"><span class="chip">E1</span> Your phone</a></li><li><a class="g-e" href="assistant.html"><span class="chip">E2</span> The assistant</a></li><li><a class="g-e" href="keyboard.html"><span class="chip">E3</span> Keyboard shortcuts</a></li><li><a class="g-e" href="your-data.html"><span class="chip">E4</span> Your data and backups</a></li></ul></nav></details>
+<main id="content">
+<p class="guide-code"><span class="chip">B1</span> The Light Studio</p>
+<details class="guide-here"><summary>On this page</summary><ol><li><a href="#workbench">The window</a></li><li><a href="#around">Getting around</a></li><li><a href="#saving">Scenes, saving and drafts</a></li><li><a href="#jobs">Paint it, light it, plan it</a></li><li><a href="#look">Four looks</a></li><li><a href="#traced">Ray traced</a></li><li><a href="#bare">What unpainted looks like</a></li><li><a href="#parts">Parts</a></li><li><a href="#capture">Take a picture</a></li><li><a href="#mockup">AI paint mockup</a></li><li><a href="#scenefile">Take a scene to another computer</a></li><li><a href="#wrong">If it goes wrong</a></li></ol></details>
+<!-- content -->
+<div class="page-heading guide" id="top"><h1>Light it before you paint it</h1>
+<p>In the Light Studio you paint and light a model on screen before a brush touches it. You can try three color schemes in an evening and throw two away. The saved scene stays as it is until you press <strong>Save scene</strong>, so go ahead and play. To keep the old scheme as well, <a href="#saving">copy the scene first</a>.</p>
+<p>This page is the tour: the window, scenes, looks, parts and pictures. The big jobs have a guide each, and there is a <a href="#jobs">list of them</a> further down. Most pictures show <strong>The Price of Magic</strong> by Nerikson.</p>
+</div>
+
+<div class="guide">
+
+<section id="workbench"><h2>The window</h2>
+<figure class="shot-guide"><img src="assets/light-studio-guide/workbench.jpg" width="1520" height="950" alt="The Light Studio window: a bar of icons on the left, the Lights view beside it, and The Price of Magic ray traced on the stage with a glowing fireball and a magenta wave" loading="lazy" /><figcaption>The Price of Magic with the Lights view open. Sculpt by Nerikson.</figcaption></figure>
+<p>The bar on the left has the <strong>views</strong>. Pick one and it opens beside the model. The first group is for paint and light:</p>
+<table class="numbers">
+<tr><th>View</th><th>Key</th><th>What it is for</th></tr>
+<tr><td>Look</td><td><span class="keys"><kbd>Alt</kbd>+<kbd>1</kbd></span></td><td>How the picture is drawn</td></tr>
+<tr><td>Lights</td><td><span class="keys"><kbd>Alt</kbd>+<kbd>2</kbd></span></td><td>Lamps, glowing areas, the room</td></tr>
+<tr><td>Regions</td><td><span class="keys"><kbd>Alt</kbd>+<kbd>3</kbd></span></td><td>Painting, in areas</td></tr>
+<tr><td>Paint by numbers</td><td><span class="keys"><kbd>Alt</kbd>+<kbd>4</kbd></span></td><td>Which paint goes where</td></tr>
+<tr><td>Masking &amp; decals</td><td><span class="keys"><kbd>Alt</kbd>+<kbd>5</kbd></span></td><td>Emblems and airbrush masks</td></tr>
+<tr><td>Capture</td><td><span class="keys"><kbd>Alt</kbd>+<kbd>6</kbd></span></td><td>Pictures</td></tr>
+<tr><td>FDM tools</td><td><span class="keys"><kbd>Alt</kbd>+<kbd>7</kbd></span></td><td>Multi-color printing</td></tr>
+<tr><td>AI paint mockup</td><td><span class="keys"><kbd>Alt</kbd>+<kbd>8</kbd></span></td><td>An idea for a scheme</td></tr>
+</table>
+<p>Under the line are the views of the <a href="workbench.html">workbench</a> (Fit, Split, Repair, Channel, Merge, Export) and <strong>Supports</strong> for printing. When you pick one of those, the lit picture makes room for the bench. Pick a view from the first group and it is back. If you have painted since the last save, you are asked whether to save it, keep it unsaved or throw it away.</p>
+<p>Click the icon of the open view again to fold it away and give the model the whole window.</p>
+<p>Above the model are the tabs of your scenes and a few tools you will use all the time: undo and redo, <strong>Move parts</strong>, <strong>Ray traced</strong>, <strong>Lock highlights</strong>, <strong>Light guide</strong> and <strong>Save scene</strong>. In a small window they shrink to icons, and what does not fit is behind the button with the dots.</p>
+<p>Below the model are four more tabs. <strong>Assistant</strong> is the chat about this project. <strong>Photos</strong> keeps a reference photo in sight. <strong>Captures</strong> has your saved pictures. <strong>Log</strong> has everything the studio told you, in case a message went by too fast.</p>
+</section>
+
+<section id="around"><h2>Getting around</h2>
+<p>Drag to turn the model, wheel to zoom, right-drag to move the view up, down or sideways. Click a side of the cube in the corner to look from there: front, side, top and so on.</p>
+<p>With a tool in your hand (a brush, Fill, an emblem) a drag uses the tool. Hold <kbd>Ctrl</kbd> and drag to turn the model instead.</p>
+<figure class="panel-shot"><img src="assets/light-studio-guide/gear.jpg" width="430" height="440" alt="The menu Studio settings with Drag turns the view and Drag pans the view" loading="lazy" /><figcaption>Used to a program where a plain drag moves the view? Click the gear at the bottom of the bar and pick <strong>Drag pans the view</strong>. Then the right button turns the model.</figcaption></figure>
+<p><span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> takes back the last thing you did, in the studio or on the bench. <span class="keys"><kbd>Ctrl</kbd>+<kbd>Y</kbd></span> puts it back. For the other keys see <a href="keyboard.html">Keyboard shortcuts</a>.</p>
+</section>
+
+<section id="saving"><h2>Scenes, saving and drafts</h2>
+<p>A <strong>scene</strong> is one version of your model: its parts, the paint, the lights, the look and the camera. A project can have several, for example one with a red cape and one with a green cape.</p>
+<p><strong>Save scene</strong> saves. Until you press it, a dot on the tab says that something is not saved yet. If you close Chromatory anyway, your changes are not lost. They are kept as a <strong>draft</strong>, and next time you read this:</p>
+<div class="says"><p>your unsaved changes are back (kept as a draft): Save scene stores them, Discard unsaved changes in the menu drops them</p></div>
+<p>Closing the tab of a scene asks you what to do with them:</p>
+<figure class="shot-guide"><img src="assets/light-studio-guide/closetab.jpg" width="900" height="343" alt="The question Unsaved changes in this scene, with the buttons Cancel, Discard changes and Open it" loading="lazy" /><figcaption><strong>Open it</strong> takes you to the scene so you can save. For the scene on screen the buttons are <strong>Stay</strong>, <strong>Close without saving</strong> and <strong>Save and close</strong>.</figcaption></figure>
+<p>The three dots next to Save scene have the rest:</p>
+<figure class="panel-shot"><img src="assets/light-studio-guide/menu.jpg" width="470" height="480" alt="The menu This scene: Save as a new scene, Discard unsaved changes, Export scene file, Import a scene file, Delete this scene" loading="lazy" /><figcaption>The scene menu.</figcaption></figure>
+<ul>
+<li><strong>Save as a new scene…</strong> makes a copy and opens it. This is how you try a second color scheme: copy first, then change the colors in the copy. What you had not saved by then goes into the old scene too (on the workbench it goes only into the copy). After that the two have nothing to do with each other.</li>
+<li><strong>Discard unsaved changes…</strong> goes back to how the scene was last saved.</li>
+<li><strong>Make it the main build</strong> is there on every scene that is not the main one. The project opens with its main scene.</li>
+<li><strong>Delete this scene…</strong> asks first, since undo does not bring a scene back.</li>
+</ul>
+</section>
+
+<section id="jobs"><h2>Paint it, light it, plan it</h2>
+<p>These four are most of the fun, and each has a guide with worked examples.</p>
+<div class="pair">
+<figure><img src="assets/light-studio-guide/do-areas.jpg" width="800" height="667" alt="Laura Bust with red hair and a teal leather jacket" loading="lazy" /><figcaption><strong><a href="painting-areas.html">Painting areas</a></strong>: from bare to painted with Fill, brush and lasso, surfaces, glass and smoke, transitions, color schemes, and letting Chromatory find the areas. Laura Bust by Nerikson.</figcaption></figure>
+<figure><img src="assets/light-studio-guide/do-lights.jpg" width="800" height="666" alt="The Price of Magic in the dark, lit by a fireball and a magenta wave" loading="lazy" /><figcaption><strong><a href="lighting.html">Light for NMM and OSL</a></strong>: placing lights by dragging them, locking the highlights to paint metal without metallic paint (NMM), and making things glow (OSL).</figcaption></figure>
+</div>
+<div class="pair">
+<figure><img src="assets/light-studio-guide/do-numbers.jpg" width="800" height="667" alt="The Price of Magic as flat patches with labels such as A2 and I3" loading="lazy" /><figcaption><strong><a href="paint-by-numbers.html">Paint by numbers</a></strong>: your lit scene as numbered patches, each with a paint or a mix from your shelf.</figcaption></figure>
+<figure><img src="assets/light-studio-guide/do-decals.jpg" width="800" height="667" alt="A shield with a raised compass star" loading="lazy" /><figcaption><strong><a href="decals-and-masks.html">Decals and masks</a></strong>: an emblem that becomes part of the model, and masks for the airbrush. Landy by Irnkman.</figcaption></figure>
+</div>
+<p>To print the colors instead of painting them, see <a href="fdm-printing.html">FDM color printing</a>.</p>
+</section>
+
+<section id="look"><h2>Four looks</h2>
+<p>The same paint and the same lights can be drawn in four ways. In the Look view, choose one next to <strong>Mode</strong>.</p>
+<div class="pair">
+<figure><img src="assets/light-studio-guide/look-traced.jpg" width="900" height="778" alt="The Price of Magic with soft shading and glowing magic" loading="lazy" /><figcaption><strong>Realistic</strong>: as a camera would see it.</figcaption></figure>
+<figure><img src="assets/light-studio-guide/look-vibrant.jpg" width="900" height="778" alt="The same scene with stronger, warmer colors" loading="lazy" /><figcaption><strong>Vibrant</strong>: stronger colors. <strong>Punch</strong> is contrast, <strong>Sat</strong> is how strong the colors are, <strong>Temp</strong> warms the light parts and cools the shadows.</figcaption></figure>
+</div>
+<div class="pair">
+<figure><img src="assets/light-studio-guide/look-cel.jpg" width="900" height="778" alt="The same scene in flat bands of color with dark ink lines" loading="lazy" /><figcaption><strong>Cel shaded</strong>: flat bands and an ink line, like a comic. You set the number of <strong>Bands</strong>, the <strong>Outline</strong> and the <strong>Ink</strong> color.</figcaption></figure>
+<figure><img src="assets/light-studio-guide/look-value.jpg" width="900" height="778" alt="The same scene in four grays with only the glows in color" loading="lazy" /><figcaption><strong>Value study</strong>: only light and dark, in 2 to 8 flat <strong>Steps</strong>. Here it is four grays, and just the glows keep their color.</figcaption></figure>
+</div>
+<p>Value study is worth a try even if gray does not sound exciting. If you can still pick out the face and the hands in four grays, you most likely can across the table too. Untick <strong>Grayscale</strong> and you get the same steps in color.</p>
+<p>The look is saved with the scene. While paint by numbers is on, it is in the <strong>Mode</strong> list too.</p>
+</section>
+
+<section id="traced"><h2>Ray traced</h2>
+<p>Normally the studio draws fast, so that it keeps up with your mouse. Tick <strong>Ray traced</strong> and it calculates how the light really travels: soft shadows, reflections in the metal, and glows that light up what is around them.</p>
+<div class="pair">
+<figure><img src="assets/light-studio-guide/look-browser.jpg" width="900" height="778" alt="The Price of Magic drawn the quick way, the wave a flat pink and the shadows simple" loading="lazy" /><figcaption>Fast.</figcaption></figure>
+<figure><img src="assets/light-studio-guide/look-traced.jpg" width="900" height="778" alt="The same view ray traced, with violet light on the robe and soft shadows" loading="lazy" /><figcaption>Ray traced. Look at the light on the robe and under the feet.</figcaption></figure>
+</div>
+<p>The text beside it says <strong>settling</strong> while the picture gets cleaner and <strong>settled</strong> when it is done. On most scenes that takes a second or so, longer with a small graphics card. Move something and it starts again. Hover over the text to see which card it uses.</p>
+</section>
+
+<section id="bare"><h2>What unpainted looks like</h2>
+<p>What does the model look like where you have not painted it? That is up to <strong>Unpainted</strong>, the first row of the <strong>Areas</strong> list in the Regions view. Click the row to open it, then pick a color and a surface. A new scene starts with satin paint.</p>
+<div class="trio">
+<figure><img src="assets/light-studio-guide/bare-nmm.jpg" width="600" height="671" alt="Lord Celestian Prime with bright silver armor and sharp highlights" loading="lazy" /><figcaption><strong>Silver NMM</strong>: metal, painted with normal paint.</figcaption></figure>
+<figure><img src="assets/light-studio-guide/bare-metal.jpg" width="600" height="671" alt="The same knight in brighter metal with softer reflections" loading="lazy" /><figcaption><strong>Real metal</strong>: metallic paint.</figcaption></figure>
+<figure><img src="assets/light-studio-guide/bare-satin.jpg" width="600" height="671" alt="The same knight in pale gray with a soft shine" loading="lazy" /><figcaption><strong>Satin paint</strong>, close to a primed model.</figcaption></figure>
+</div>
+<p>There is also <strong>Gold NMM</strong>, <strong>Gloss paint</strong> and <strong>Matte paint</strong>. The sliders under them fine-tune it: <strong>Metal</strong> is how metallic it is, and <strong>Rough</strong> takes the shine away. The row also says how much of the model is still unpainted, and <strong>Show</strong> lights it up. One tip: a whole knight in armor is quicker to paint if you set Unpainted to metal and then paint only the rest.</p>
+</section>
+
+<section id="parts"><h2>Parts</h2>
+<p>If your model is in several parts, the <strong>Parts</strong> tab on the right lists them. Click the eye to hide one. That is how you reach the chest behind a shield.</p>
+<figure class="shot-guide"><img src="assets/light-studio-guide/parts.jpg" width="1520" height="895" alt="Landy without her two big shields, and the Parts list where both are marked hidden" loading="lazy" /><figcaption>Two of five parts hidden. Landy, sculpt by Irnkman.</figcaption></figure>
+<p>A hidden part keeps its paint and its place, but it is left out of captures and of everything you print or export for your slicer. So look at the list first: "3 of 5" means two are missing. <strong>Show all</strong> brings them back. Only a <a href="#scenefile">scene file</a> takes hidden parts along.</p>
+<p>With <strong>Move parts</strong> above the model you can move them. Click a part, choose <strong>Slide</strong> or <strong>Turn</strong> and drag the handles. To fit parts together properly, use the <a href="workbench.html">workbench</a>.</p>
+</section>
+
+<section id="capture"><h2>Take a picture</h2>
+<p>In the Capture view, <strong>Save render to project</strong> keeps this view with the photos of the project. <strong>Download render</strong> gives you a PNG file. Both take the fast picture, also when <strong>Ray traced</strong> is ticked.</p>
+<figure class="shot-guide"><img src="assets/light-studio-guide/capture.jpg" width="1520" height="834" alt="The Capture view with its two buttons, The Price of Magic on the stage and eight saved pictures below it" loading="lazy" /><figcaption>Your saved pictures are in the <strong>Captures</strong> tab below the model, the newest first.</figcaption></figure>
+<p>Take one every time you like what you see. A row of small pictures is the best way to choose between schemes. If you show a picture of somebody else's sculpt, name the sculptor.</p>
+</section>
+
+<section id="mockup"><h2>AI paint mockup</h2>
+<p>No idea yet what colors to use? Here you describe a scheme in words, and an AI paints it over pictures of your model. It needs an AI model that can repaint a picture: Codex or a cloud image model. ComfyUI on your PC cannot do this one. You choose it in the Assistant under <strong>Image generation</strong>, see <a href="assistant.html">The assistant</a>.</p>
+<figure class="shot-guide"><img src="assets/light-studio-guide/mockup.jpg" width="1400" height="852" alt="The AI paint mockup view with Angles at 4 and a scheme written in the box: Autumn, dark green robe with gold trim, brown leather boots, copper hair" loading="lazy" /><figcaption>Say what each thing is made of, and what glows.</figcaption></figure>
+<p>What leaves your computer when you press the button: a few pictures of the model, your text, and the name of the miniature and the description if the project has them. They go to the service you chose, and it may charge you for them. The STL file is never sent.</p>
+<ol>
+<li>Light the model first. The AI gets your light along with the shape.</li>
+<li>Write the scheme. Go through the model from top to bottom: hair, skin, clothes, metal, base.</li>
+<li><strong>Angles</strong> is how many pictures of your model it gets, from 1 to 6. With 3 or 4 it understands the shape well. More can cost a bit more.</li>
+<li>Press <strong>Paint mockup</strong>. It can take a few minutes, and <strong>Save scene</strong> is gray until it is done. You can go to another page meanwhile.</li>
+</ol>
+<p>The finished picture is stored with the photos of the project. It is a sketch, not a plan. The AI may change details of the sculpt, and nothing gets painted on your model. If you like it, pick the colors from it and <a href="painting-areas.html">paint the areas</a>.</p>
+</section>
+
+<section id="scenefile"><h2>Take a scene to another computer</h2>
+<p>In the scene menu, <strong>Export scene file (.ctscene)…</strong> puts the whole scene in one file: parts, paint, lights and look. On the other computer choose <strong>Import a scene file…</strong> in the same menu, and it is there as a new scene of the project you have open.</p>
+<p>The file has the model in it. If you bought the sculpt, do not pass it on to others. It is also not a file for your slicer. For printing use the Export view of the <a href="workbench.html">workbench</a>. And to move everything, not only one scene, see <a href="your-data.html">Your data and backups</a>.</p>
+</section>
+
+<section id="wrong"><h2>If it goes wrong</h2>
+<h3>The model is gone</h3>
+<p>Click the word FRONT on the cube in the corner, or press <kbd>Z</kbd>. If it is still gone, look in the Parts list whether it is hidden.</p>
+<h3>Dragging paints instead of turning</h3>
+<p>You have a tool in your hand. Hold <kbd>Ctrl</kbd> while you drag, or press <kbd>Esc</kbd> to put the tool down.</p>
+<h3>The painting stopped by itself</h3>
+<p>A few things end it: choosing a look, switching on paint by numbers, Move parts, or the emblem tools. The line at the bottom of the model says which. Press <strong>Paint regions</strong> to go on.</p>
+<h3>Ray traced is missing or does nothing</h3>
+<p>The tick box only shows if your graphics card can do it. If it is there and the text next to it says <strong>unavailable</strong>, hover over that text to read why. Everything else works without it.</p>
+<h3>"Mockups need AI, which is off."</h3>
+<p>Turn it on in the Assistant, under AI settings, on the PC that Chromatory runs on.</p>
+<h3>What it cannot do</h3>
+<ul>
+<li>Your screen is not your paint. Colors look a bit different on every screen, and many paints shift a little as they dry. The studio is for planning. The last word is a test on a piece of plastic, once it is dry.</li>
+<li>Very big models get slow while you paint. Hide the parts you do not need.</li>
+<li>The studio needs the PC. A phone shows you the pictures of your scenes and a live view, see <a href="phone.html">Your phone</a>.</li>
+</ul>
+</section>
+
+<section id="more"><h2>More guides</h2>
+<p>Start with <a href="painting-areas.html">Painting areas</a>. Or see <a href="guides.html">all the guides</a>.</p>
+<p class="credit-line">The Price of Magic and Laura Bust, sculpts by Nerikson. Lord Celestian Prime, sculpt by Rescale Miniatures. Landy, sculpt by Irnkman.</p>
+</section>
+
+</div>
+<!-- /content -->
+<nav class="guide-step" aria-label="Next guide"><a class="g-a" href="projects.html"><small>Before this</small><span class="chip">A4</span> Projects</a><a class="g-b" href="painting-areas.html"><small>Next</small><span class="chip">B2</span> Painting areas</a></nav>
+</main>
+<nav class="guide-toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#workbench">The window</a></li><li><a href="#around">Getting around</a></li><li><a href="#saving">Scenes, saving and drafts</a></li><li><a href="#jobs">Paint it, light it, plan it</a></li><li><a href="#look">Four looks</a></li><li><a href="#traced">Ray traced</a></li><li><a href="#bare">What unpainted looks like</a></li><li><a href="#parts">Parts</a></li><li><a href="#capture">Take a picture</a></li><li><a href="#mockup">AI paint mockup</a></li><li><a href="#scenefile">Take a scene to another computer</a></li><li><a href="#wrong">If it goes wrong</a></li></ol></nav>
+</div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a>
+      <p class="credits">&copy; <span id="yr"></span> Chromatory. <span data-credits>Miniatures shown, with thanks to their sculptors: The Price of Magic and Laura Bust by Nerikson, Lord Celestian Prime by Rescale Miniatures, Landy by Irnkman.</span></p>
+    </div>
+    <div class="links">
+      <span>
+        <a href="guides.html">Guides</a>
+        <a href="tutorials.html">Videos</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:support@chromatory.com">Support</a>
+        <a href="https://discord.gg/UExX6gPhwM" target="_blank" rel="noopener">Discord</a>
+      </span>
+      <span>
+        <a href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener">Microsoft Store</a>
+        <a href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">itch.io</a>
+      </span>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body></html>

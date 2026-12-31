@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Filaments and test chips in Chromatory · plan prints from the spools on your shelf</title>
+<meta name="description" content="List the filaments on your shelf or import them from Spoolman, tell Chromatory how much each one hides, and print two small chips that measure how your spools really mix and cover." />
+<link rel="canonical" href="https://chromatory.com/filaments.html" />
+<meta property="og:title" content="Filaments and test chips in Chromatory" />
+<meta property="og:description" content="List the filaments on your shelf or import them from Spoolman, tell Chromatory how much each one hides, and print two small chips that measure how your spools really mix and cover." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://chromatory.com/filaments.html" />
+<meta property="og:site_name" content="Chromatory" />
+<meta property="og:image" content="https://chromatory.com/assets/filaments-guide/mix-stage.jpg" />
+<meta property="og:image:alt" content="A mix chip: a small wall of 26 columns, each one a spool or a blend of spools" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="theme-color" content="#0b0d0f" />
+<link rel="icon" href="assets/chromatory-icon.png" />
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="assets/site.css" />
+<link rel="stylesheet" href="assets/guide.css" />
+</head>
+<body class="guide-page g-d"><a class="skip" href="#content">Skip to content</a>
+<header class="nav"><div class="wrap"><a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a><nav aria-label="Main navigation"><a href="./">Overview</a><a href="guides.html" aria-current="page">Guides</a><a href="tutorials.html">Videos</a><a class="btn primary" href="./#get">Get Chromatory</a></nav></div></header>
+<div class="guide-layout">
+<details class="guide-list" open><summary>All guides</summary><nav aria-label="Guides"><p>Start here</p><ul><li><a class="g-a" href="getting-started.html"><span class="chip">A1</span> Getting started</a></li><li><a class="g-a" href="paints.html"><span class="chip">A2</span> Your paints</a></li><li><a class="g-a" href="color-matching.html"><span class="chip">A3</span> Color matching</a></li><li><a class="g-a" href="projects.html"><span class="chip">A4</span> Projects</a></li></ul><p>Plan the paint</p><ul><li><a class="g-b" href="light-studio.html"><span class="chip">B1</span> The Light Studio</a></li><li><a class="g-b" href="painting-areas.html"><span class="chip">B2</span> Painting areas</a></li><li><a class="g-b" href="lighting.html"><span class="chip">B3</span> Light for NMM and OSL</a></li><li><a class="g-b" href="paint-by-numbers.html"><span class="chip">B4</span> Paint by numbers</a></li><li><a class="g-b" href="decals-and-masks.html"><span class="chip">B5</span> Decals and masks</a></li></ul><p>Prepare the model</p><ul><li><a class="g-c" href="workbench.html"><span class="chip">C1</span> The workbench</a></li><li><a class="g-c" href="cutting.html"><span class="chip">C2</span> Cutting a model</a></li><li><a class="g-c" href="repair.html"><span class="chip">C3</span> Repairing a mesh</a></li><li><a class="g-c" href="channels.html"><span class="chip">C4</span> Channels and magnets</a></li></ul><p>Print it</p><ul><li><a class="g-d" href="fdm-printing.html"><span class="chip">D1</span> FDM color printing</a></li><li><a class="g-d" href="fdm-supports.html"><span class="chip">D2</span> Supports for FDM</a></li><li><a class="g-d" href="filaments.html" aria-current="page"><span class="chip">D3</span> Filaments and test chips</a></li><li><a class="g-d" href="resin-printing.html"><span class="chip">D4</span> Supports for resin</a></li></ul><p>Around the desk</p><ul><li><a class="g-e" href="phone.html"><span class="chip">E1</span> Your phone</a></li><li><a class="g-e" href="assistant.html"><span class="chip">E2</span> The assistant</a></li><li><a class="g-e" href="keyboard.html"><span class="chip">E3</span> Keyboard shortcuts</a></li><li><a class="g-e" href="your-data.html"><span class="chip">E4</span> Your data and backups</a></li></ul></nav></details>
+<main id="content">
+<p class="guide-code"><span class="chip">D3</span> Filaments and test chips</p>
+<details class="guide-here"><summary>On this page</summary><ol><li><a href="#list">My filaments</a></li><li><a href="#spoolman">Import from Spoolman</a></li><li><a href="#plan">Plan a print from your shelf</a></li><li><a href="#cover-depth">How much a filament hides</a></li><li><a href="#mix">The mix chip: how your spools blend</a></li><li><a href="#read">Print the chip and read it</a></li><li><a href="#cover">The cover chip: how deep to paint a top</a></li><li><a href="#which">Which chip, and when</a></li><li><a href="#trouble">If it goes wrong</a></li></ol></details>
+<!-- content -->
+<div class="page-heading guide" id="top"><h1>Plan with the spools on your shelf</h1>
+<p>Left alone, the print planner asks for any color that suits your painting: a gray at 85% lightness, a gold just so. That's a shopping list. Tell Chromatory what is on your shelf and it plans with that instead.</p>
+<p>Two small test prints make the plan better still. The <strong>mix chip</strong> shows what your spools look like when they take turns layer by layer. The <strong>cover chip</strong> shows how thick a filament has to be before it hides what's under it. Both are optional, and both are measured once and remembered.</p>
+<p>All of this sits in <strong>FDM tools</strong>, under the plan. If you haven't made one yet, start with <a href="fdm-printing.html">FDM color printing</a>.</p>
+<p class="note"><strong>My filaments</strong> works with every slicer. The chips don't. The mix chip needs Bambu Studio or Snapmaker Orca, since the files for OrcaSlicer and PrusaSlicer carry no blends. The cover chip works with all but PrusaSlicer, which reads no tools from the file.</p>
+</div>
+
+<div class="guide">
+
+<section id="list"><h2>My filaments</h2>
+<div class="side">
+<figure><img src="assets/filaments-guide/my-filaments.jpg" width="560" height="509" alt="My filaments, 6 in use: Black, Gold, Gray, Panchroma Sapphire Blue, White and Yellow, each with its material, finish, spools, whether a chip has read it and the depth it covers in" loading="lazy" /></figure>
+<div>
+<p>Open <strong>My filaments</strong> and press <strong>Add a filament</strong>. One row is one product, say a matte white PLA from one maker. It isn't one row for each spool; the number of spools goes in the row.</p>
+<p>The first swatch is the label color, the one you typed. The second appears once a chip has read the filament, and it's what the filament really prints as. In this list the yellow prints darker than its label and the white lighter.</p>
+<p>The list belongs to your library, so every scene plans from the same shelf. Changes are kept as you make them, without Save scene, and <span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> takes one back.</p>
+</div>
+</div>
+<div class="side">
+<figure><img src="assets/filaments-guide/form.jpg" width="560" height="953" alt="The form of Panchroma Sapphire Blue: name, maker, material PLA, finish matte, label color, 2 spools on hand, status in use, notes, Transmission 0.5 mm from the Open Filament Database and Cover depth 0.1 mm" loading="lazy" /></figure>
+<div>
+<p>The pencil opens the form:</p>
+<ul>
+<li><strong>Name</strong>, <strong>Maker</strong>, <strong>Material</strong> and <strong>Finish</strong> tell your spools apart. A silk white and a matte white with the same label print differently, so keep them as two.</li>
+<li><strong>Label color</strong> is the color on the box, and the one the slicer file names. Leave it alone after a chip has read the filament: the plan then goes by what the chip read.</li>
+<li><strong>Status</strong>: <strong>in use</strong> is on the shelf, <strong>empty</strong> keeps a filament whose spools ran out, and <strong>retired</strong> hides one you won't buy again (tick <em>show retired</em> to see it). The planner only picks from what is in use.</li>
+<li><strong>Transmission</strong> and <strong>Cover depth</strong> say how much it hides. They have <a href="#cover-depth">a section below</a>.</li>
+</ul>
+<p>The trash button keeps a filament for a week before it's gone for good.</p>
+</div>
+</div>
+<h3>If you read chips before you had a list</h3>
+<div class="side">
+<figure><img src="assets/filaments-guide/make.jpg" width="560" height="247" alt="An empty My filaments with the note: Your chip readings know 4 filaments by color. Make them filaments? Make filaments, Not now" loading="lazy" /></figure>
+<div>
+<p>Chromatory offers once to make filaments out of your old readings, one for each color a chip read alone. They come named by color, so rename them and fill in the maker.</p>
+</div>
+</div>
+</section>
+
+<section id="spoolman"><h2>Import from Spoolman</h2>
+<div class="side">
+<figure><img src="assets/filaments-guide/spoolman.jpg" width="560" height="196" alt="The Spoolman row: the address, the Import from Spoolman button and the line Added 3, updated 0. 1 had no color in Spoolman, so it was left out." loading="lazy" /></figure>
+<div>
+<p>If you keep your spools in <a href="https://github.com/Donkie/Spoolman">Spoolman</a>, you don't have to type them again. Put in the address you open Spoolman at in your browser and press <strong>Import from Spoolman</strong>.</p>
+<p>Every Spoolman filament with a color comes in with its maker, name, material, color and the number of spools that aren't archived. One without a color is left out, and the line tells you how many.</p>
+<p>Import again whenever you like. Names and counts are brought up to date; the finish and notes you added stay. Chromatory only reads from Spoolman and never changes anything there.</p>
+</div>
+</div>
+</section>
+
+<section id="plan"><h2>Plan a print from your shelf</h2>
+<p>In FDM tools set <strong>Pick from</strong> to <strong>My filaments</strong>. The planner now loads only what is in use, and each spool in <strong>Load</strong> gets a second list with your filaments by name.</p>
+<div class="pair">
+<figure><img src="assets/filaments-guide/load.jpg" width="560" height="538" alt="Load on five spools: Black, Gray, White and Sapphire Blue as the planner's picks and Gold marked yours, with a list of filaments and a list of areas under each" loading="lazy" /><figcaption>Five of the six filaments on the shelf. Black, Gray and White have been read by a chip, so they show two swatches.</figcaption></figure>
+<figure><img src="assets/filaments-guide/plan.jpg" width="640" height="730" alt="The champion planned from the list: gold armor, blue skirt, white wings" loading="lazy" /><figcaption>The plan it makes: seven of nine areas close. The brown leather and the purple gems are far.</figcaption></figure>
+</div>
+<p>Look over the picks before you print. From this list the planner first took the yellow and left the gold, and the armor came out far from the painting. Setting spool 5 to <strong>Gold</strong> by hand put it right.</p>
+<p>A spool or a kit filament that isn't on your list says <em>not in your filaments</em>, with <strong>Add it</strong> next to it.</p>
+</section>
+
+<section id="cover-depth"><h2>How much a filament hides</h2>
+<p>On a flat top you look down through a few thin layers. Most blacks hide what's below in a layer or two. A white lets a dark body show through and comes out gray unless it's printed thick enough. How thick is enough comes from two numbers, the one on the box and the one the print goes by:</p>
+<ul>
+<li><strong>Transmission</strong> is the filament's transmission distance: how thick it has to be before no light shines through it from behind. HueForge calls it TD, and many makers print it on the box or the product page. A black sits around 0.1 to 0.3 mm, a white around 3 mm, and a translucent filament goes far higher.</li>
+<li><strong>Cover depth</strong> is how thick it has to be on a flat top to hide the color under it. This is the one the print goes by. Until you type one or measure it, Chromatory takes a fifth of the transmission distance.</li>
+</ul>
+<p>When the maker and name match a product in the <a href="https://openfilamentdatabase.org">Open Filament Database</a>, the transmission distance fills itself in, and the line under the box says which product it came from. A copy of that data ships with the app, so nothing is looked up online. Type over it if yours reads differently.</p>
+<div class="side">
+<figure><img src="assets/filaments-guide/unknown.jpg" width="560" height="251" alt="Transmission reading 5 mm in gray, with the line: Not known: a print takes 5 mm, a guess. Type what its maker or HueForge gives. Cover depth 1 mm, a fifth of the guess" loading="lazy" /></figure>
+<div>
+<p>A filament nothing is known of counts as 5 mm, so 1 mm to cover. That's a guess on the deep side. Most filaments need less, and a translucent one can need more. Chromatory says so in yellow wherever it uses it.</p>
+<p>What these numbers change in the print is in <a href="fdm-printing.html#tops">flat tops and shaded tops</a>: how many layers deep a top is painted, and which tops can be a shade in between.</p>
+</div>
+</div>
+</section>
+
+<section id="mix"><h2>The mix chip: how your spools blend</h2>
+<p>What a blend prints as depends on your filaments and your printer. Without a chip Chromatory estimates it, and the estimate can be a good way off. The mix chip is a small wall with one column for each spool and each blend, so your printer can show the real colors:</p>
+<figure class="shot-guide"><img src="assets/filaments-guide/mix-stage.jpg" width="1200" height="320" alt="A mix chip shown in the studio: a low wall of 26 columns, from black, gray, white and blue alone to their blends" loading="lazy" /><figcaption>A chip in the colors the plan expects, 26 columns: black, gray, white and blue alone, then 22 of their blends. It's the first of the four chips <a href="#five">five spools</a> take.</figcaption></figure>
+<div class="side">
+<figure><img src="assets/filaments-guide/mix-chip.jpg" width="560" height="767" alt="The Mix chip section: Chip of Every blend (4 spools + 46 blends), Download chip, Download frame on A4, 50 columns, 200 mm long, 10.2 mm tall, 85 layers, Read a photo, and the Blends list with measured and estimated blends, some of them three spools" loading="lazy" /></figure>
+<div>
+<p><strong>Chip of</strong> picks what goes on it:</p>
+<ul>
+<li><strong>Every blend</strong>: every pair of your spools at each ratio and every three of them. Four spools make 46 blends, 50 columns on one chip 20 cm long. Read it once and every blend of those spools is planned as measured, in this figure and any later one.</li>
+<li><strong>This plan</strong>: only the spools and blends this figure prints with.</li>
+<li><strong>Not read yet</strong>: only what no chip has measured. With filaments on your list, the section starts on this one. When everything is known it says <em>nothing to read</em>.</li>
+<li><strong>Check a filament</strong>: one filament alone and in a few blends with up to three you've already read. Good for one new spool.</li>
+</ul>
+<p>The <strong>Blends</strong> list below says which blends of your plan are <strong>measured</strong> and which are still <strong>estimated</strong>. It includes the blends of three spools, such as Black + Gray 85 + Unpainted mid 1 at 1:2:1.</p>
+</div>
+</div>
+<h3 id="five">Five spools or more</h3>
+<div class="side">
+<figure><img src="assets/filaments-guide/mix-five.jpg" width="560" height="407" alt="Every blend (5 spools + 90 blends), Chip 1 of 4: Black, Gray, White, Sapphire Blue; loads 1 Black, 2 Gray, 3 White, 4 Sapphire Blue; 26 columns, 104 mm long" loading="lazy" /></figure>
+<div>
+<p>A chip never loads more than four filaments, so it prints on a four-tool printer. Every blend of five spools is spread over four chips, of six spools over six. A second list picks the chip, and the line under it says what to load on which tool.</p>
+<p>With a kit planned <a href="fdm-printing.html#kit">part by part</a>, <strong>Chip for</strong> says which print's spools a chip is made of.</p>
+</div>
+</div>
+</section>
+
+<section id="read"><h2>Print the chip and read it</h2>
+<ol>
+<li><strong>Download chip</strong> and open it in your slicer. The file carries your print's layer height, so leave that as it is. Load the spools in the order the panel names, and print it.</li>
+<li><strong>Download frame</strong> and print it on plain white paper at actual size. The bar at the top right should measure 50 mm.</li>
+<li>Lay the chip on its back inside the dashed outline, rounded edge at the top, column 1 at the left.</li>
+<li>Photograph it from straight above in even daylight, about 30 cm (a foot) away, with all four black corner squares in the picture. From further off, dark colors come out lighter than they are.</li>
+<li>Press <strong>Read a photo</strong> and pick it.</li>
+</ol>
+<figure class="shot-guide"><img src="assets/filaments-guide/mix-frame.jpg" width="1100" height="672" alt="The mix chip frame: printed instructions, a 50 mm bar, the four filaments chip 1 loads, and a frame with a black square in each corner and a dashed outline numbered 1 to 26" loading="lazy" /><figcaption>The frame for chip 1 of 4. Each chip has a matching frame, so download the two together.</figcaption></figure>
+<p>The phone can be held any way up. With several chips you don't have to say which one you photographed: Chromatory recognizes it and tells you, <em>Read chip 3 of 4</em>. If the chip isn't where the frame expects it, or the photo is too close to tell the columns apart, it says so and stores nothing.</p>
+<p>If the chip was printed with filaments that aren't all on your list, a <strong>Tools</strong> row asks which one was on each tool. Pick it, or choose <strong>add as a new filament</strong>.</p>
+<h3>What a reading changes</h3>
+<div class="side">
+<figure><img src="assets/filaments-guide/readings.jpg" width="560" height="182" alt="Readings, 19 Dec 2026: four rows of split swatches, the expected color on one half and the read one on the other, 10.2 apart on average, and a forget button" loading="lazy" /></figure>
+<div>
+<p>Each swatch in <strong>Readings</strong> shows what was expected beside what the photo read. The blends of this chip came out 10.2 apart on average. That's the ΔE number: the lower, the closer, and under 2 is very close. Over 10 is clearly another color, and that is the reason to print a chip.</p>
+</div>
+</div>
+<ul>
+<li>Blends the chip printed are planned as measured. Other blends of the same spools get a better estimate, worked out from what the spools really print as.</li>
+<li>Spools get their second swatch, and the planner picks by it. A filament that prints far off its label can lose its place to one that suits the painting better.</li>
+<li>The plan and the picture on the stage follow at once, in every scene.</li>
+</ul>
+<p>Readings add up: read chips in any order, and each blend uses the chip that printed it. <strong>forget</strong> takes one back.</p>
+</section>
+
+<section id="cover"><h2>The cover chip: how deep to paint a top</h2>
+<p>The cover chip is a flat plate the size of a stick of gum. Its base is a dark stripe and a light one, and across the edge between them lie squares of the filament you're measuring, each thicker than the last. Through a thin square you still see the edge. The first square where it's gone is the filament's cover depth.</p>
+<figure class="shot-guide"><img src="assets/filaments-guide/cover-steps.jpg" width="1100" height="428" alt="A drawing of a cover chip from above: a white and a black stripe with eight squares across the edge. In squares 1 to 5 the dark half shows through less and less; from square 6, 0.84 mm, it is even" loading="lazy" /><figcaption>A drawing of a chip for a white at 0.12 mm layers. Here the answer is step 6.</figcaption></figure>
+<div class="side">
+<figure><img src="assets/filaments-guide/cover-chip.jpg" width="560" height="771" alt="The Cover chip section with one reading: Filament White, no second filament, base Black and White, 8 steps, 64 by 16 mm, 2.58 mm tall. Below: White covers in 0.84 mm: step 6, read by eye. Flat tops in it are painted that deep from now on" loading="lazy" /></figure>
+<div>
+<p>Pick what to measure under <strong>Filament</strong>, and a second one under <strong>And</strong> if you want two rows on one chip. <strong>Base</strong> sets the two stripes. They start on your darkest and lightest, and the filament you measure can be one of them, so a chip of a black and a white needs two tools.</p>
+<p>Then <strong>Download chip</strong> and open it in your slicer. It's made for the layer height and nozzle of your print, so change neither. Print it flat, as it comes, with no supports. At 0.12 mm layers this one is 21 layers.</p>
+<p>There are two ways to read it:</p>
+<ul>
+<li><strong>Read by eye</strong>: look straight down in good light, find the first step with no edge, and pick it from the list.</li>
+<li><strong>Read a photo</strong>: <strong>Download frame</strong>, print it at actual size and lay the chip on it, step 1, the thinnest, at the left and the dark stripe along the bottom. Photograph it like the mix chip. All the steps are compared, so it reads finer than the eye.</li>
+</ul>
+</div>
+</div>
+<figure class="shot-guide"><img src="assets/filaments-guide/cover-frame.jpg" width="1100" height="631" alt="The cover chip frame: instructions for reading by eye and by photo, a 50 mm bar, and a dashed outline numbered 1 to 8 inside a frame with black corner squares" loading="lazy" /><figcaption>The frame for a photo of the cover chip. Its bar should measure 50 mm too.</figcaption></figure>
+<p>If the edge shows through even the thickest square, pick <em>the edge shows at every step</em>. The chip can't measure that filament, so type a transmission distance instead.</p>
+<p>The reading counts at once. Before it, this print's tops were planned from the transmission distance on the box. After it, one layer deeper. A depth is rounded up to whole layers, and step 6 of this chip is 7 layers thick:</p>
+<div class="says"><p>Before: Flat tops are painted 6 layers deep at 0.12 mm layers: White covers in 0.66 mm, a fifth of its transmission distance.</p><p>After: Flat tops are painted 7 layers deep at 0.12 mm layers: White covers in 0.84 mm, read by eye off a chip.</p></div>
+<p>A photo wins over a reading by eye, a reading wins over a depth you typed, and a typed one wins over the public data. To go by a depth you typed, take the chip's reading out of <strong>Readings</strong> first.</p>
+<div class="side">
+<figure><img src="assets/filaments-guide/offer.jpg" width="560" height="335" alt="The note under Shaded tops: Yellow could shade a flat top, but nothing is known of how much it hides. A cover chip can measure Yellow. Show the chip, Not now" loading="lazy" /></figure>
+<div>
+<p>You don't have to remember any of this. When a print loads one of your filaments that is still a guess, a note offers the chip. <strong>Show the chip</strong> opens the section on that filament, and <strong>Not now</strong> puts the note away for good for that filament.</p>
+</div>
+</div>
+</section>
+
+<section id="which"><h2>Which chip, and when</h2>
+<ul>
+<li><strong>A first print, just trying it out</strong>: neither. Print a small part and see.</li>
+<li><strong>A set of spools you'll use for many figures</strong>: a mix chip of <strong>Every blend</strong>, once.</li>
+<li><strong>One new spool</strong>: <strong>Check a filament</strong>.</li>
+<li><strong>White, yellow or anything pale on big flat tops</strong>: a cover chip. Black and other dark filaments hide so well that it rarely matters.</li>
+</ul>
+<p>A chip only speaks for the printer and the filament it was printed with. Change the brand or the nozzle and it's worth printing again.</p>
+</section>
+
+<section id="trouble"><h2>If it goes wrong</h2>
+<ul>
+<li><strong>"Could not reach Spoolman at ..."</strong> Check that the address opens Spoolman in a browser on the computer Chromatory runs on, with the <code>http://</code> and the port.</li>
+<li><strong>The photo is refused.</strong> Fill the picture with the frame, all four black squares showing, from about 30 cm. Daylight without a shadow or a glare helps most. For a cover chip, it says which step is off.</li>
+<li><strong>The frame was printed "fit to page".</strong> Measure the bar. If it isn't 50 mm, print it again at 100%.</li>
+<li><strong>The chip doesn't fit the frame.</strong> The two belong to one layer height. Download both again after you change it.</li>
+<li><strong>Two chips look alike in the photo.</strong> Choose the chip under <strong>Read as</strong> and read the photo again.</li>
+<li><strong>The planner leaves out a filament you want.</strong> Check that it's <strong>in use</strong>, then set it on a spool by hand in Load.</li>
+<li><strong>There's no Mix chip section.</strong> It shows for a color print with blends. Set Colors to From the painting and Blends to All or 1:1 only, and bake again if the panel asks for it. With PrusaSlicer or OrcaSlicer picked there is none, because their files carry no blends.</li>
+</ul>
+</section>
+
+<section id="more"><h2>More guides</h2>
+<p>Back to <a href="fdm-printing.html">FDM color printing</a>, or on to <a href="fdm-supports.html">standing the parts and holding them up</a>. For paint instead of plastic, see <a href="paints.html">your paints</a>. Or see <a href="guides.html">all the guides</a>.</p>
+<p>Filament data from the Open Filament Database, MIT license, Copyright © 2025 SimplyPrint ApS and the Open Filament Database contributors.</p>
+<p class="credit-line">Celestial Champion, sculpt by Rescale Miniatures.</p>
+</section>
+
+</div>
+<!-- /content -->
+<nav class="guide-step" aria-label="Next guide"><a class="g-d" href="fdm-supports.html"><small>Before this</small><span class="chip">D2</span> Supports for FDM</a><a class="g-d" href="resin-printing.html"><small>Next</small><span class="chip">D4</span> Supports for resin</a></nav>
+</main>
+<nav class="guide-toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#list">My filaments</a></li><li><a href="#spoolman">Import from Spoolman</a></li><li><a href="#plan">Plan a print from your shelf</a></li><li><a href="#cover-depth">How much a filament hides</a></li><li><a href="#mix">The mix chip: how your spools blend</a></li><li><a href="#read">Print the chip and read it</a></li><li><a href="#cover">The cover chip: how deep to paint a top</a></li><li><a href="#which">Which chip, and when</a></li><li><a href="#trouble">If it goes wrong</a></li></ol></nav>
+</div>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="./"><img src="assets/chromatory-icon.png" alt="" />CHROMATORY</a>
+      <p class="credits">&copy; <span id="yr"></span> Chromatory. <span data-credits>Miniature shown, with thanks to the sculptor: Celestial Champion by Rescale Miniatures.</span></p>
+    </div>
+    <div class="links">
+      <span>
+        <a href="guides.html">Guides</a>
+        <a href="tutorials.html">Videos</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="mailto:support@chromatory.com">Support</a>
+        <a href="https://discord.gg/UExX6gPhwM" target="_blank" rel="noopener">Discord</a>
+      </span>
+      <span>
+        <a href="https://apps.microsoft.com/detail/9N7B47B93KZX" target="_blank" rel="noopener">Microsoft Store</a>
+        <a href="https://spiffcow.itch.io/chromatory-studio" target="_blank" rel="noopener">itch.io</a>
+      </span>
+    </div>
+  </div>
+</footer>
+<script src="assets/site.js"></script>
+</body></html>
