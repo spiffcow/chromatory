@@ -88,7 +88,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,video:focus-visible,i
 /* the first screen: one view, lit and as paint by numbers, under one divider */
 .hero { background:var(--stage); color:var(--stage-text); display:grid; grid-template-columns:minmax(0,1fr); }
 .hero>.split,.hero>.hero-copy { grid-area:1/1; }
-.split { position:relative; --at:77%; overflow:hidden; }
+.split { position:relative; --at:78.5%; overflow:hidden; }
 .split picture img { width:100%; height:clamp(520px,49.4vw,860px); object-fit:cover; object-position:100% 50%; }
 .split picture .over { position:absolute; inset:0; clip-path:inset(0 calc(100% - var(--at)) 0 0); }
 .split .line { position:absolute; top:0; bottom:0; left:var(--at); width:2px; margin-left:-1px; background:#fff; pointer-events:none; }
