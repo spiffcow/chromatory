@@ -122,7 +122,7 @@ if (trailer) {
 const split = document.querySelector('.split');
 if (split) {
   const range = split.querySelector('input');
-  const narrow = matchMedia('(max-width: 980px)');
+  const narrow = matchMedia('(max-width: 1040px)');
   // The range covers the part of the picture the model stands in; the words have the rest.
   const place = value => split.style.setProperty('--at', (narrow.matches ? value : 42 + value * 0.58) + '%');
   const start = Number(range.value);
