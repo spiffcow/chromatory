@@ -31,7 +31,7 @@
 <div class="page-heading guide" id="top"><h1>Resin supports that adapt to the sculpt</h1>
 <p>Every support on a resin print leaves a mark where it touched. A mark under a cloak costs you nothing. A mark on a cheek costs you an evening with a sanding stick.</p>
 <p>The <strong>Supports</strong> view, set to <strong>Resin</strong>, tries more than a dozen ways to stand each part of your kit and picks the one that hides the most support marks. It can hollow the big parts, with holes so they drain. Then it makes the supports, reads the finished file layer by layer and tells you what still needs a look. You get one STL file for each part. Open them in your resin slicer, the program that turns a model into layers for your printer.</p>
-<p>Where each tip goes and how big it is comes from a <a href="#physics">physics simulation of the print</a>. Further down you can see <a href="#compare">the same model supported by CHITUBOX, Lychee and Chromatory</a>.</p>
+<p>Where each tip goes and how big it is both come from a <a href="#physics">physics simulation of the print</a>. Further down you can see <a href="#compare">the same model supported by CHITUBOX, Lychee and Chromatory</a>.</p>
 <p>This guide does all of it on one kit, <strong>Cthulhu Awakened by NS Miniatures</strong>: six parts, from a head covered in thin tentacles to a rock base that would take 218 ml of resin printed solid.</p>
 </div>
 
@@ -71,9 +71,9 @@
 <ul>
 <li><strong>marks show</strong> is how many support tips (the thin ends that touch the part) would land where someone looking at the finished model can see them. That's the number Chromatory tries hardest to keep low. It also weighs how plainly each mark shows and how tall the print gets, so the list isn't sorted by that number alone.</li>
 <li><strong>mm</strong> is how tall the part is that way up. Its supports lift it another 6 mm. Every layer is peeled off the clear film at the bottom of the resin vat, so a taller print takes longer. At 0.05 mm a layer, 91 mm is a little over 1,800 layers.</li>
-<li><strong>weak tip</strong>: a tip that would hold less than three times the pull of that peel. Chromatory <a href="#physics">aims for six</a>. It may well hold, but a way that leaves one comes after the ways that leave none.</li>
-<li><strong>As the file stands</strong> is the way the sculptor's file was saved. For this base that would put 869 marks where they show, against 1 the best way up.</li>
-<li>A line can also end with <strong>N on a clean place</strong> (see <a href="#clean">clean places</a>) or <strong>N places in the air</strong>, spots that no support could reach standing that way.</li>
+<li><strong>weak tip</strong>: a tip that would hold less than three times the pull on it when the layer peels off the film. Chromatory <a href="#physics">aims for six</a>. It may well hold, but a way that leaves one comes after the ways that leave none.</li>
+<li><strong>As the file stands</strong> is the way the sculptor's file was saved. For this base that would put 869 marks where they show, against 1 for the best way up.</li>
+<li>A line can also end with <strong>N on a clean place</strong> (see <a href="#clean">clean places</a>) or <strong>N places in the air</strong>, spots that no support could reach with the part standing that way.</li>
 </ul>
 <p>Tips in places nobody sees don't count here, so the total is a different, bigger number. The base gets about 1,700 tips in all, nearly every one of them under its plinth.</p>
 <p>Choose another line and the part stands that way. <strong>Turn by hand</strong> puts rings round it instead: drag one to turn it, hold <kbd>Shift</kbd> for steps of 15 degrees, and the marks are counted again when you let go. The round arrow at the end of the row looks for the ways again.</p>
@@ -97,7 +97,7 @@
 <li>Undersides, deep folds and the inside of a cloak hardly count. Nobody looks there.</li>
 <li>The underside of a base or a plinth is hidden: it stands on the table.</li>
 <li>Flat faces you cut on the workbench count as hidden, since they get glued.</li>
-<li>Parts within about 15 mm of it in the scene hide what they cover. An arm glued against a body keeps the skin under it out of the count. A part you moved off to one side to paint hides nothing.</li>
+<li>Other parts within about 15 mm of the part in the scene hide what they cover. An arm glued against a body keeps the skin under it out of the count. A part you moved off to one side to paint hides nothing.</li>
 </ul>
 <p>So the better your scene is set up, the better the count. If you <a href="workbench.html">put the kit together</a> in Chromatory first, you are already done.</p>
 </section>
@@ -128,7 +128,7 @@
 </section>
 
 <section id="clean"><h2>Places to keep clean</h2>
-<p>Chromatory can tell an underside from an open surface, but it can't tell a face from a kneecap. So you tell it. Press <strong>Mark a place</strong>, hold <kbd>Ctrl</kbd> and scroll until the ring covers the face, and click its middle. Scrolling without <kbd>Ctrl</kbd> zooms, as everywhere else.</p>
+<p>Chromatory can tell an underside from an open surface, but it can't tell a face from a kneecap. So you tell it. Press <strong>Mark a place</strong>, hold <kbd>Ctrl</kbd> and scroll until the ring covers the face, and click its middle. Scrolling without <kbd>Ctrl</kbd> zooms, as everywhere else. <a href="keyboard.html#mac">On a Mac</a>, Command stands in for Ctrl and Option for Alt.</p>
 <div class="pair">
 <figure><img src="assets/resin-guide/mark-ring.jpg" width="760" height="760" alt="A teal ring drawn over the face of the head" loading="lazy" /><figcaption>Mark a place: the ring follows the surface. This one reaches 9.8 mm from its middle.</figcaption></figure>
 <figure><img src="assets/resin-guide/marked.jpg" width="760" height="876" alt="The head with its face tinted teal and labeled place 1, tilted back, with the dots now along the tentacles" loading="lazy" /><figcaption>The face is "place 1" now, and the head stands another way.</figcaption></figure>
@@ -140,7 +140,7 @@
 <tr><td>After marking it</td><td>69</td><td>1</td><td>40 mm</td></tr>
 </table>
 <p>More marks show, but nearly all of them are out on the tentacles, where you'd be cleaning up anyway, and the print is 12 mm shorter. That's the kind of trade you can only make once Chromatory knows what you care about.</p>
-<p>One mark stayed on the face, and the report says why: standing this way, nothing else holds it there. When that happens you decide. Take another line of the list, or keep it and spend a careful minute with a fresh blade.</p>
+<p>One mark stayed on the face, and the report says why: with the head standing this way, nothing else holds that spot. When that happens you decide. Take another line of the list, or keep it and spend a careful minute with a fresh blade.</p>
 </section>
 
 <section id="physics"><h2>The physics: where each tip goes and how big it is</h2>
@@ -149,7 +149,7 @@
 <p>Each layer sticks to the film at the bottom of the vat and has to be peeled off it before the next one. Chromatory cuts the part into layers, the way the printer will, and works out that force for every one of them:</p>
 <div class="says"><p>pull of a layer = area of the layer x about 2 grams per mm² x 1 to 5 for a wide flat</p></div>
 <p>A layer of 10 by 10 mm pulls with about 200 grams, before the extra for wide flats. A wide flat holds on harder than its area alone says, because resin has to flow in from the rim before it lets go, so it counts for up to five times as much.</p>
-<figure class="shot-guide"><img src="assets/resin-guide/pull.jpg" width="920" height="850" loading="lazy" alt="Cthulhu Awakened on its supports with a dot on every tip, from blue for a small load to pink for a large one. Beside it a curve of the pull at every height, 2.7 kg at the hardest layer" /><figcaption>Cthulhu Awakened in one piece. The strongest pull in this print is an estimated 2.7 kg, shared by 521 tips. Each dot is a tip, blue for a small load and pink for a large one, by the most it carries at any height. This is the <a href="#pull">Pull</a> view, which leaves out the extra for wide flats.</figcaption></figure>
+<figure class="shot-guide"><img src="assets/resin-guide/pull.jpg" width="920" height="850" loading="lazy" alt="Cthulhu Awakened on its supports with a dot on every tip, from blue for a small load to pink for a large one. Beside it a curve of the pull at every height, 2.7 kg at the hardest layer" /><figcaption>Cthulhu Awakened in one piece. The strongest pull in this print is an estimated 2.7 kg, shared by 521 tips. Each dot is a tip, colored by the most it carries at any height: blue for a small load, pink for a large one. This is the <a href="#pull">Pull</a> view, which leaves out the extra for wide flats.</figcaption></figure>
 <p>The pull of a layer is shared between the supports that already hold that piece at that height. When the pull is off to one side, the supports on that side carry more of it, like the legs of a table with something heavy on one corner.</p>
 <h3 id="angle">The angle of the part</h3>
 <p>Turn a part and its layers get larger or smaller, so the forces change. So do the spots that start in the air, and the marks that would show. Chromatory weighs about 400 angles by how much underside each leaves to hold, and how plainly marks would show there. It picks a dozen of the best that really differ, and adds the way the part stands in its file and the way your scene shows it. For each of those it plans the tips and the forces. If you marked a <a href="#clean">place to keep clean</a>, it also tries leaning that place back. The best few are then worked out again in full detail, and those are the ones in the <a href="#stand">Stand</a> list.</p>
@@ -162,7 +162,7 @@
 <li>Where nothing from the plate gets through, a short post can stand on the part itself.</li>
 </ul>
 <h3 id="places">Where each tip goes</h3>
-<p>Every spot that starts in the air gets a tip. Undersides less than 45 degrees from level need holding too, and there Chromatory can choose the spots. Each possible spot has a price: the more plainly a mark would show, the higher. It takes the spot that holds the most for its price, then the next, until everything is held. Then it takes out the tips that turned out not to be needed.</p>
+<p>Every spot that starts in the air gets a tip, if a support can reach it. Undersides less than 45 degrees from level need holding too, and there Chromatory can choose the spots. Each possible spot has a price: the more plainly a mark would show, the higher. It takes the spot that holds the most for its price, then the next, until everything is held. Then it takes out the tips that turned out not to be needed.</p>
 <h3 id="sizes">How big each tip is</h3>
 <ul>
 <li><strong>The load.</strong> Each tip is sized for the hardest layer it has to hold.</li>
@@ -242,7 +242,7 @@
 <div class="side">
 <figure class="panel-shot"><img src="assets/resin-guide/every-said.jpg" width="640" height="543" alt="The summary after Generate supports for every part: Body ready to print, 333 marks, 53 where they show. Head, LeftWing, RightWing and Tentacle ready to print too, each with its marks" loading="lazy" /></figure>
 <div>
-<p><strong>Generate supports for every part</strong> at the top does every part on show that has none yet, one after another. A part you haven't stood yet gets the best way it found. If several parts need repairing, a box in the repair question, <strong>The same for the other parts</strong>, gives them all the same answer.</p>
+<p><strong>Generate supports for every part</strong> at the top does every part on show that has none yet, one after another. A part you haven't stood yet is stood the best way Chromatory found. If several parts need repairing, a box in the repair question, <strong>The same for the other parts</strong>, gives them all the same answer.</p>
 <p>At the end you get one line a part: ready to print, made but not ready and why, or not made. Here the base had its supports already. The other five parts, two of them repaired first, took five and a half minutes. You can go and paint in the meantime, or press <strong>Cancel</strong>.</p>
 </div>
 </div>
@@ -319,7 +319,7 @@
 <li><strong>A trap</strong>: a pocket no hole ever opens.</li>
 <li><strong>A piece that would start in mid-air</strong>: a bit of the inside ceiling with nothing under it. It would print as a loose flake and end up in your vat.</li>
 </ul>
-<p>The base has 18 pieces in mid-air, where the rock juts out above the inside of the plinth, so it asks:</p>
+<p>The base has 18 pieces in mid-air, where the rock juts out above the inside of the plinth, so Chromatory asks:</p>
 <div class="says"><p>In this orientation 18 spots inside the hollow would start in mid-air. Close them up? It uses 4.4 ml more resin.</p></div>
 <h3>See them with X-ray</h3>
 <p>Press <strong>X-ray</strong> on the Inside row. The part goes see-through, the hollow's wall shows faintly inside it, and solid shapes show what closing up adds:</p>
@@ -356,8 +356,8 @@
 <div>
 <ul>
 <li><strong>Grow walls</strong> (the default): the wall grows out into a ledge under the piece, however far it has to reach.</li>
-<li><strong>Pillars</strong>: a round pillar stands on the floor under the piece. It keeps at least 3 mm from the walls, the ledges and the other pillars, so resin drains round it and a brush gets in. Where it can't, the piece gets a ledge. You set how far apart, and how thick.</li>
-<li><strong>Supports inside</strong>: an ordinary support tip inside the hollow. You will have to reach in and snip them off, so this is for a hollow with a wide hole.</li>
+<li><strong>Pillars</strong>: a round pillar stands on the floor under the piece. It keeps clear of the walls, the ledges and the other pillars, by 3 mm unless you set another distance, so resin drains round it and a brush gets in. Where it can't, the piece gets a ledge. You set how far apart, and how thick.</li>
+<li><strong>Supports inside</strong>: ordinary support tips inside the hollow. You will have to reach in and snip them off, so this is for a hollow with a wide hole.</li>
 </ul>
 </div>
 </div>
@@ -382,8 +382,8 @@
 <figure class="shot-guide"><img src="assets/resin-guide/layers.jpg" width="900" height="748" alt="The hollowed base cut open 17 mm up by the layer slider: the wall is a tan ring with thicker ledges, the hollow inside is gray, a wide round hole in its floor shows the light blue raft below, and light blue supports stand round it" loading="lazy" /><figcaption>The base cut 17 mm up, at layer 341. The tan ring is the wall, thicker where ledges grew. The wide round hole in the floor lets the resin out, and the blue in it is the raft underneath.</figcaption></figure>
 <p>The cut goes through the print as it will print, hollow, holes, supports, the raft under them and plugs all together. Where it cuts through resin you see a flat face: tan for the part in hand, gray for the others, light blue for supports. Click a handle to use the keys: arrows move one layer, <kbd>Page Up</kbd> and <kbd>Page Down</kbd> one millimeter. <strong>Show all</strong> puts every layer back. Only the view is cut. The files you save are always whole.</p>
 <h3 id="pull">See the pull on the supports</h3>
-<p>Every layer sticks to the film a little, and lifting it off pulls on the supports. The more of the part a layer cures, the harder it pulls. Press <strong>Pull</strong> under the slider and a curve beside it shows the pull at every height. The weight above the curve is the strongest pull of all. The dots on the part show how much each tip carries, from small and blue for little to large and pink for the most.</p>
-<p>The pull is an estimate, worked out from the area each layer cures. Your film, resin and lift speed change the real one, which is why Chromatory aims to make each tip several times stronger than it should need to be.</p>
+<p>Every layer sticks to the film a little, and lifting it off pulls on the supports. The bigger the area of a layer, the harder it pulls. Once the part in hand has supports, a <strong>Pull</strong> button shows under the slider. Press it and a curve beside the slider shows the pull at every height. Supports made in an older version get the button when you press <strong>Generate supports</strong> again. The weight above the curve is the strongest pull of all. The dots on the part show how much each tip carries, from small and blue for little to large and pink for the most.</p>
+<p>The pull is an estimate, worked out from the area of each layer. Your film, resin and lift speed change the real one, which is why Chromatory aims to make each tip several times stronger than it should need to be.</p>
 <p>To see how strong a tip is, point at it: "0.42 mm wide, holds up to about 170 g (6.0 oz)" means it would take about that weight, hung from the tip, to break it before you cure the print.</p>
 </section>
 
@@ -397,8 +397,8 @@
 <li>Every printer and resin is a bit different, so print one small part of a kit first. After that, put as many on the plate as fit.</li>
 </ol>
 <p>A part prints at the size it has in your scene. If you change its size, cut it or repair it, its supports have to be made again, and the list says so. <strong>Save scene</strong> keeps how each part stands, its clean places, its contacts, its hollow and holes and your tip changes with the scene.</p>
-<h3 id="trial">In the free trial</h3>
-<p>Supports are generated and shown exactly as here, and you can save <strong>10 different files with supports</strong> for free, enough to print some and judge them before you buy. Saving the same file again doesn't use up another one. A color print's 3MF that brings supports counts as one of the same ten. The line at the top of the window counts them down.</p>
+<h3 id="trial">In the free demo or trial</h3>
+<p>Supports are generated and shown exactly as here, and you can save <strong>10 different files with supports</strong> for free, enough to print some and judge them before you buy. Saving the same file again doesn't use up another one. A color print's 3MF with supports in it counts as one of the same ten. The line at the top of the window counts them down.</p>
 <p>If a part came with supports by its sculptor, theirs are still worth trying first. A lot of what Chromatory does was learned from sculptors who support their files well.</p>
 </section>
 
@@ -419,7 +419,7 @@
 <tr><th>Rat Monstrosity, hollowed</th><th>CHITUBOX</th><th>Lychee</th><th>Chromatory</th></tr>
 <tr><td>Marks that show</td><td>276</td><td>216</td><td>73</td></tr>
 <tr><td>All marks on the outside</td><td>642</td><td>482</td><td>628</td></tr>
-<tr><td>Surface the marks that show cover, together</td><td>79.7 mm²</td><td>84.4 mm²</td><td>11.6 mm²</td></tr>
+<tr><td>Surface covered by the marks that show, together</td><td>79.7 mm²</td><td>84.4 mm²</td><td>11.6 mm²</td></tr>
 <tr><td>Resin in the supports</td><td>14.8 ml</td><td>16.0 ml</td><td>6.9 ml</td></tr>
 <tr><td>Width of the middle mark, half are smaller</td><td>0.56 mm</td><td>0.58 mm</td><td>0.23 mm</td></tr>
 </table>

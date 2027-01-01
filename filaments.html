@@ -39,11 +39,11 @@
 
 <section id="list"><h2>My filaments</h2>
 <div class="side">
-<figure><img src="assets/filaments-guide/my-filaments.jpg" width="560" height="509" alt="My filaments, 6 in use: Black, Gold, Gray, Panchroma Sapphire Blue, White and Yellow, each with its material, finish, spools, whether a chip has read it and the depth it covers in" loading="lazy" /></figure>
+<figure><img src="assets/filaments-guide/my-filaments.jpg" width="560" height="509" alt="My filaments, 6 in use: Black, Gold, Gray, Panchroma Sapphire Blue, White and Yellow, each with its material, finish and spools, whether a chip has read it, and the depth it covers in" loading="lazy" /></figure>
 <div>
 <p>Open <strong>My filaments</strong> and press <strong>Add a filament</strong>. One row is one product, say a matte white PLA from one maker. It isn't one row for each spool; the number of spools goes in the row.</p>
-<p>The first swatch is the label color, the one you typed. The second appears once a chip has read the filament, and it's what the filament really prints as. In this list the yellow prints darker than its label and the white lighter.</p>
-<p>The list belongs to your library, so every scene plans from the same shelf. Changes are kept as you make them, without Save scene, and <span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> takes one back.</p>
+<p>The first swatch is the label color, the one you picked. The second appears once a mix chip has read the filament, and it's what the filament really prints as. In this list the yellow prints darker than its label and the white lighter.</p>
+<p>The list belongs to your library, so every scene plans from the same shelf. Changes are kept as you make them, without Save scene, and <span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> takes one back. <a href="keyboard.html#mac">On a Mac</a>, Command stands in for Ctrl and Option for Alt.</p>
 </div>
 </div>
 <div class="side">
@@ -80,13 +80,13 @@
 </section>
 
 <section id="plan"><h2>Plan a print from your shelf</h2>
-<p>In FDM tools set <strong>Pick from</strong> to <strong>My filaments</strong>. The planner now loads only what is in use, and each spool in <strong>Load</strong> gets a second list with your filaments by name.</p>
+<p>In FDM tools set <strong>Pick from</strong> to <strong>My filaments</strong>. The planner now loads only what is in use. Each spool in <strong>Load</strong> has a list of your filaments by name, whichever way Pick from is set. In a kit printed part by part, the lists in Load hold the <strong>Kit filaments</strong> instead, and <strong>add a filament</strong> under Kit filaments offers your filaments in use.</p>
 <div class="pair">
 <figure><img src="assets/filaments-guide/load.jpg" width="560" height="538" alt="Load on five spools: Black, Gray, White and Sapphire Blue as the planner's picks and Gold marked yours, with a list of filaments and a list of areas under each" loading="lazy" /><figcaption>Five of the six filaments on the shelf. Black, Gray and White have been read by a chip, so they show two swatches.</figcaption></figure>
-<figure><img src="assets/filaments-guide/plan.jpg" width="640" height="730" alt="The champion planned from the list: gold armor, blue skirt, white wings" loading="lazy" /><figcaption>The plan it makes: seven of nine areas close. The brown leather and the purple gems are far.</figcaption></figure>
+<figure><img src="assets/filaments-guide/plan.jpg" width="640" height="730" alt="The champion planned from the list: gold armor, blue skirt, white wings" loading="lazy" /><figcaption>The plan it makes: seven of nine areas come close to the painting. The brown leather and the purple gems are far off.</figcaption></figure>
 </div>
 <p>Look over the picks before you print. From this list the planner first took the yellow and left the gold, and the armor came out far from the painting. Setting spool 5 to <strong>Gold</strong> by hand put it right.</p>
-<p>A spool or a kit filament that isn't on your list says <em>not in your filaments</em>, with <strong>Add it</strong> next to it.</p>
+<p>A spool you set by hand to a color that isn't on your list says <em>not in your filaments</em>, with <strong>Add it</strong> next to it. In a kit, a filament under <strong>Kit filaments</strong> says it too once you have changed that list. A spool the planner picked never says it.</p>
 </section>
 
 <section id="cover-depth"><h2>How much a filament hides</h2>
@@ -95,7 +95,7 @@
 <li><strong>Transmission</strong> is the filament's transmission distance: how thick it has to be before no light shines through it from behind. HueForge calls it TD, and many makers print it on the box or the product page. A black sits around 0.1 to 0.3 mm, a white around 3 mm, and a translucent filament goes far higher.</li>
 <li><strong>Cover depth</strong> is how thick it has to be on a flat top to hide the color under it. This is the one the print goes by. Until you type one or measure it, Chromatory takes a fifth of the transmission distance.</li>
 </ul>
-<p>When the maker and name match a product in the <a href="https://openfilamentdatabase.org">Open Filament Database</a>, the transmission distance fills itself in, and the line under the box says which product it came from. A copy of that data ships with the app, so nothing is looked up online. Type over it if yours reads differently.</p>
+<p>When what you filled in matches a product in the <a href="https://openfilamentdatabase.org">Open Filament Database</a>, the transmission distance fills itself in, and the line under the box says which product it came from. For a match, put the brand in <strong>Maker</strong> and the color name in <strong>Name</strong>. The product line, such as Matte PLA, goes in the name or in <strong>Material</strong> and <strong>Finish</strong>. A copy of that data ships with the app, so nothing is looked up online. Type over it if yours reads differently.</p>
 <div class="side">
 <figure><img src="assets/filaments-guide/unknown.jpg" width="560" height="251" alt="Transmission reading 5 mm in gray, with the line: Not known: a print takes 5 mm, a guess. Type what its maker or HueForge gives. Cover depth 1 mm, a fifth of the guess" loading="lazy" /></figure>
 <div>
@@ -107,7 +107,7 @@
 
 <section id="mix"><h2>The mix chip: how your spools blend</h2>
 <p>What a blend prints as depends on your filaments and your printer. Without a chip Chromatory estimates it, and the estimate can be a good way off. The mix chip is a small wall with one column for each spool and each blend, so your printer can show the real colors:</p>
-<figure class="shot-guide"><img src="assets/filaments-guide/mix-stage.jpg" width="1200" height="320" alt="A mix chip shown in the studio: a low wall of 26 columns, from black, gray, white and blue alone to their blends" loading="lazy" /><figcaption>A chip in the colors the plan expects, 26 columns: black, gray, white and blue alone, then 22 of their blends. It's the first of the four chips <a href="#five">five spools</a> take.</figcaption></figure>
+<figure class="shot-guide"><img src="assets/filaments-guide/mix-stage.jpg" width="1200" height="320" alt="A mix chip shown in the studio: a low wall of 26 columns, from black, gray, white and blue alone to their blends" loading="lazy" /><figcaption>A chip in the colors the plan expects, 26 columns: black, gray, white and blue alone, then 22 of their blends. <a href="#five">Five spools</a> take four chips, and this is the first.</figcaption></figure>
 <div class="side">
 <figure><img src="assets/filaments-guide/mix-chip.jpg" width="560" height="767" alt="The Mix chip section: Chip of Every blend (4 spools + 46 blends), Download chip, Download frame on A4, 50 columns, 200 mm long, 10.2 mm tall, 85 layers, Read a photo, and the Blends list with measured and estimated blends, some of them three spools" loading="lazy" /></figure>
 <div>
@@ -125,7 +125,7 @@
 <div class="side">
 <figure><img src="assets/filaments-guide/mix-five.jpg" width="560" height="407" alt="Every blend (5 spools + 90 blends), Chip 1 of 4: Black, Gray, White, Sapphire Blue; loads 1 Black, 2 Gray, 3 White, 4 Sapphire Blue; 26 columns, 104 mm long" loading="lazy" /></figure>
 <div>
-<p>A chip never loads more than four filaments, so it prints on a four-tool printer. Every blend of five spools is spread over four chips, of six spools over six. A second list picks the chip, and the line under it says what to load on which tool.</p>
+<p>A chip of <strong>Every blend</strong> never loads more than four filaments, so it prints on a four-tool printer. The blends of five spools are spread over four chips, those of six spools over six. A second list picks the chip, and the line under it says what to load on which tool. A chip of <strong>This plan</strong> or <strong>Not read yet</strong> is always one chip. It loads every spool it needs, and on a print of five spools or more that can be more than four.</p>
 <p>With a kit planned <a href="fdm-printing.html#kit">part by part</a>, <strong>Chip for</strong> says which print's spools a chip is made of.</p>
 </div>
 </div>
@@ -133,11 +133,11 @@
 
 <section id="read"><h2>Print the chip and read it</h2>
 <ol>
-<li><strong>Download chip</strong> and open it in your slicer. The file carries your print's layer height, so leave that as it is. Load the spools in the order the panel names, and print it.</li>
-<li><strong>Download frame</strong> and print it on plain white paper at actual size. The bar at the top right should measure 50 mm.</li>
+<li><strong>Download chip</strong> and open it in your slicer. The file carries your print's layer height, so leave that as it is. In your slicer the filaments arrive in the chip's colors, filament 1 first. Load your spools to match, and print it. With several chips, the line under the chip list names them too.</li>
+<li>Pick your paper in the list beside the button, <strong>A4</strong> or <strong>US Letter</strong>. It starts on A4. Then <strong>Download frame</strong> and print it on plain white paper at actual size. The bar at the top right should measure 50 mm.</li>
 <li>Lay the chip on its back inside the dashed outline, rounded edge at the top, column 1 at the left.</li>
 <li>Photograph it from straight above in even daylight, about 30 cm (a foot) away, with all four black corner squares in the picture. From further off, dark colors come out lighter than they are.</li>
-<li>Press <strong>Read a photo</strong> and pick it.</li>
+<li>Set <strong>Chip of</strong> as it was when you downloaded the chip, with the same spools in Load and the same <strong>Blends</strong> setting. Then press <strong>Read a photo</strong> and pick the photo. It is read as the chip the section shows.</li>
 </ol>
 <figure class="shot-guide"><img src="assets/filaments-guide/mix-frame.jpg" width="1100" height="672" alt="The mix chip frame: printed instructions, a 50 mm bar, the four filaments chip 1 loads, and a frame with a black square in each corner and a dashed outline numbered 1 to 26" loading="lazy" /><figcaption>The frame for chip 1 of 4. Each chip has a matching frame, so download the two together.</figcaption></figure>
 <p>The phone can be held any way up. With several chips you don't have to say which one you photographed: Chromatory recognizes it and tells you, <em>Read chip 3 of 4</em>. If the chip isn't where the frame expects it, or the photo is too close to tell the columns apart, it says so and stores nothing.</p>
@@ -146,7 +146,7 @@
 <div class="side">
 <figure><img src="assets/filaments-guide/readings.jpg" width="560" height="182" alt="Readings, 19 Dec 2026: four rows of split swatches, the expected color on one half and the read one on the other, 10.2 apart on average, and a forget button" loading="lazy" /></figure>
 <div>
-<p>Each swatch in <strong>Readings</strong> shows what was expected beside what the photo read. The blends of this chip came out 10.2 apart on average. That's the ΔE number: the lower, the closer, and under 2 is very close. Over 10 is clearly another color, and that is the reason to print a chip.</p>
+<p>Each swatch in <strong>Readings</strong> shows what was expected beside what the photo read. The blends of this chip came out 10.2 away from what was expected, on average. That's the ΔE number: the lower, the closer, and under 2 is very close. Over 10 is clearly another color, and that is the reason to print a chip.</p>
 </div>
 </div>
 <ul>
@@ -158,14 +158,14 @@
 </section>
 
 <section id="cover"><h2>The cover chip: how deep to paint a top</h2>
-<p>The cover chip is a flat plate the size of a stick of gum. Its base is a dark stripe and a light one, and across the edge between them lie squares of the filament you're measuring, each thicker than the last. Through a thin square you still see the edge. The first square where it's gone is the filament's cover depth.</p>
+<p>The cover chip is a flat plate the size of a stick of gum. Its base is a dark stripe and a light one, and across the edge between them lie squares of the filament you're measuring, each thicker than the last. Through a thin square you still see the edge. The thickness of the first square where it's gone is the filament's cover depth.</p>
 <figure class="shot-guide"><img src="assets/filaments-guide/cover-steps.jpg" width="1100" height="428" alt="A drawing of a cover chip from above: a white and a black stripe with eight squares across the edge. In squares 1 to 5 the dark half shows through less and less; from square 6, 0.84 mm, it is even" loading="lazy" /><figcaption>A drawing of a chip for a white at 0.12 mm layers. Here the answer is step 6.</figcaption></figure>
 <div class="side">
 <figure><img src="assets/filaments-guide/cover-chip.jpg" width="560" height="771" alt="The Cover chip section with one reading: Filament White, no second filament, base Black and White, 8 steps, 64 by 16 mm, 2.58 mm tall. Below: White covers in 0.84 mm: step 6, read by eye. Flat tops in it are painted that deep from now on" loading="lazy" /></figure>
 <div>
-<p>Pick what to measure under <strong>Filament</strong>, and a second one under <strong>And</strong> if you want two rows on one chip. <strong>Base</strong> sets the two stripes. They start on your darkest and lightest, and the filament you measure can be one of them, so a chip of a black and a white needs two tools.</p>
+<p>Pick what to measure under <strong>Filament</strong>, and a second one under <strong>And</strong> if you want two rows on one chip. <strong>Base</strong> sets the two stripes. They start on your darkest and lightest filaments in use. When none is dark enough or light enough, the stripe starts on <em>any black filament</em> or <em>any white filament</em> instead. The filament you measure can be one of the stripes, so a chip of a black and a white needs two tools.</p>
 <p>Then <strong>Download chip</strong> and open it in your slicer. It's made for the layer height and nozzle of your print, so change neither. Print it flat, as it comes, with no supports. At 0.12 mm layers this one is 21 layers.</p>
-<p>There are two ways to read it:</p>
+<p>Before you read it, check that <strong>Filament</strong>, <strong>And</strong> and the print's layer height are as they were when you downloaded the chip. The reading goes to the filament the section shows. There are two ways to read it:</p>
 <ul>
 <li><strong>Read by eye</strong>: look straight down in good light, find the first step with no edge, and pick it from the list.</li>
 <li><strong>Read a photo</strong>: <strong>Download frame</strong>, print it at actual size and lay the chip on it, step 1, the thinnest, at the left and the dark stripe along the bottom. Photograph it like the mix chip. All the steps are compared, so it reads finer than the eye.</li>
@@ -201,7 +201,7 @@
 <li><strong>The photo is refused.</strong> Fill the picture with the frame, all four black squares showing, from about 30 cm. Daylight without a shadow or a glare helps most. For a cover chip, it says which step is off.</li>
 <li><strong>The frame was printed "fit to page".</strong> Measure the bar. If it isn't 50 mm, print it again at 100%.</li>
 <li><strong>The chip doesn't fit the frame.</strong> The two belong to one layer height. Download both again after you change it.</li>
-<li><strong>Two chips look alike in the photo.</strong> Choose the chip under <strong>Read as</strong> and read the photo again.</li>
+<li><strong>Two chips look alike in the photo.</strong> In the <strong>Read</strong> row, change the list from <em>The chip in the photo</em> to the chip you printed, and read the photo again. The message calls that list <strong>Read as</strong>.</li>
 <li><strong>The planner leaves out a filament you want.</strong> Check that it's <strong>in use</strong>, then set it on a spool by hand in Load.</li>
 <li><strong>There's no Mix chip section.</strong> It shows for a color print with blends. Set Colors to From the painting and Blends to All or 1:1 only, and bake again if the panel asks for it. With PrusaSlicer or OrcaSlicer picked there is none, because their files carry no blends.</li>
 </ul>

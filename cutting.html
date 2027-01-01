@@ -43,12 +43,12 @@
 <li><strong>Scissor cut</strong> follows a line you draw. It's for a cut through the middle of something, where the sculpt has no crease that goes all the way round.</li>
 <li><strong>Seams</strong> cuts a part at every crease it finds, all at once. Good for a kit that was welded into one file.</li>
 </ul>
-<p>Keep <strong>cap cut faces</strong> ticked, or the pieces of <strong>Scissor cut</strong> and <strong>Seams</strong> come out as open shells. (A ring cut always gets its faces.)</p>
+<p>Keep <strong>cap cut faces</strong> ticked, or the pieces of <strong>Scissor cut</strong> and <strong>Seams</strong> come out as open shells. (A ring cut without an alignment pin always gets its faces.)</p>
 <div class="note"><p>One undo takes back a whole cut. But a cut you've saved with <strong>Save scene</strong> is part of the scene, and undo no longer reaches it. If you're not sure of a cut, choose <strong>Save as a new scene</strong> first, in the menu beside Save scene.</p></div>
 </section>
 
 <section id="ring"><h2>Ring cut: point at a piece</h2>
-<p>Press <strong>Ring cut</strong> and move the pointer over the part. The piece under it lights up blue, with a ring where the cut would go. If that's only part of what you want off, don't click yet: <strong>Shift-click</strong> each piece that belongs to it. Then a plain click takes everything blue off as a single piece. (For a pin in the joint, tick <a href="#pin"><strong>alignment pin</strong></a> before that click.) A click beside the model does nothing.</p>
+<p>Press <strong>Ring cut</strong> and move the pointer over the part. The piece under it lights up blue, with a ring where the cut would go. If that's only part of what you want off, don't click yet: <strong>Shift-click</strong> each piece that belongs to it. Then a plain click takes everything blue off as a single piece. (For a pin in the joint, tick <a href="#pin"><strong>alignment pin</strong></a> before that click.) A click beside the model does nothing. To turn the view, hold <kbd>Ctrl</kbd> while you drag: a press on the model counts as a click as soon as the button goes down. <a href="keyboard.html#mac">On a Mac</a>, Command stands in for Ctrl and Option for Alt.</p>
 <div class="pair">
 <figure><img src="assets/cutting-guide/ring-hover.jpg" width="660" height="979" alt="The champion's body in white with the pauldron lit blue and a thin orange ring round its edge" loading="lazy" /><figcaption>The pointer on the pauldron.</figcaption></figure>
 <figure><img src="assets/cutting-guide/ring-gather.jpg" width="660" height="979" alt="The same view with the whole arm below the pauldron blue: upper arm, bracer and hand" loading="lazy" /><figcaption>Upper arm, bracer and hand gathered with Shift-click, to come off as one.</figcaption></figure>
@@ -72,17 +72,17 @@
 <figure><img src="assets/cutting-guide/line-crease.jpg" width="760" height="507" alt="The line as first drawn, the middle point just under the trunk's fold" loading="lazy" /><figcaption>Before.</figcaption></figure>
 <figure><img src="assets/cutting-guide/line-dragged.jpg" width="760" height="507" alt="The middle point dragged down the trunk, the red line on both sides following it" loading="lazy" /><figcaption>The middle point dragged down. The line follows on both sides.</figcaption></figure>
 </div>
-<p>Turn the model as you go and carry on round the back. To close the loop, click the yellow point you started with or press <strong>Close loop</strong>. With <kbd>Shift</kbd> held, Close loop draws that last stretch straight.</p>
+<p>Turn the model as you go and carry on round the back. Hold <kbd>Ctrl</kbd> while you drag to turn it: a plain press on the part drops a point. To close the loop, click the yellow point you started with or press <strong>Close loop</strong>. With <kbd>Shift</kbd> held, Close loop draws that last stretch straight.</p>
 <div class="side">
 <figure><img src="assets/cutting-guide/loop-closed.jpg" width="700" height="1014" alt="Hastur in two colors: blue above the cut, red below, with an amber film between them" loading="lazy" /></figure>
 <div>
 <p>When the line goes all the way round, the part turns two colors, blue on one side and red on the other. Those are the two pieces you'll get. The amber film between them is the face the cut will make.</p>
 <p>Nothing is cut yet, so this is the time to <a href="#face">shape the face</a> or <a href="#pin">add a pin</a>. Look at it from all sides, and when you like it, press <strong>Cut</strong>. On this model, 990,000 triangles, that took twelve seconds. A cancel button over the stage stops it and leaves your line as it was.</p>
-<p><span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> takes back the last point or drag, and <kbd>Esc</kbd> leaves the tool.</p>
+<p><span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> takes back the last point or drag, and <kbd>Esc</kbd> leaves the tool. While the film shows, <span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> first takes off the green handles on it, one for each press, and then the last point.</p>
 </div>
 </div>
 <h3>When the loop is closed but nothing separates</h3>
-<p>Then the two sides still touch somewhere else. A figure cut at one ankle also stands on the other foot, and maybe on the tip of a sword. The bench looks for those places and, up to six of them, draws an orange ring round each. <strong>Cut</strong> cuts those rings along with your line, so look at them first. If you don't like where one went, press <strong>New line</strong> and draw that cut yourself. With more than six it only marks the places, and you draw the cuts with New line.</p>
+<p>Then the two sides still touch somewhere else. A figure cut at one ankle also stands on the other foot, and maybe on the tip of a sword. The bench looks for those places and draws an orange ring round up to six of them. <strong>Cut</strong> cuts those rings along with your line, so look at them first. If you don't like where one went, press <strong>New line</strong> and draw that cut yourself. With more than six it only marks the places, and you draw the cuts with New line.</p>
 </section>
 
 <section id="face"><h2>The shape of the cut face</h2>
@@ -97,7 +97,7 @@
 </div>
 </div>
 <h3>Weight points</h3>
-<p>The film has a green handle in the middle. Drag it up or down and the face follows. With <strong>Film click</strong> on <strong>adds a weight point</strong>, a click somewhere else on the film adds another handle, and you can pull that one too. Each one is a weight on the face, and it stays where you leave it.</p>
+<p>The film has a green handle in the middle. Drag it up or down and the face follows. With <strong>Film click</strong> on <strong>adds a weight point</strong>, a click somewhere else on the film adds another handle, and you can pull that one too. If you never moved the middle handle, it goes away when you add one. Each one is a weight on the face, and it stays where you leave it.</p>
 <div class="pair">
 <figure><img src="assets/cutting-guide/film-flat.jpg" width="720" height="386" alt="A close view of the amber film across Hastur's trunk, almost level, with a green handle in the middle" loading="lazy" /><figcaption>The film as it comes, with Flat face at 90%.</figcaption></figure>
 <figure><img src="assets/cutting-guide/film-weight.jpg" width="720" height="386" alt="The same film with its middle pulled up into a cone under the green handle" loading="lazy" /><figcaption>The handle dragged up. The lower piece gets this cone, the upper one a hollow to match.</figcaption></figure>
@@ -112,7 +112,7 @@
 <figure><img src="assets/cutting-guide/flat-lower.jpg" width="720" height="461" alt="Hastur's lower half after the flat cut: an even plateau with a square pin in the middle" loading="lazy" /><figcaption>The flat face. Easy to sand, but it overlaps the other half by 0.44 mm at one spot. The square stump is an <a href="#pin">alignment pin</a>, placed before the cut.</figcaption></figure>
 <figure><img src="assets/cutting-guide/material-lower.jpg" width="720" height="461" alt="The same half cut with follow the material: the face dips and rises with the trunk, with a flat pad round the pin" loading="lazy" /><figcaption>Following the material. The face rolls with the trunk, with a small flat pad under the pin.</figcaption></figure>
 </div>
-<p>It costs time: 43 seconds here instead of 12. Flat face does nothing with it, and there are no green handles, because the shape comes from the part.</p>
+<p>It costs time, because each piece is rebuilt: about half a minute on a big sculpt, and about two minutes on one with millions of triangles. Flat face does nothing with it, and there are no green handles, because the shape comes from the part.</p>
 <h3>Carve overlaps</h3>
 <p>Some overlaps were there before the cut. The champion's sleeve passes a tenth of a millimeter through the armor around it, as sculpts often do, and after the cut the status line says so. <strong>carve overlaps</strong> is for those, but only <strong>Split</strong>, under Seams, does it: the bigger piece is hollowed wherever the smaller one reaches into it. A <strong>tolerance</strong> box appears next to it, for a little extra air so the parts slide together. A scissor cut or a ring cut leaves such an overlap as it was, ticked or not. A tenth of a millimeter you can leave to the sandpaper.</p>
 </section>
@@ -136,7 +136,7 @@
 <p>The sizes come from the face, so a wrist gets a thin pin and a waist a stout one. All of them can be typed:</p>
 <ul>
 <li><strong>base</strong> and <strong>tip</strong>: how wide the square is at the face and at the end.</li>
-<li><strong>depth</strong>: how far it reaches into the other piece, from 1 mm. A socket never goes deeper than seven tenths of what is there, and the Pins line shows what you'll get if that's less than you asked for.</li>
+<li><strong>depth</strong>: how far it reaches into the other piece, from 1 mm. A socket never goes deeper than seven tenths of the material that is there, and the Pins line shows what you'll get if that's less than you asked for.</li>
 <li><strong>clearance</strong>: the air between pin and socket, on each side. It opens at 0.15 mm. If your printer runs tight, print one joint as a test before the whole figure.</li>
 </ul>
 <p>The button <strong>pins on piece A</strong> moves the pin to the other half. Put it on the piece that prints with its cut face up.</p>
@@ -151,7 +151,7 @@
 </section>
 
 <section id="seams"><h2>Seams: everything at once</h2>
-<p>With <strong>Seams</strong>, sliding the <strong>Seam angle</strong> colors the part by the pieces it would come apart into, and the <strong>Found</strong> list counts them. What you see is what <strong>Split</strong> cuts.</p>
+<p>With <strong>Seams</strong>, sliding the <strong>Seam angle</strong> colors the part by the pieces it would come apart into, and the <strong>Found</strong> list shows each one with its triangle count and share. What you see is what <strong>Split</strong> cuts.</p>
 <div class="side">
 <figure class="panel-shot"><img src="assets/cutting-guide/seams-panel.jpg" width="620" height="518" alt="The Split panel at 12 degrees: ten colored entries under Found, from 397,645 triangles down to 3,501, and the line 10 pieces at 12 degrees: the colors show the cut. Split applies it" loading="lazy" /></figure>
 <div>
@@ -167,7 +167,7 @@
 </section>
 
 <section id="paint"><h2>What happens to the paint</h2>
-<p>It stays. The areas on both pieces keep their paint exactly up to the cut, and the pieces are ready to <a href="painting-areas.html">paint on</a>. The new faces are bare, since nobody ever painted them.</p>
+<p>It stays. The areas on every piece keep their paint exactly up to the cut, and the pieces are ready to <a href="painting-areas.html">paint on</a>. The new faces are bare, since nobody ever painted them.</p>
 <p>The lit views can't show a cut before it is saved. If you go to one with a fresh cut on the bench, it asks: save the scene and light it, discard the bench's changes, or stay.</p>
 <p>Pieces of one cut also remember each other. In the Fit view, <strong>Mate faces</strong> puts them back exactly where they were with one click on each cut face, which is a quick way to check a joint with a pin in it. See <a href="workbench.html#mate">Mate faces</a>.</p>
 </section>
@@ -177,16 +177,16 @@
 <li><strong>Cut stays gray.</strong> The line doesn't separate the part yet. The status line says how many points you have and what's missing. Close the loop, or turn the model and look for the gap.</li>
 <li><strong>The line takes a long way round.</strong> It found a crease it likes better than yours. Add a point in between, or hold <kbd>Shift</kbd> for that stretch.</li>
 <li><strong>"OVERLAP by about 0.20 mm".</strong> The two pieces share a little space. If it says a surface reaches through the cut face, try follow the material or a pulled face. If it says the surfaces pass through each other as before the cut, the sculpt came that way: sand it, or cut with Seams and carve overlaps ticked. Under 0.05 mm it says they meet: that is too little to notice in most prints.</li>
-<li><strong>The film comes out through the side of the model.</strong> Follow the material, or a few more points on the line where it turns.</li>
+<li><strong>The film comes out through the side of the model.</strong> Tick <strong>follow the material</strong>, or place a few more points on the line where it turns.</li>
 <li><strong>A piece has open edges after the cut.</strong> Usually the part had them before. Undo, run <a href="repair.html">Repair mesh</a>, and cut again.</li>
 <li><strong>Every angle finds the whole part as one piece.</strong> Some sculpts have no closed creases at all. Use the scissors.</li>
 <li><strong>The pin is too tight in the print.</strong> Raise the clearance by 0.05 mm on each side, or sand the pin. It tapers, so a little goes a long way.</li>
-<li><strong>It takes a long time.</strong> Cutting works on the original mesh, every triangle of it. Expect ten to twenty seconds for a million triangles, about a minute for a split into many pieces or a face that follows the material.</li>
+<li><strong>It takes a long time.</strong> Cutting works on the original mesh, every triangle of it. Expect ten to twenty seconds for a million triangles, up to a minute for a split into many pieces or a face that follows the material.</li>
 </ul>
 </section>
 
 <section id="more"><h2>More guides</h2>
-<p>A part that arrives with holes comes first: <a href="repair.html">Repair and make solid</a>. For wires and magnets in the joint, see <a href="channels.html">Channels and magnets</a>. Back to <a href="workbench.html">the workbench</a>, or on to <a href="resin-printing.html">supports for resin</a> and <a href="fdm-supports.html">supports for FDM</a>. There is a short video of the scissors in <a href="tutorials.html#scissor-cut">the tutorials</a>. Or see <a href="guides.html">all the guides</a>.</p>
+<p>A part that arrives with holes needs a repair first: <a href="repair.html">Repair and make solid</a>. For wires and magnets in the joint, see <a href="channels.html">Channels and magnets</a>. Back to <a href="workbench.html">the workbench</a>, or on to <a href="resin-printing.html">supports for resin</a> and <a href="fdm-supports.html">supports for FDM</a>. There is a short video of the scissors in <a href="tutorials.html#scissor-cut">the tutorials</a>. Or see <a href="guides.html">all the guides</a>.</p>
 <p class="credit-line">Celestial Champion, sculpt by Rescale Miniatures. Hastur, sculpt by NS Miniatures.</p>
 </section>
 

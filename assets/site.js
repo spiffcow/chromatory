@@ -118,19 +118,16 @@ if (trailer) {
   if (location.hash === '#phone-demo') selectTrailer(document.getElementById('phone-demo'));
 }
 
-// The first screen: one view of a model, lit on one side of the divider and as paint by numbers on the other.
+// Two pictures of one view: lit on one side of the divider and as paint by numbers on the other.
 const split = document.querySelector('.split');
 if (split) {
   const range = split.querySelector('input');
-  const narrow = matchMedia('(max-width: 1040px)');
-  // The range covers the part of the picture the model stands in; the words have the rest.
-  const place = value => split.style.setProperty('--at', (narrow.matches ? value : 42 + value * 0.58) + '%');
+  const place = value => split.style.setProperty('--at', value + '%');
   const start = Number(range.value);
   range.addEventListener('input', () => place(Number(range.value)));
-  narrow.addEventListener('change', () => place(Number(range.value)));
   place(start);
-  // Once, on arrival: the numbers are drawn over the lit model.
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  // Once, when it comes into view: the numbers are drawn over the lit model.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
     let from = null, stopped = false;
     range.addEventListener('pointerdown', () => { stopped = true; }, { once: true });
     range.addEventListener('keydown', () => { stopped = true; }, { once: true });
@@ -141,8 +138,14 @@ if (split) {
       place(start * eased);
       if (t < 1) requestAnimationFrame(sweep);
     };
-    place(0);
-    Promise.all([...split.querySelectorAll('img')].map(img => img.decode().catch(() => {}))).then(() => requestAnimationFrame(sweep));
+    const seen = new IntersectionObserver(entries => {
+      if (!entries.some(e => e.isIntersecting)) return;
+      seen.disconnect();
+      if (stopped) return;
+      place(0);
+      Promise.all([...split.querySelectorAll('img')].map(img => img.decode().catch(() => {}))).then(() => requestAnimationFrame(sweep));
+    }, { threshold: 0.5 });
+    seen.observe(split);
   }
 }
 

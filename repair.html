@@ -45,7 +45,7 @@
 <li>Look at the X-ray again. <strong>Rebuild surface</strong> is only for when something is left that matters.</li>
 </ol>
 <p><strong>Fill gaps</strong> is for a seam or a slit you want to close by hand. It needs a closed part, so it comes last.</p>
-<p>Everything here is one undo step, and nothing touches the file you imported. Big parts take a while. A spinner shows over the stage with a cancel button, and canceling leaves the part as it was. If you were repairing several parts, the ones already finished stay repaired.</p>
+<p>Each of these is one undo step, and nothing touches the file you imported. Big parts take a while. A spinner shows over the stage with a cancel button, and canceling leaves the part as it was. If you were repairing several parts, the ones already finished stay repaired.</p>
 </section>
 
 <section id="notice"><h2>When a part arrives broken</h2>
@@ -97,8 +97,8 @@
 <li>caps holes up to the size in the box, <strong>holes up to</strong> 2 mm to start,</li>
 <li>takes out tiny tangled spots and closes them again, up to half a millimeter across.</li>
 </ul>
-<p>Then it tells you what it did and what it left. The line can get long. For the champion's halberd it named 3 capped holes, 16 faces turned the right way, 75 tangled spots and 32 cracks, all in one press of under two minutes.</p>
-<p>It's careful on purpose. A rim that is twisted too badly is left open and reported, because a cap over it would flatten something. The same goes for the longer lines where two pieces touch: anything over half a millimeter counts as a seam between pieces, and Repair mesh leaves it for <strong>Make solid</strong>, which can join them. It says how many are left and where, in millimeters. (Raising <strong>holes up to</strong> changes nothing here: that box is only for holes.)</p>
+<p>Then it tells you what it did and what it left. The line can get long. For the champion's halberd it named 3 capped holes, 16 faces turned the right way, 75 tangled spots and 32 cracks, all from one press, in under two minutes.</p>
+<p>It's careful on purpose. A rim that is twisted too badly is left open and reported, because a cap over it would flatten something. The same goes for the longer lines where two pieces touch: anything over half a millimeter counts as a seam between pieces, and Repair mesh leaves it for <strong>Make solid</strong>, which can join them. The line says how many are left and where, in millimeters. (Raising <strong>holes up to</strong> changes nothing here: that box is only for holes.)</p>
 </section>
 
 <section id="xray"><h2>X-ray: the air a print would trap</h2>
@@ -118,21 +118,21 @@
 <figure><img src="assets/repair-guide/xray-red.jpg" width="760" height="608" alt="The tentacle mass in X-ray with two narrow red shapes deep inside" loading="lazy" /><figcaption>Two enclosed voids, 109 mm³ together. They lie between the two pieces this part was merged from.</figcaption></figure>
 <figure><img src="assets/repair-guide/xray-orange.jpg" width="760" height="608" alt="The same view after Make solid, the two shapes now orange" loading="lazy" /><figcaption>After Make solid the pieces are one. The same air is still there, now behind a seam, so it's orange.</figcaption></figure>
 </div>
-<p>Yellow shows up once <strong>gap up to</strong>, the box beside Make solid, is above 0. Set it, press <strong>Find</strong> under Look and X-ray looks again. At 0.6 mm this part has four yellow pockets, 285 mm³ together: the ones in the picture at the top. Real slots and folds aren't marked. The line says how much of that it left alone.</p>
+<p>Yellow shows up once <strong>gap up to</strong>, the box beside Make solid, is above 0. Set it, press <strong>Find</strong> under Look and X-ray looks again. At 0.6 mm this part has four yellow pockets, 285 mm³ together: the ones in the picture at the top. Real slots and folds aren't marked. The line says how much air of that kind it left alone.</p>
 </section>
 
 <section id="cavities"><h2>Fill cavities: choose which voids to fill</h2>
 <p><strong>Fill cavities</strong> numbers the enclosed voids on the model and lists them in the dock's <strong>Repair</strong> tab with their size.</p>
 <figure class="shot-guide"><img src="assets/repair-guide/cavities.jpg" width="960" height="923" alt="The tentacle mass see-through with markers 1, 2 and 3, and below it the Repair tab with void 1 at 17.4 mm³, void 2 at 17.1 mm³ and void 3 at 0.1 mm³" loading="lazy" /><figcaption>The tentacle mass before Make solid, with three voids to choose from. The two red streaks beside number 2 are the ones from the X-ray above. They get no number.</figcaption></figure>
 <div class="side">
-<figure><img src="assets/repair-guide/cavity-slice.jpg" width="760" height="511" alt="A cut through solid material with a half-moon shaped red pocket numbered 1 and a blue one numbered 2" loading="lazy" /></figure>
+<figure><img src="assets/repair-guide/cavity-slice.jpg" width="760" height="511" alt="A cut through solid material with a half-moon-shaped red pocket numbered 1 and a blue one numbered 2" loading="lazy" /></figure>
 <div>
 <p>The target button on a row takes you there and shows the part sliced open, so you can see what it is. It's only a view: the part stays whole. The plain color is solid material and the colored shape is the void. These two are pockets in the shape of a half-moon.</p>
-<p>Tick the ones to fill, in the list or by clicking their numbers, and press <strong>Fill checked</strong>.</p>
+<p>Tick the ones to fill, in the list or by clicking their numbers, and press <strong>Fill checked</strong>. When you're through, press <strong>Done filling</strong>. Review openings, Repair mesh and Make solid stay gray until you do.</p>
 </div>
 </div>
 <div class="says"><p>filled: sealed 34.5mm³ · voids 1, 2, 3 filled exactly: their inner surfaces removed, every other triangle as it was. Ctrl+Z undoes it. · now: 2 enclosed voids (109mm³) in red</p></div>
-<p>The two that are left are those red streaks. They're the air between two pieces, and as long as the pieces are separate, no closed wall goes round that air, so there is nothing to fill. Make solid is the tool for that, where it can close it exactly. When Fill cavities finds nothing in a part of several pieces, the status line tells you so.</p>
+<p>The two that are left are those red streaks. They're the air between two pieces, and as long as the pieces are separate, no closed wall goes round that air, so there is nothing to fill. Make solid is the tool for that: it closes that air where it can do so exactly. When Fill cavities finds nothing in a part of several pieces, the status line tells you so.</p>
 <p><strong>AI assist</strong> above the list is optional. Your AI tries a few combinations on a copy, looks at the results and ticks the ones it would fill. It uses the AI you set up on the <a href="assistant.html">Assistant</a> page, and nothing is filled until you press Fill checked.</p>
 </section>
 
@@ -152,7 +152,7 @@
 </section>
 
 <section id="rebuild"><h2>Rebuild surface: the last resort</h2>
-<p>Some parts are past exact repair. A sculpt that passes through itself all over, or a hole with a rim of thousands of edges. For those, <strong>Rebuild surface (remesh)</strong> goes over the whole part with a fine grid and makes one clean closed shell that looks like it. It's behind the <strong>⋮</strong> beside Make solid.</p>
+<p>Some parts are past exact repair. A sculpt that passes through itself all over, or a hole with a rim of thousands of edges. For those, <strong>Rebuild surface (remesh)</strong> goes over the whole part with a fine grid and makes one clean closed shell that looks like it. It fills the voids too. With <strong>gap up to</strong> above 0 it also fills the yellow pockets. It's behind the <strong>⋮</strong> beside Make solid.</p>
 <div class="side">
 <figure class="panel-shot"><img src="assets/repair-guide/rebuild.jpg" width="760" height="572" alt="The dialog Rebuild the whole surface? with step on auto, a checkbox keep clean surface, Cancel and Rebuild surface" loading="lazy" /></figure>
 <div>
@@ -166,33 +166,33 @@
 <figure><img src="assets/repair-guide/rebuilt.jpg" width="560" height="792" alt="The tentacles merged into one part, with suckers and skin folds sharp" loading="lazy" /></figure>
 <div>
 <p>These tentacles, four parts merged into one, came with 8,847 open edges. Repair mesh left three holes, the largest 22.9 mm wide, and Review openings couldn't outline them. Rebuild surface with <strong>keep clean surface</strong> closed the part in under 40 seconds:</p>
-<div class="says"><p>outer surface kept exactly where it was clean on JennyBarnes_Statue_Tentacle_01 + 3 more (kept 92.2% of the outer surface exactly, rebuilt the rest at 0.365 mm (1,244,372 triangles)): one closed shell across 1 of 1 part.</p></div>
+<div class="says"><p>… · outer surface kept exactly where it was clean on JennyBarnes_Statue_Tentacle_01 + 3 more (kept 92.2% of the outer surface exactly, rebuilt the rest at 0.365 mm (1,244,372 triangles)): one closed shell across 1 of 1 part. Ctrl+Z undoes all of it.</p></div>
 </div>
 </div>
 <p>A painted part gets its paint back on the new surface. If the clean parts and the new ones can't be joined, the whole surface is rebuilt and the status line says so.</p>
 </section>
 
 <section id="gaps"><h2>Fill gaps: a pen for seams and slits</h2>
-<p><strong>Fill gaps</strong> closes narrow gaps, but only the ones you paint. It's for a seam between two pieces that will show, or a slit too thin to print. The part has to be closed first, so patch its holes before you start. If the line under Look still counts edges where two surfaces touch, run Make solid too.</p>
+<p><strong>Fill gaps</strong> closes narrow gaps, but only the ones you paint. It's for a seam between two pieces that would show, or a slit too thin to print. The part has to be closed first, so patch its holes before you start. If the line under Look still counts edges where two surfaces touch, run Make solid too.</p>
 <div class="pair">
-<figure><img src="assets/repair-guide/gaps-amber.jpg" width="760" height="562" alt="A close view between the tentacles: amber on both sides of a seam" loading="lazy" /><figcaption>Amber: walls that face each other closer than 0.5 mm. The pale areas are the same thing behind the surface.</figcaption></figure>
+<figure><img src="assets/repair-guide/gaps-amber.jpg" width="760" height="562" alt="A close view between the tentacles: amber on both sides of a seam" loading="lazy" /><figcaption>Amber: walls that face each other less than 0.5 mm apart. The pale areas are the same thing behind the surface.</figcaption></figure>
 <figure><img src="assets/repair-guide/gaps-green.jpg" width="760" height="562" alt="The same view with a green stroke along the seam" loading="lazy" /><figcaption>Green: a stroke along the seam. This is what gets filled.</figcaption></figure>
 </div>
 <div class="side">
 <figure class="panel-shot"><img src="assets/repair-guide/gaps-panel.jpg" width="620" height="235" alt="The Gaps row while the pen is on: Done, up to 0.5 mm, brush 2 mm, Fill painted (320), Clear" loading="lazy" /></figure>
 <div>
-<p>Set <strong>up to</strong> to the widest gap you want to see, 0.5 mm to start, and press Fill gaps. Paint with the left button, erase with the right. <kbd>Ctrl</kbd>+scroll sizes the brush, and holding <kbd>Ctrl</kbd> while you drag turns the view.</p>
+<p>Set <strong>up to</strong> to the widest gap you want to see, 0.5 mm to start, and press Fill gaps. Paint with the left button, erase with the right. <kbd>Ctrl</kbd>+scroll sizes the brush, and holding <kbd>Ctrl</kbd> while you drag turns the view. <a href="keyboard.html#mac">On a Mac</a>, Command stands in for Ctrl and Option for Alt.</p>
 <p>Then <strong>Fill painted</strong>. The air between the walls becomes a plug, joined to the part. It stops a hair below the opening, so the seam line stays as a fine groove, but nothing is hollow behind it.</p>
 </div>
 </div>
 <div class="says"><p>filled gaps: 3.1mm³ in 1 stretch · plugged and joined exactly, every triangle away from them as it was. Ctrl+Z undoes it.</p></div>
-<p>A fill on two million triangles took close to half a minute.</p>
+<p>A fill on two million triangles took close to half a minute. Press <strong>Done</strong> to put the pen away. Review openings, Repair mesh and Make solid stay gray while it's on.</p>
 </section>
 
 <section id="trouble"><h2>If it goes wrong</h2>
 <ul>
 <li><strong>"No openings could be outlined for patching."</strong> The rims are too complex. Try Repair mesh with a larger <strong>holes up to</strong> (10 mm is the most), then Rebuild surface.</li>
-<li><strong>"left 3 open".</strong> Repair mesh found holes above the size in the box, or a rim it didn't trust. Raise the size if you're sure those are holes and not a modeled opening.</li>
+<li><strong>"left 3 open".</strong> Repair mesh found holes above the size in the box, or a rim it didn't trust. Raise the size if you're sure those are holes and not openings the sculptor meant.</li>
 <li><strong>A cap covers something that was meant to be open.</strong> Undo, use Review openings and uncheck that one.</li>
 <li><strong>X-ray shows red and Fill cavities lists nothing.</strong> The air is between pieces. Make solid first.</li>
 <li><strong>Make solid leaves voids unsealed.</strong> If the line under Look counts open edges, run Repair mesh and then Make solid again. If it doesn't, closing them would open the outside: leave them, or rebuild with keep clean surface.</li>

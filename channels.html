@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://chromatory.com/channels.html" />
 <meta property="og:site_name" content="Chromatory" />
 <meta property="og:image" content="https://chromatory.com/assets/channels-guide/route.jpg" />
-<meta property="og:image:alt" content="A robed figure seen through in X-ray, with an orange channel running from under the base up to the eye" />
+<meta property="og:image:alt" content="A robed figure in the X-ray view, with an orange channel running from under the base up to the eye" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="theme-color" content="#0b0d0f" />
 <link rel="icon" href="assets/chromatory-icon.png" />
@@ -36,17 +36,17 @@
 <div class="guide">
 
 <section id="route"><h2>Route a channel</h2>
-<figure class="shot-guide"><img src="assets/channels-guide/route.jpg" width="760" height="1148" alt="Hastur seen through in X-ray. An orange tube runs from a green ball under the base straight up through the body and bends forward to a blue ball at the eye" loading="lazy" /><figcaption>A 2 mm channel through Hastur, from under the base to the big eye. X-ray is on to show it.</figcaption></figure>
+<figure class="shot-guide"><img src="assets/channels-guide/route.jpg" width="760" height="1148" alt="Hastur in the X-ray view. An orange tube runs from a green ball under the base straight up through the body and bends forward to a blue ball at the eye" loading="lazy" /><figcaption>A 2 mm channel through Hastur, from under the base to the big eye. X-ray is on to show it.</figcaption></figure>
 <p>Is the figure going to be cut anyway? Then <a href="cutting.html">cut it</a> first. Two short channels that meet at a joint are easier to thread than one long one, and you can check both ends.</p>
 <p>Select the part and open <strong>Channel</strong> in the bar down the left of the <a href="workbench.html">workbench</a>.</p>
 <div class="side">
-<figure class="panel-shot"><img src="assets/channels-guide/panel.jpg" width="620" height="235" alt="The Channel panel: a line on what to click, diameter 2 mm, wall 1.2 mm, a checkbox stops inside and the Done button" loading="lazy" /></figure>
+<figure class="panel-shot"><img src="assets/channels-guide/panel.jpg" width="620" height="235" alt="The Channel panel: a line on what to click, diameter 2 mm, wall 1.2 mm, the tick box stops inside and the Done button" loading="lazy" /></figure>
 <div>
 <ol>
 <li>Press <strong>Route a channel</strong>. On a big part this takes a few seconds, while the inside is measured.</li>
 <li>Set the <strong>Size</strong>. The first box is the width of the hole. Printed holes come out a little narrow, so give it 0.3 to 0.5 mm more than the wire. <strong>wall</strong> is the least material to leave around it.</li>
 <li>Click where it starts. A green ball marks the spot.</li>
-<li>Turn the model and click where it comes out. A blue ball marks that one, and the orange tube is the route.</li>
+<li>Hold <kbd>Ctrl</kbd> while you drag to turn the model: a plain press on the part drops a point. Then click where the channel comes out. A blue ball marks that one, and the orange tube is the route.</li>
 <li>Look it over. Nothing is cut until you press <a href="#carve"><strong>Carve into part</strong></a>.</li>
 </ol>
 </div>
@@ -55,9 +55,9 @@
 <figure><img src="assets/channels-guide/start.jpg" width="640" height="559" alt="Hastur's base from below with a green ball near the middle" loading="lazy" /><figcaption>The start, on the underside of the base.</figcaption></figure>
 <figure><img src="assets/channels-guide/eye.jpg" width="640" height="640" alt="Hastur's face from the front, with a big round eye in the middle" loading="lazy" /><figcaption>The way out: a click on the big eye.</figcaption></figure>
 </div>
-<p>The line under the panel says how long it is and how much room it has at the tightest point, measured from the middle of the channel to the nearest surface:</p>
+<p>The line under the panel says how long the tube is and how much room it has at the tightest point, measured from the middle of the channel to the nearest surface. The tube sticks out a little at each opening, so the hole is a few millimeters shorter than the line says:</p>
 <div class="says"><p>Routed: 104.8 mm long, tightest clearance 2.41 mm.</p></div>
-<p>Take off half the width of the hole and you have the wall that's left, about 1.4 mm here. The route isn't always the shortest one. It leans toward thick material, and between the two openings it never leaves less than the wall you set. Change a size and it's found again. A third click on the model starts a new channel.</p>
+<p>Take off half the width of the hole and you have the wall that's left, about 1.4 mm here. The route isn't always the shortest one. It leans toward thick material, and between the two openings it never leaves less than the wall you set. Change a size and the route is found again. A third click on the model starts a new channel.</p>
 </section>
 
 <section id="pocket"><h2>Stop inside: a seat for a fiber, a rod or a pin</h2>
@@ -82,7 +82,7 @@
 <figure><img src="assets/channels-guide/too-wide.jpg" width="620" height="937" alt="Hastur in X-ray with no tube, a red ball where the trunk meets the base, a green ball below it and the blue ball at the eye" loading="lazy" /></figure>
 <div>
 <div class="says"><p>A ⌀12 mm channel with 1.2 mm walls doesn't fit between these points: the tightest pinch allows ⌀11.7 mm. Reduce the size or reroute around the marked spot.</p></div>
-<p>If there's no room right where you clicked, the line says which end it is and nothing is marked. Either way, take a smaller size or a thinner wall, or click a new start and end somewhere else. The wall is what keeps the hole from showing: about 1 mm is a sensible least in resin.</p>
+<p>If there's no room right where you clicked, the line says which end it is and nothing is marked. Either way, take a smaller size or a thinner wall, or click a new start and end somewhere else. The wall is what keeps the hole from showing: about 1 mm is a sensible minimum in resin.</p>
 <p>A wide channel that <em>stops inside</em> can end before it reaches the blue ball, because the end has to have room too. Look at the tube before you carve.</p>
 </div>
 </div>
@@ -94,8 +94,9 @@
 <figure><img src="assets/channels-guide/cut-open.jpg" width="760" height="1148" alt="Hastur cut open down the middle with Slice: solid material with the bored channel running up through it and ending behind the eye" loading="lazy" /></figure>
 <div>
 <div class="says"><p>pocket bored ✓ (999,491 triangles). Ctrl+Z undoes it; save the part to keep it</p></div>
+<p><a href="keyboard.html#mac">On a Mac</a>, Command stands in for Ctrl and Option for Alt.</p>
 <p>This is the same figure with <strong>Slice</strong> on, which shows it cut open. Near the base the channel drops out of the picture for a moment. It isn't blocked: the route steps sideways there, out of the slice.</p>
-<p>If you'd rather do the boring in your slicer, press <strong>Channel STL</strong> instead. That downloads the tube. Load it into your slicer as a negative part (some call it a negative volume), and the slicer takes its shape out of the model.</p>
+<p>If you'd rather do the boring in your slicer, press <strong>Channel STL</strong> instead. That downloads the tube. It lines up with the part's model file, not with the part as it stands on the bench. So use it only for a part you haven't moved, turned or resized. Load it into your slicer as a negative part (some call it a negative volume), and the slicer takes its shape out of the model.</p>
 </div>
 </div>
 <h3>Threading it</h3>
@@ -123,18 +124,18 @@
 <div class="says"><p>Ø3×2 pockets bored in both parts ✓. Glue the magnets in with OPPOSITE poles facing. Ctrl+Z undoes both bores.</p></div>
 <p>The pockets are 0.3 mm wider than the magnet and a little deeper, for a film of glue. One undo takes both out.</p>
 <p>Gluing one in the wrong way round is a very common mistake, and there's no undo for that one. So glue the first magnet in and let it set. Let the second one snap onto it, and mark the side you can still see. That marked side goes down into the other pocket.</p>
-<p>For a size that isn't in the list, bore a pocket in each part with <strong>stops inside</strong> and the diameter of the magnet plus 0.3 mm, the way you'd do it <a href="#pocket">for a rod</a>. Make it only a little deeper than the magnet is thick. You line those two up by eye.</p>
+<p>For a size that isn't in the list, bore a pocket in each part with <strong>stops inside</strong> and the diameter of the magnet plus 0.3 mm, the way you'd do it <a href="#pocket">for a rod</a>. Type a depth a little more than the magnet is thick, and set <strong>wall</strong> low. The end of a pocket stays at least half its width plus the wall away from the face, so a wide pocket comes out deeper than you typed. Look at the tube in each part before you carve. You line those two up by eye.</p>
 </section>
 
 <section id="guides"><h2>Pin guides: drill parts you already printed</h2>
 <p>Already printed the kit? <strong>Pin guides</strong>, also in the Fit view after a mate, downloads a small drill jig for each side of the joint. Print the two jigs, seat each one on its part, and drill through the tube with a 1.2 mm bit in a pin vise. Both jigs were made from the same axis, so the holes line up as long as each jig sits right.</p>
-<p>A jig sits by the shape of the surface under it. On a flat face with no detail it can slide, so hold it against whatever is around the joint.</p>
+<p>A jig is held in place by the shape of the surface under it. On a flat face with no detail it can slide, so hold it against whatever is around the joint.</p>
 </section>
 
 <section id="trouble"><h2>If it goes wrong</h2>
 <ul>
 <li><strong>Route a channel is gray.</strong> Select one part first.</li>
-<li><strong>The click lands on nothing.</strong> Both ends have to be on the surface of the part. For the underside, turn the model until you look at it from below. The floor doesn't get in the way of a click.</li>
+<li><strong>The click lands on nothing.</strong> Both clicks have to land on the surface of the part. For the underside, turn the model until you look at it from below. The floor doesn't get in the way of a click.</li>
 <li><strong>You can't see the tube.</strong> It's inside. Switch on X-ray (see <a href="repair.html#xray">X-ray</a>) or Slice.</li>
 <li><strong>Two parts, one wire.</strong> A channel belongs to one part. Bore each, or <a href="workbench.html#merge">merge</a> the parts first.</li>
 <li><strong>"no standard magnet fits at this joint".</strong> The face is too narrow or a wall is too thin. Try an <a href="cutting.html#pin">alignment pin</a> instead. It needs less room, and it goes in when you make the cut. It keeps the halves straight but doesn't hold them, so that joint wants glue.</li>

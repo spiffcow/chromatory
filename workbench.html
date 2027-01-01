@@ -41,9 +41,9 @@
 <p>A few things are the same in every view:</p>
 <ul>
 <li><strong>Switching saves nothing.</strong> Your changes come along from one stage to the other, unsaved, until you press <strong>Save scene</strong>. After a cut, a merge, a repair or a part added or removed, the lit stage needs a save first, so it asks.</li>
-<li><strong>One undo for both stages.</strong> <span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> walks back through everything since you last saved a cut or a merge. If your last move was a brush stroke, it takes the stroke.</li>
+<li><strong>One undo for both stages.</strong> <span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> walks back through everything since you last saved a cut or a merge. If your last move was a brush stroke, it takes back the stroke.</li>
 <li><strong>You can leave without saving.</strong> Unsaved work is kept as a draft, and a dot on the scene's tab says there is some. The one time to save first is before a part <a href="#blender">comes back from Blender</a>.</li>
-<li><strong>Most long jobs can be canceled.</strong> A fit or a cut shows a cancel button over the stage, and <kbd>Esc</kbd> does the same. The parts stay as they were, but a repair of several parts keeps the ones it has finished.</li>
+<li><strong>Most long jobs can be canceled.</strong> A fit or a cut shows a cancel button over the stage, and <kbd>Esc</kbd> cancels it too. The parts stay as they were, but a repair of several parts keeps the ones it has finished.</li>
 </ul>
 </section>
 
@@ -51,7 +51,7 @@
 <div class="side">
 <figure class="panel-shot"><img src="assets/workbench-guide/parts-dock.jpg" width="560" height="983" alt="The Parts list with six Cthulhu parts. Each row has a color swatch, the name, four buttons, a size slider with a box reading 1, and the triangle count. Below are Turn by, Step, Put on the floor and Collide" loading="lazy" /></figure>
 <div>
-<p><strong>Add part files</strong> takes a whole folder of STL or OBJ files at once. You can also drop the files on the stage. They land where the sculptor exported them, so many kits come in already assembled.</p>
+<p><strong>Add part files&hellip;</strong> takes many STL or OBJ files at once: open the kit's folder and select them all. You can also drop the files on the stage. They land where the sculptor exported them, so many kits come in already assembled.</p>
 <p>The buttons on a part's row, from the left:</p>
 <ul>
 <li><strong>Eye.</strong> Hides the part. It keeps its paint and its place, and renders, prints and exports leave it out.</li>
@@ -82,7 +82,7 @@
 <li><strong>Show only this</strong> hides the rest of the kit while you work on one part.</li>
 <li><strong>Save to a file&hellip;</strong> writes one STL of it, turned the way it stands here.</li>
 </ul>
-<p>The menu shows the keys too, so you learn them on the way. With several parts selected it offers what works on all of them, like <strong>Merge&hellip;</strong> and <strong>Save to one file&hellip;</strong>. On an empty place it has <strong>Add part files</strong>, <strong>Frame everything</strong> and the view switches. Dragging with the right button still moves the view.</p>
+<p>The menu shows the keys too, so you learn them on the way. With several parts selected it offers what works on all of them, like <strong>Merge&hellip;</strong> and <strong>Save to one file&hellip;</strong>. On an empty place it has <strong>Add part files&hellip;</strong>, <strong>Frame everything</strong> and the view switches. Dragging with the right button still moves the view.</p>
 </div>
 </div>
 <h3 id="groups">Groups</h3>
@@ -154,7 +154,7 @@
 <p>A click on a cut face takes the whole face, and two halves of one cut go back exactly as they were cut. That holds even if they've been through a slicer as separate files in between.</p>
 <p>On any other face the color spreads out from your click, and what is colored will be compared. If that's too much or too little, change <strong>Selection</strong>, or hold <kbd>Ctrl</kbd> and scroll over the part. A big smooth surface with no edge to stop at is too much to compare. Unless the two faces come from one cut, Mate faces says so after your second click and moves nothing. That's a job for Snap it.</p>
 <h3>Pins, domes and balls</h3>
-<p>Click a dome, a ball or a round socket and the whole connector is picked, to its rim. One click a part is usually enough: click a dome, click the other part's face, and the domes find their sockets. If they pair up wrong, pick the pairs: click the first dome and <kbd>Shift</kbd>-click the second, then click their sockets in the same order.</p>
+<p>Click a dome, a ball or a round socket and the whole connector is picked, to its rim. One click a part is usually enough: click a dome, click the other part's face, and the domes find their sockets. If they pair up wrong, pick the pairs: click the first dome and <kbd>Shift</kbd>-click the second, then click the first dome's socket and <kbd>Shift</kbd>-click the second's.</p>
 <p>A ball in a cup is a joint for posing. The ball goes to the middle of the cup and the part keeps the turn you gave it.</p>
 <h3 id="joint">Adjusting the joint</h3>
 <p>After a mate the Fit view has a few more rows.</p>
@@ -209,14 +209,14 @@
 
 <section id="blender"><h2>Editing a part in Blender</h2>
 <p>For anything Chromatory doesn't do, like sculpting, press the pencil on the part's row. The part opens in Blender in a clean scene, in millimeters.</p>
-<p><strong>Save the scene in Chromatory before you send the part back.</strong> The bench then loads the saved scene again, and changes you hadn't saved are lost. In Blender, press <kbd>N</kbd>, open the <strong>Chromatory</strong> tab and press <strong>Send back to Chromatory</strong>.</p>
-<p>The part takes the new mesh and keeps its paint wherever the surface didn't change. The old mesh stays in the trash for a week.</p>
-<p>The pencil is gray on a part you cut, merged or filled here and haven't saved yet. Save the scene, then it works.</p>
-<p>Blender is found by itself in the usual places. If yours lives somewhere else, set the environment variable <code>CHROMATORY_BLENDER</code> to its program file. If you don't have it, the Parts panel has an <strong>Install Blender</strong> button. It downloads the official free build, about 400 MB, checks it, and unpacks it into Chromatory's folder without an installer.</p>
+<p><strong>Save the scene in Chromatory before you save or send anything in Blender.</strong> Every save in Blender sends the part back, and so does the <strong>Send back to Chromatory</strong> button. The bench then loads the saved scene again, and changes you hadn't saved are lost. In Blender, press <kbd>N</kbd>, open the <strong>Chromatory</strong> tab and press <strong>Send back to Chromatory</strong>.</p>
+<p>The part takes the new mesh and keeps its paint wherever the surface didn't change. Size, move and turn the part in Chromatory, not in Blender. A part that comes back in another size or place loses its paint. The old mesh stays in the trash for a week.</p>
+<p>The pencil is gray on a part that isn't saved yet: one you just added, or one you cut, merged, repaired or filled here. Save the scene and it works.</p>
+<p>Chromatory finds Blender in the usual places. If yours lives somewhere else, set the environment variable <code>CHROMATORY_BLENDER</code> to its program file. If you don't have it, the Parts panel has an <strong>Install Blender</strong> button. It downloads the official free build, about 400 MB, checks it, and unpacks it into Chromatory's folder without an installer.</p>
 </section>
 
 <section id="save"><h2>Saving and exporting</h2>
-<p><strong>Save scene</strong> keeps everything: the parts and where they stand, cuts, merges, paint, lights and look. Once a cut or a merge is saved, undo no longer takes it back. Before something risky, open the menu beside the button and pick <strong>Save as a new scene</strong>. On the bench your changes, painting included, go into the copy only, and the scene you came from stays as you last saved it. On the lit stage it saves the open scene first and then makes the copy, so both have your changes.</p>
+<p><strong>Save scene</strong> keeps everything: the parts and where they stand, cuts, merges, paint, lights and look. Once a cut or a merge is saved, undo no longer takes it back. Before something risky, open the menu beside the button and pick <strong>Save as a new scene&hellip;</strong>. The free version keeps one scene at a time, so there it asks you to buy the full version and makes no copy. On the bench your changes, painting included, go into the copy only, and the scene you came from stays as you last saved it. On the lit stage it saves the open scene first and then makes the copy, so both have your changes.</p>
 <p>The <strong>Export</strong> view writes files. The line under the buttons says what goes in: all the visible parts, or, for the first two, only the selected ones when you have two or more selected. For a file of just one part, right-click it and pick <strong>Save to a file&hellip;</strong>.</p>
 <div class="side">
 <figure class="panel-shot"><img src="assets/workbench-guide/export-panel.jpg" width="620" height="380" alt="The Export view: a box for the model name, Save to project models, Save STL file, Each part to files, a line saying one model or file takes all 6 visible parts, and Scene file (.ctscene)" loading="lazy" /></figure>
@@ -225,7 +225,7 @@
 <li><strong>Save to project models</strong> makes one model of those parts and puts it in your project.</li>
 <li><strong>Save STL file…</strong> does the same into one STL on your disk.</li>
 <li><strong>Each part to files…</strong> asks for a folder once (on a Mac or Linux, for a place for each file) and writes one STL for each visible part, named after it. If files with those names are already there, it asks before it writes over them. That's the one for a kit you'll glue.</li>
-<li><strong>Scene file (.ctscene)</strong> packs the whole scene, paint and lights included, for Chromatory on another computer. A slicer can't read it.</li>
+<li><strong>Scene file (.ctscene)</strong> packs the whole scene, paint and lights included, for Chromatory on another computer. It packs the scene as you last saved it, so press <strong>Save scene</strong> first. A slicer can't read it. The free version has no scene files, so the button isn't there.</li>
 </ul>
 </div>
 </div>
@@ -247,9 +247,9 @@
 <li><strong>You can't find a part.</strong> Look for its row in the Parts list. If the eye is crossed out, the part is hidden: click the eye. Then click the row and press <kbd>Z</kbd> to bring the part into view.</li>
 <li><strong>Snap it put the part in the wrong place.</strong> <span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span>, move it closer, and try again. It searches around where you left it. If it keeps finding the wrong spot, use Mate faces.</li>
 <li><strong>A mate landed crooked.</strong> One of the clicks took more than the joint. Lower <strong>Selection</strong> and click both faces again. <strong>Retry fit</strong> is worth a press too.</li>
-<li><strong>The merged model still shows a line at the joint.</strong> Read the line under the merge button. If the parts were fused, that's the fine groove fuse leaves, so that no surface you can see has to move, and they are solid behind it. If they weren't, the line is a real seam.</li>
+<li><strong>The merged model still shows a line at the joint.</strong> Read the line under the merge button. If the parts were fused, the line is the fine groove that fuse leaves, so that no surface you can see has to move, and they are solid behind it. If they weren't, the line is a real seam.</li>
 <li><strong>No joints are listed.</strong> The parts are more than 2 mm apart. Snap them first.</li>
-<li><strong>Collide is on and parts still overlap.</strong> They overlapped when they were loaded, or a new size or Put on the floor made them. Dragging with collide on doesn't push parts apart, it only stops them going deeper.</li>
+<li><strong>Collide is on and parts still overlap.</strong> They overlapped when they were loaded, or a new size or Put on the floor made them overlap. Dragging with collide on doesn't push parts apart. It only stops them going deeper.</li>
 </ul>
 </section>
 
