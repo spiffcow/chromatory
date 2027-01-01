@@ -12,7 +12,7 @@
 <meta property="og:url" content="https://chromatory.com/lighting.html" />
 <meta property="og:site_name" content="Chromatory" />
 <meta property="og:image" content="https://chromatory.com/assets/lighting-guide/hero.jpg" />
-<meta property="og:image:alt" content="A Moment of Rest by Nerikson at night: a campfire lights the resting warrior yellow and orange and the top of the tree red, and the rest lies in blue moonlight" />
+<meta property="og:image:alt" content="A Moment of Rest by Nerikson at night: the stones at a small campfire are yellow, the resting warrior is orange and red, and blue moonlight falls on the tree and the shield" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="theme-color" content="#0b0d0f" />
 <link rel="icon" href="assets/chromatory-icon.png" />
@@ -34,7 +34,7 @@
 </div>
 
 <div class="guide">
-<figure class="shot-guide"><img src="assets/lighting-guide/hero.jpg" width="1520" height="1200" alt="A warrior rests against a tree beside a campfire at night. Firelight catches the pot and the stones in yellow, her hair and arms in orange and the top of the tree in red. Blue moonlight falls on what faces away from the fire" loading="lazy" /><figcaption>The second example, finished. A Moment of Rest, sculpt by Nerikson.</figcaption></figure>
+<figure class="shot-guide"><img src="assets/lighting-guide/hero.jpg" width="1520" height="1200" alt="A warrior rests against a tree behind a small campfire at night. The logs and stones at the fire are yellow, her hand and boot orange, her hair and the underside of the broken trunk red. Blue moonlight falls on the ground, the mushrooms and the shield" loading="lazy" /><figcaption>The second example, finished. A Moment of Rest, sculpt by Nerikson.</figcaption></figure>
 
 <section id="start"><h2>Start with a preset</h2>
 <p>Open a scene and press <span class="keys"><kbd>Alt</kbd>+<kbd>2</kbd></span> for the Lights view. A new scene has two lights: a white one in front and a cool blue one behind. If you do not know what you want yet, try the three presets. A preset replaces the lights you have, and <span class="keys"><kbd>Ctrl</kbd>+<kbd>Z</kbd></span> brings them back. <a href="keyboard.html#mac">On a Mac</a>, Command stands in for Ctrl and Option for Alt.</p>
@@ -118,47 +118,47 @@
 
 <section id="osl"><h2>Example two: a glow</h2>
 <p>Object source lighting, OSL, is light that comes from something on the model. For this you do not add a lamp. You make an area glow.</p>
-<p>In A Moment of Rest it is the campfire. The coals under the pot are a <a href="painting-areas.html">painted area</a> called Embers. Open the area in the Regions view and tick <strong>Gives off light</strong>. Or stay in the Lights view, choose the area next to <strong>Glow</strong> and press <strong>+ Glow region</strong>. It does the same. You can see the color, strength and falloff I used below. The moonlight is two ordinary point lights, one light blue and one turquoise, high up and far away from the fire.</p>
+<p>In A Moment of Rest it is the campfire. The coals under the pot are a <a href="painting-areas.html">painted area</a> called Embers. Open the area in the Regions view and tick <strong>Gives off light</strong>. Or stay in the Lights view, choose the area next to <strong>Glow</strong> and press <strong>+ Glow region</strong>. It does the same. You can see the color, strength and falloff I used below. The moonlight is two ordinary point lights, one blue and one turquoise, high up and far away from the fire.</p>
 <div class="pair">
-<figure><img src="assets/lighting-guide/glow-none.jpg" width="760" height="747" alt="A Moment of Rest in a gray-blue light: the coals under the pot are flat orange paint, the pot is black and the hair and boots are brown" loading="lazy" /><figcaption>Painted, but nothing glows.</figcaption></figure>
-<figure><img src="assets/lighting-guide/glow-tick.jpg" width="760" height="747" alt="The same view with the coals giving off light: the pot is bronze, the end of the bedroll gold, the hands and boots orange and the top of the tree red" loading="lazy" /><figcaption>The coals give off light. Look at the bedroll and the pot.</figcaption></figure>
+<figure><img src="assets/lighting-guide/glow-none.jpg" width="760" height="747" alt="A Moment of Rest in a gray-blue light: the coals under the pot are flat orange paint, the helmet in her hand is plain steel, and the hair and boots are brown" loading="lazy" /><figcaption>Painted, but nothing glows.</figcaption></figure>
+<figure><img src="assets/lighting-guide/glow-tick.jpg" width="760" height="747" alt="The same view with the coals giving off light: the stones are yellow, the helmet gold, the boot orange, and her hair and the underside of the broken trunk red" loading="lazy" /><figcaption>The coals give off light. Look at the helmet and her boot.</figcaption></figure>
 </div>
-<p>See what happened to the bedroll. The cloth is a dark blue-gray, and the end that faces the fire turns gold. The black pot turns bronze and the brown boots orange. Mix the colors you see on each surface, not one yellow for all of them: here the bedroll needs a gold highlight and the boots need orange.</p>
+<p>See what happened to the helmet in her hand. The steel is gray, and the side that faces the fire turns gold. Her brown boot turns orange, and her brown hair turns red. Mix the colors you see on each surface, not one orange for all of them: here the helmet needs a gold highlight and the hair needs red.</p>
 <p>Now make the room dark: turn <strong>Ambient</strong> down in the Room section of the Lights view. A glow stands out more against dark surroundings.</p>
 <figure class="shot-guide"><img src="assets/lighting-guide/glow-dark.jpg" width="760" height="747" alt="The same scene in a dark room: the shadows are deep blue and the firelight stands out" loading="lazy" /><figcaption><strong>Ambient</strong> from 0.50 down to 0.10. The fire has not changed at all.</figcaption></figure>
 <p>All of the light's settings are in the area's editor:</p>
-<figure class="panel-shot"><img src="assets/lighting-guide/glow-editor.jpg" width="720" height="820" alt="The editor of the area Embers: Gives off light, Light color, Strength 1.30, Falloff 1.7, a red Far tint with its start at 0.42, Size, Clearance and Bounce" loading="lazy" /><figcaption>Light settings for Embers, with <strong>Gives off light</strong> ticked.</figcaption></figure>
+<figure class="panel-shot"><img src="assets/lighting-guide/glow-editor.jpg" width="720" height="820" alt="The editor of the area Embers: Gives off light, Light color, Strength 0.70, Falloff 2.0, a red Far tint with its start at 0.58, Size, Clearance and Bounce" loading="lazy" /><figcaption>Light settings for Embers, with <strong>Gives off light</strong> ticked.</figcaption></figure>
 <p><strong>Strength</strong> is how bright it is. <strong>Falloff</strong> is how far it reaches, and that is the one to play with:</p>
 <div class="pair">
-<figure><img src="assets/lighting-guide/falloff-low.jpg" width="760" height="747" alt="Falloff 1.0: her face and hair are almost white and the top of the tree is bright orange" loading="lazy" /><figcaption>Falloff 1.0. Even the top of the tree catches bright orange light.</figcaption></figure>
-<figure><img src="assets/lighting-guide/falloff-high.jpg" width="760" height="747" alt="Falloff 3: the stones and logs by the fire are bright, and she only has a dim red light on her" loading="lazy" /><figcaption>Falloff 3.0. Only the stones and logs near the coals get much light.</figcaption></figure>
+<figure><img src="assets/lighting-guide/falloff-low.jpg" width="760" height="747" alt="Falloff 1.0: her face is pale yellow, and her hair and the top of the tree are bright orange" loading="lazy" /><figcaption>Falloff 1.0. Even the top of the tree catches bright orange light.</figcaption></figure>
+<figure><img src="assets/lighting-guide/falloff-high.jpg" width="760" height="747" alt="Falloff 3: the stones and logs by the fire are bright, and her face and hair only get a dim red light" loading="lazy" /><figcaption>Falloff 3.0. Most of the firelight stays close to the coals, on the stones, the logs and the pot.</figcaption></figure>
 </div>
 <p>A short reach is easier to paint, and at the size of a miniature it often looks more real.</p>
 </section>
 
 <section id="tint"><h2>Change color with distance</h2>
-<p>Firelight stays much the same color as it gets weaker. In paint that makes a dull fire: the top of the tree gets the same yellow as the stones beside the coals, only darker. Painters go from yellow to orange to red as the light gets weaker. <strong>Far tint</strong> does that for you: it is the color the light changes to on its way. You find it among the glow's other settings: tick it and pick a red.</p>
+<p>Firelight stays much the same color as it gets weaker. In paint that makes a dull fire: the top of the tree gets the same orange as the log beside the coals, only darker. Painters go from yellow to orange to red as the light gets weaker. <strong>Far tint</strong> does that for you: it is the color the light changes to on its way. You find it among the glow's other settings: tick it and pick a red.</p>
 <div class="pair">
-<figure><img src="assets/lighting-guide/tint-off.jpg" width="760" height="694" alt="The campfire without a far tint: the top of the tree is a dull yellow-brown" loading="lazy" /><figcaption>No far tint. It is the same yellow all the way up.</figcaption></figure>
-<figure><img src="assets/lighting-guide/tint-on.jpg" width="760" height="694" alt="The same fire with a red far tint: yellow at the coals, orange on her arms and hair and red at the top of the tree" loading="lazy" /><figcaption>With a red far tint. Yellow, orange, red: this reads as fire.</figcaption></figure>
+<figure><img src="assets/lighting-guide/tint-off.jpg" width="760" height="747" alt="The campfire without a far tint: her face is orange and the underside of the broken trunk is a dull orange-brown" loading="lazy" /><figcaption>No far tint. The light keeps one color and only gets dimmer.</figcaption></figure>
+<figure><img src="assets/lighting-guide/tint-on.jpg" width="760" height="747" alt="The same fire with a red far tint: yellow at the coals, orange on her hand and boot and red on her hair and the top of the tree" loading="lazy" /><figcaption>With a red far tint. Yellow, orange, red: this reads as fire.</figcaption></figure>
 </div>
-<p><strong>start</strong> says how soon the change happens. It only changes the color, not how bright the light is.</p>
+<p><strong>start</strong> sets how far from the coals the color changes. It only changes the color, not how bright the light is.</p>
 </section>
 
 <section id="halo"><h2>The halo</h2>
 <p>Bright things seem to have a soft shine round them. <strong>Glow halo</strong>, in the Room section, says where that shine may fall.</p>
 <div class="trio">
-<figure><img src="assets/lighting-guide/halo-everywhere.jpg" width="520" height="511" alt="A soft yellow shine over the pot and the logs, and a faint one in the air beside them" loading="lazy" /><figcaption><strong>Everywhere</strong>, for nice pictures.</figcaption></figure>
-<figure><img src="assets/lighting-guide/halo-surfaces.jpg" width="520" height="511" alt="The same shine on the pot and the logs, with the air beside them clear and dark" loading="lazy" /><figcaption><strong>On surfaces</strong>.</figcaption></figure>
-<figure><img src="assets/lighting-guide/halo-off.jpg" width="520" height="511" alt="Without the halo the coals have sharp edges and the front of the pot is nearly black" loading="lazy" /><figcaption><strong>Off</strong>, for planning.</figcaption></figure>
+<figure><img src="assets/lighting-guide/halo-everywhere.jpg" width="520" height="511" alt="A soft orange shine over the pot, the logs and the stones, and a faint one in the air beside them" loading="lazy" /><figcaption><strong>Everywhere</strong>, for nice pictures.</figcaption></figure>
+<figure><img src="assets/lighting-guide/halo-surfaces.jpg" width="520" height="511" alt="The same shine on the pot, the logs and the stones, with the air beside them clear and dark" loading="lazy" /><figcaption><strong>On surfaces</strong>.</figcaption></figure>
+<figure><img src="assets/lighting-guide/halo-off.jpg" width="520" height="511" alt="Without the halo the coals have sharp edges and the log in front of them is dark brown" loading="lazy" /><figcaption><strong>Off</strong>, for planning.</figcaption></figure>
 </div>
 <p>You cannot paint the air. So for planning, set it to On surfaces or Off, and what is left is what goes on the model.</p>
 </section>
 
 <section id="smoke"><h2>Fire and smoke</h2>
 <p>For flames, give the area the <strong>Smoke</strong> surface. It has fire inside: the deep folds are bright, the outside is the color of the smoke, and the fire lights what is around it.</p>
-<figure class="shot-guide"><img src="assets/lighting-guide/smoke.jpg" width="1200" height="864" alt="A small campfire under a kettle, bright orange deep between the logs, lighting the kettle and the stones, in cold blue moonlight" loading="lazy" /><figcaption>The campfire in A Moment of Rest. A cold blue light from outside makes the small fire look warm. Sculpt by Nerikson.</figcaption></figure>
-<p><strong>Outer smoke</strong> is the color on the outside and <strong>Depth</strong> says how thick the smoke is before the fire shows. The rest is the same as for any other glow. Look at how little fire there is in this picture. Most of the effect comes from the cold light round it.</p>
+<figure class="shot-guide"><img src="assets/lighting-guide/smoke.jpg" width="1200" height="864" alt="A small campfire under a pot. The coals have a dark crust with bright fire in the cracks, and they throw warm light on the pot, the logs and the stones. The ground around them is blue in the moonlight" loading="lazy" /><figcaption>The campfire in A Moment of Rest, now with the Smoke surface on the coals. The picture at the top of the page has it too. A cold blue light from outside makes the small fire look warm. Sculpt by Nerikson.</figcaption></figure>
+<p><strong>Outer smoke</strong> is the color on the outside and <strong>Depth</strong> says how thick the smoke is before the fire shows. The rest is the same as for any other glow. Look at how small the fire is in the picture at the top of the page. Most of the effect comes from the cold light round it.</p>
 </section>
 
 <section id="dark"><h2>A light that takes light away</h2>
