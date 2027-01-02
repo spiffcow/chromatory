@@ -170,8 +170,8 @@ if (guideList) {
   }
 }
 
-// The pictures of a guide are of a whole window, so one that is shown much smaller than it is opens at a readable size.
-const shots = document.querySelectorAll('.guide figure img');
+// The pictures of a guide, and of the re-Support page, are of a whole window, so one that is shown much smaller than it is opens at a readable size.
+const shots = document.querySelectorAll('.guide figure img, .shots figure img');
 if (shots.length && 'HTMLDialogElement' in window) {
   const viewer = document.createElement('dialog');
   viewer.className = 'viewer';

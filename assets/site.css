@@ -112,6 +112,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible,video:focus-visible,i
 .price { font-size:16px; margin-top:16px; }
 .price .sale { font-weight:680; }
 
+/* the page of re-Support: the mark over the headline, and pictures of the whole window across the page */
+.hero .mark { width:min(330px,70vw); height:auto; margin-bottom:30px; }
+.shots .feature .enlarge img { width:100%; }
+.shots .wide-shot { margin:0 0 72px; }
+.shots .wide-shot img { width:100%; border-radius:4px; background:#000; }
+.shots .plain { padding-left:1.15em; margin:0 0 1em; }
+.shots .plain li { margin-bottom:.35em; }
+
 /* the key under it */
 .keystrip { border-top:1px solid var(--stage-rule); padding:22px 0 24px; }
 .keystrip p { color:var(--stage-text); font-size:15px; margin-bottom:0; max-width:80ch; }
@@ -226,6 +234,9 @@ footer a:focus-visible { outline-color:var(--stage-link); }
   .hero-art img { height:520px; }
   .hero>.hero-copy { grid-area:auto; order:1; }
   .hero-copy { padding:34px 0 38px; }
+  .words-first { padding-bottom:22px; }
+  .words-first>.hero-art { grid-area:auto; }
+  .words-first>.hero-copy { order:-1; }      /* re-Support: nobody knows the name yet, so what it is comes first */
   .keystrip { border-top:0; padding:14px 0 0; }
   .hero-copy .wrap>* { max-width:620px; }
   .hero-copy p { text-wrap:pretty; }
